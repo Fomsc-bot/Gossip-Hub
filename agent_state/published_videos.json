@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-05T07:57:53+00:00",
+  "last_updated_utc": "2026-12-05T08:13:22+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -1453,6 +1453,51 @@
       "quality_score": 100,
       "script_preview": "What did Nakoa-Wolf's mom whisper that landed him a role in Dune? | Momoa says his mom, Lisa Bonet, told him to 'just be yourself' before auditioning for Dune: Part Three. | He swore it made him stand out, but what secret advice did she actually give?",
       "published_at": "2026-12-05T07:57:53+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "W7WnkblOmLo",
+      "format": "long",
+      "title": "Meghan & Harry's Cozy Fire-Photo: Royal Secrets Unveiled!",
+      "description": "Meghan Markle and Prince Harry share an intimate family photo in their new UK home, sparking fresh speculation about their future together. Dive into the latest royal buzz and see what this cozy snapshot might reveal. #MeghanMarkle #PrinceHarry #RoyalFamily\n\nWatch next: https://www.youtube.com/watch?v=B4icWzPrhkY\n\nSource: https://pagesix.com/2026/12/03/royal-family/meghan-markle-reveals-sweet-family-photo-sitting-on-her-fireplace-in-new-uk-home-with-prince-harry/",
+      "tags": [
+        "MeghanMarkle",
+        "PrinceHarry",
+        "RoyalFamily",
+        "FamilyPhoto",
+        "UKHome",
+        "RoyalRevelation",
+        "Fireplace",
+        "GossipHub"
+      ],
+      "source_headline": "Meghan Markle reveals sweet family photo sitting on her fireplace in new UK home with Prince Harry - Page Six",
+      "source_url": "https://pagesix.com/2026/12/03/royal-family/meghan-markle-reveals-sweet-family-photo-sitting-on-her-fireplace-in-new-uk-home-with-prince-harry/",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "meghan",
+        "harry",
+        "royal",
+        "family photo"
+      ],
+      "duration_sec": 0.0,
+      "quality_score": 100,
+      "script_preview": "Picture this: Meghan Markle, the former Hollywood star, steps into the spotlight again this time, not with a charity gala but a cozy, intimate snapshot of her and Prince Harry lounging by a crackling fireplace in their newly minted UK home. Why does this matter now? Because every glance into that photo whispers a secret about the couple s private life, a narrative that could rewrite the royal saga",
+      "published_at": "2026-12-05T08:13:22+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
