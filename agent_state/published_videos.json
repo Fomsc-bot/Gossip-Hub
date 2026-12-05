@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-05T09:24:43+00:00",
+  "last_updated_utc": "2026-12-05T10:06:17+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -1543,6 +1543,42 @@
       "quality_score": 100,
       "script_preview": "You won t believe who finally broke the Critics Choice record this year! | At the 2027 Critics Choice Awards, the film 'You Can See Everything' shattered all expectations, clinching a historic win that no one saw coming. The ceremony was a whirlwind of surprises, including a sudden nod to Emily Blunt that left fans buzzing. | But the night took an unexpected turn when 'Obsession' a fan favorite wa",
       "published_at": "2026-12-05T09:24:43+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "m5GikcZrE4I",
+      "format": "short",
+      "title": "Democrats Scrape John Wayne Airport Name – You Won't Believe Why #Shorts #Shorts",
+      "description": "Orange County’s John Wayne Airport lost its namesake two days after a Democratic vote to rename it. The removal sparks debate over timing and authority.\n\nJohn Wayne Airport Name Scraped After Democratic Vote\n\nOrange County’s John Wayne Airport lost its namesake two days after a Democratic vote to rename it. The removal sparks debate over timing and authority.\n\nRead the full story: https://gossiphubofficial.blogspot.com/2026/12/john-wayne-airport-name-scraped-after.html\n\n#GossipHub #EntertainmentNews #Airport #Politics #JohnWayne #OrangeCounty",
+      "tags": [
+        "shorts",
+        "gossiphub",
+        "entertainment",
+        "celebrity"
+      ],
+      "source_headline": "Democrats Scrape John Wayne Airport Name – You Won't Believe Why #Shorts",
+      "source_url": "",
+      "voice": "",
+      "hook_style": "",
+      "topic_keywords": [],
+      "duration_sec": 0.0,
+      "quality_score": 0,
+      "script_preview": "",
+      "published_at": "2026-12-05T10:06:17+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
