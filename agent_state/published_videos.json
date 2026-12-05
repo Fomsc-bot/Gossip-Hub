@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-05T20:48:01+00:00",
+  "last_updated_utc": "2026-12-05T22:10:26+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -1879,6 +1879,51 @@
       "quality_score": 100,
       "script_preview": "Did you know the 2027 Critics Choice nominations just shattered every record? | The epic film 'The Odyssey' just snagged 19 nominations, breaking the all-time Critics Choice record. | Meanwhile, 'East of Eden' and 'The Diplomat' are dominating the TV nominations, each pulling in 12 nods.",
       "published_at": "2026-12-05T20:48:01+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "rBQIQNoSK1k",
+      "format": "short",
+      "title": "New York or UK? The Sussexes' Next Move Revealed #Shorts",
+      "description": "Meghan Markle and Prince Harry are at a crossroads: New York or back to the UK? Watch the latest drama unfold in just 20 seconds. #Sussexes #RoyalNews #NewYork #UK #Shorts\n\nWatch next: https://www.youtube.com/watch?v=B4icWzPrhkY\n\nSource: https://cwibc.co.id/en/sussexes-uk-future-new-york",
+      "tags": [
+        "Sussexes",
+        "MeghanMarkle",
+        "PrinceHarry",
+        "RoyalFamily",
+        "NewYork",
+        "UK",
+        "RoyalNews",
+        "Shorts"
+      ],
+      "source_headline": "Sussexes Face Uncertain UK Future as New York Emerges",
+      "source_url": "https://cwibc.co.id/en/sussexes-uk-future-new-york",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "meghan",
+        "harry",
+        "sussexes",
+        "newyork"
+      ],
+      "duration_sec": 24.3,
+      "quality_score": 100,
+      "script_preview": "The royal couple's next home? New York or back to Buckingham? Find out! | Meghan and Harry are torn: Meghan wants a quiet life in the U.S., while Harry says the UK still matters. | Their family and fans are watching, and the royal press is buzzing will the Sussexes finally cross the Atlantic?",
+      "published_at": "2026-12-05T22:10:26+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
