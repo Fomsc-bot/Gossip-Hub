@@ -4,10 +4,13 @@ from __future__ import annotations
 
 import os
 import textwrap
+from io import BytesIO
 from pathlib import Path
 from typing import Optional
 
-from PIL import Image, ImageDraw, ImageEnhance, ImageFilter, ImageFont
+from PIL import Image, ImageDraw, ImageEnhance, ImageFont
+
+from agents.image_fetcher import fetch_real_image_bytes
 
 
 def _load_bold_font(size: int) -> ImageFont.ImageFont:
@@ -42,14 +45,10 @@ def create_viral_thumbnail(
         base = ImageEnhance.Contrast(base).enhance(1.18)
         base = ImageEnhance.Color(base).enhance(1.15)
     else:
-        base = Image.new("RGB", (width, height))
-        draw_bg = ImageDraw.Draw(base)
-        for y in range(height):
-            ratio = y / height
-            draw_bg.line(
-                [(0, y), (width, y)],
-                fill=(int(22 + 30 * ratio), int(12 + 12 * ratio), int(38 + 45 * ratio)),
-            )
+        img_bytes, _ = fetch_real_image_bytes(headline=headline, orientation="landscape")
+        base = Image.open(BytesIO(img_bytes)).convert("RGB").resize((width, height), Image.LANCZOS)
+        base = ImageEnhance.Contrast(base).enhance(1.18)
+        base = ImageEnhance.Color(base).enhance(1.15)
 
     # Dark vignette overlay on left/bottom for bold text pop
     overlay = Image.new("RGBA", (width, height), (0, 0, 0, 0))

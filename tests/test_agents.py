@@ -15,7 +15,7 @@ ROOT = Path(__file__).resolve().parent.parent
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
-from agents import performance_agent, pre_publish_agent, state_store, thumbnail, voice_engine
+from agents import image_fetcher, performance_agent, pre_publish_agent, state_store, thumbnail, voice_engine
 
 
 class AgentTests(unittest.TestCase):
@@ -154,10 +154,41 @@ class AgentTests(unittest.TestCase):
         self.assertNotIn("[+900 chars]", cleaned)
         self.assertIn("Shorts", cleaned)
 
+        from io import BytesIO
+        from PIL import Image
+        buf = BytesIO()
+        Image.new("RGB", (640, 480), (120, 40, 80)).save(buf, format="JPEG")
+
         thumb = self.tmp_path / "thumb.jpg"
-        thumbnail.create_viral_thumbnail("Major Star Reveals Secret", thumb)
+        with patch.object(thumbnail, "fetch_real_image_bytes", return_value=(buf.getvalue(), "https://img.example/photo.jpg")):
+            thumbnail.create_viral_thumbnail("Major Star Reveals Secret", thumb)
         self.assertTrue(thumb.exists())
         self.assertGreater(thumb.stat().st_size, 5000)
+
+    def test_image_fetcher_never_returns_gradient(self) -> None:
+        from io import BytesIO
+        from PIL import Image
+        buf = BytesIO()
+        Image.new("RGB", (800, 600), (20, 90, 140)).save(buf, format="JPEG")
+
+        # Falls back to Wikimedia/Pexels real photo if primary URL fails
+        with patch.object(image_fetcher, "download_verified_image", side_effect=[RuntimeError("403"), buf.getvalue()]), \
+             patch.object(image_fetcher, "extract_og_image_from_article", return_value="https://example.com/og.jpg"):
+            data, used = image_fetcher.fetch_real_image_bytes(
+                primary_url="https://blocked.example/img.jpg",
+                article_url="https://example.com/post",
+                headline="Taylor Swift Concert News",
+            )
+            self.assertEqual(used, "https://example.com/og.jpg")
+            self.assertGreater(len(data), 100)
+
+        # Raises instead of generating a gradient if zero real images exist
+        with patch.object(image_fetcher, "download_verified_image", side_effect=RuntimeError("fail")), \
+             patch.object(image_fetcher, "extract_og_image_from_article", return_value=""), \
+             patch.object(image_fetcher, "search_pexels_image_urls", return_value=[]), \
+             patch.object(image_fetcher, "search_wikimedia_image_urls", return_value=[]):
+            with self.assertRaises(RuntimeError):
+                image_fetcher.fetch_real_image_bytes(primary_url="", headline="No Image Anywhere")
 
     def test_performance_agent_executes_actions(self) -> None:
         now = datetime.now(timezone.utc)

@@ -28,6 +28,7 @@ from googleapiclient.http import MediaFileUpload
 from google.oauth2.credentials import Credentials
 from google.auth.transport.requests import Request
 
+from agents.image_fetcher import fetch_real_image_bytes
 from agents.pre_publish_agent import (
     audit_and_repair_video,
     create_viral_package,
@@ -343,67 +344,33 @@ def fetch_pexels_image(query: str, index: int) -> str:
         log(f"Pexels fetch failed for query '{query}': {e}")
         return ""
 
-def get_segment_image(image_source: str, query: str, index: int, article_img_url: Optional[str]) -> str:
-    """Get the visual image for a segment with layers of fallback."""
-    # 1. Try article image first if image_source is "article"
-    if image_source == "article" and article_img_url:
-        try:
-            log(f"Downloading article image for segment {index}...")
-            img_r = requests.get(article_img_url, timeout=15)
-            img_r.raise_for_status()
-            out_path = WORKDIR / f"article_image_{index}.jpg"
-            with open(out_path, "wb") as f:
-                f.write(img_r.content)
-            return str(out_path)
-        except Exception as e:
-            log(f"Failed to download article image for segment {index}: {e}")
-            
-    # 2. Try Pexels if image_source is "pexels" or if downloading the article image failed
-    if PEXELS_API_KEY and query:
+def get_segment_image(
+    image_source: str,
+    query: str,
+    index: int,
+    article_img_url: Optional[str],
+    headline: str = "",
+    article_url: str = "",
+) -> str:
+    """Get a verified real photograph for a segment (never a plain gradient)."""
+    # 1. Try Pexels first when segment explicitly requests contextual stock
+    if image_source == "pexels" and PEXELS_API_KEY and query:
         img_path = fetch_pexels_image(query, index)
         if img_path and Path(img_path).exists():
             return img_path
-        
-    # 3. Try download article image as fallback if not already tried/downloaded
-    if image_source != "article" and article_img_url:
-        try:
-            log(f"Downloading article image fallback for segment {index}...")
-            img_r = requests.get(article_img_url, timeout=15)
-            img_r.raise_for_status()
-            out_path = WORKDIR / f"article_fallback_{index}.jpg"
-            with open(out_path, "wb") as f:
-                f.write(img_r.content)
-            return str(out_path)
-        except Exception as e:
-            log(f"Failed to download article fallback image: {e}")
-            
-    # 4. Create a beautiful gradient image as the absolute fallback
-    out_path = WORKDIR / f"fallback_gradient_{index}.jpg"
-    img = Image.new('RGB', (VIDEO_W, VIDEO_H))
-    draw = ImageDraw.Draw(img)
-    
-    # Unique color palettes for each fallback slide
-    seed = index * 40
-    color_start = (
-        int(15 + (seed % 50)),
-        int(10 + ((seed * 2) % 30)),
-        int(25 + ((seed * 3) % 70))
+
+    # 2. Multi-source real photo fetcher (article image -> og:image -> Pexels -> Wikimedia)
+    img_bytes, used_url = fetch_real_image_bytes(
+        primary_url=(article_img_url or "") if image_source == "article" else "",
+        article_url=article_url,
+        headline=headline,
+        search_query=query,
+        orientation="landscape",
     )
-    color_end = (
-        int(color_start[0] + 60),
-        int(color_start[1] + 50),
-        int(color_start[2] + 80)
-    )
-    
-    for y in range(VIDEO_H):
-        ratio = y / VIDEO_H
-        r = int(color_start[0] + ratio * (color_end[0] - color_start[0]))
-        g = int(color_start[1] + ratio * (color_end[1] - color_start[1]))
-        b = int(color_start[2] + ratio * (color_end[2] - color_start[2]))
-        draw.line([(0, y), (VIDEO_W, y)], fill=(r, g, b))
-        
-    img.save(out_path, quality=95)
-    log(f"Created fallback gradient for segment {index}")
+    out_path = WORKDIR / f"segment_photo_{index}.jpg"
+    with open(out_path, "wb") as f:
+        f.write(img_bytes)
+    log(f"Fetched real photo for segment {index}: {used_url}")
     return str(out_path)
 
 # ---------------- Font Helper ----------------
@@ -613,6 +580,8 @@ def build_final_video(
     output_path: Path,
     voice: Optional[str] = None,
     voice_rate: Optional[str] = None,
+    headline: str = "",
+    article_url: str = "",
 ) -> Optional[Path]:
     """Build landscape long-form video combining images, captions, neural voiceovers, and background music."""
     log("Compiling long-form landscape video...")
@@ -642,8 +611,15 @@ def build_final_video(
 
         tts_audio_clips.append(AudioFileClip(str(tts_path)))
 
-        # 2. Curation and Visual Preparation
-        raw_img = get_segment_image(image_source, query, idx, article_img_url)
+        # 2. Curation and Visual Preparation (real photographs only)
+        raw_img = get_segment_image(
+            image_source,
+            query,
+            idx,
+            article_img_url,
+            headline=headline,
+            article_url=article_url,
+        )
         if first_raw_image is None and raw_img and Path(raw_img).exists():
             first_raw_image = Path(raw_img)
         composed_img = build_composite_slide(raw_img)
@@ -797,7 +773,7 @@ def upload_to_youtube(
 # ---------------- Cleanup Temp Files ----------------
 def cleanup():
     """Remove temporary segment assets to keep workspace clean."""
-    temp_files = list(WORKDIR.glob("*.mp3")) + list(WORKDIR.glob("*.png")) + list(WORKDIR.glob("pexels_*.jpg")) + list(WORKDIR.glob("article_image_*.jpg")) + list(WORKDIR.glob("article_fallback_*.jpg")) + list(WORKDIR.glob("fallback_gradient_*.jpg")) + list(WORKDIR.glob("composed_*.jpg")) + list(WORKDIR.glob("thumb_*.jpg"))
+    temp_files = list(WORKDIR.glob("*.mp3")) + list(WORKDIR.glob("*.png")) + list(WORKDIR.glob("pexels_*.jpg")) + list(WORKDIR.glob("article_image_*.jpg")) + list(WORKDIR.glob("article_fallback_*.jpg")) + list(WORKDIR.glob("segment_photo_*.jpg")) + list(WORKDIR.glob("composed_*.jpg")) + list(WORKDIR.glob("thumb_*.jpg"))
     for temp_file in temp_files:
         try:
             # Don't delete background_music.mp3 or last_titles.txt
@@ -833,6 +809,8 @@ def main():
             out_video,
             voice=package["voice"],
             voice_rate=package["voice_rate"],
+            headline=news_title,
+            article_url=article_url,
         )
 
         # Step 4: Generate high-CTR thumbnail

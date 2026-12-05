@@ -27,6 +27,7 @@ from googleapiclient.http import MediaFileUpload
 from google.oauth2.credentials import Credentials
 from google.auth.transport.requests import Request
 
+from agents.image_fetcher import fetch_real_image_bytes
 from agents.pre_publish_agent import (
     audit_and_repair_video,
     create_viral_package,
@@ -397,60 +398,44 @@ def fetch_image_bytes(url: str, timeout: int = 30, retries: int = 3) -> bytes:
     
     raise RuntimeError(f"Failed to fetch image after {retries} attempts")
 
-def get_fallback_image() -> Image.Image:
-    """Create a fallback gradient background image."""
-    img = Image.new('RGB', (VIDEO_W, VIDEO_H))
-    draw = ImageDraw.Draw(img)
-    
-    # Create gradient
-    for y in range(VIDEO_H):
-        r = int(30 + (y / VIDEO_H) * 50)
-        g = int(40 + (y / VIDEO_H) * 40)
-        b = int(50 + (y / VIDEO_H) * 30)
-        draw.line([(0, y), (VIDEO_W, y)], fill=(r, g, b))
-    
-    return img
-
 # ---------------- Background preparation ----------------
-def fetch_and_prepare_bg(image_url: str) -> str:
-    """Download and prepare background image with fallback."""
-    if not image_url:
-        log("No image URL provided, using fallback")
-        bg_img = get_fallback_image()
+def fetch_and_prepare_bg(
+    image_url: str,
+    headline: str = "",
+    article_url: str = "",
+) -> str:
+    """Download and prepare background image using real photographs only (never gradients)."""
+    img_bytes, used_url = fetch_real_image_bytes(
+        primary_url=image_url or "",
+        article_url=article_url,
+        headline=headline,
+        orientation="portrait",
+    )
+    img = Image.open(BytesIO(img_bytes)).convert("RGB")
+    log(f"Successfully fetched real image ({img.width}x{img.height}): {used_url}")
+
+    # Create blurred photo background
+    bg_img = img.resize((VIDEO_W, VIDEO_H), Image.LANCZOS).filter(
+        ImageFilter.GaussianBlur(40)
+    )
+
+    # Calculate and paste foreground
+    img_ratio = img.width / img.height
+    target_ratio = VIDEO_W / VIDEO_H
+
+    if img_ratio > target_ratio:
+        fg_width = VIDEO_W
+        fg_height = int(fg_width / img_ratio)
     else:
-        try:
-            img_bytes = fetch_image_bytes(image_url)
-            img = Image.open(BytesIO(img_bytes)).convert("RGB")
-            log(f"Successfully fetched image: {image_url}")
-            
-            # Create blurred background
-            bg_img = img.resize((VIDEO_W, VIDEO_H), Image.LANCZOS).filter(
-                ImageFilter.GaussianBlur(40)
-            )
-            
-            # Calculate and paste foreground
-            img_ratio = img.width / img.height
-            target_ratio = VIDEO_W / VIDEO_H
-            
-            if img_ratio > target_ratio:
-                fg_width = VIDEO_W
-                fg_height = int(fg_width / img_ratio)
-            else:
-                fg_height = VIDEO_H
-                fg_width = int(fg_height * img_ratio)
-            
-            fg = img.resize((fg_width, fg_height), Image.LANCZOS)
-            
-            x = (VIDEO_W - fg_width) // 2
-            y = (VIDEO_H - fg_height) // 2
-            bg_img.paste(fg, (x, y))
-            
-        except Exception as e:
-            log(f"Error processing image from URL {image_url}: {e}")
-            log("Using fallback image")
-            bg_img = get_fallback_image()
-    
-    # Save the final image
+        fg_height = VIDEO_H
+        fg_width = int(fg_height * img_ratio)
+
+    fg = img.resize((fg_width, fg_height), Image.LANCZOS)
+
+    x = (VIDEO_W - fg_width) // 2
+    y = (VIDEO_H - fg_height) // 2
+    bg_img.paste(fg, (x, y))
+
     out_path = WORKDIR / "bg.jpg"
     bg_img.save(out_path, quality=95, optimize=True)
     log(f"Background saved to: {out_path}")
@@ -733,8 +718,8 @@ def main():
         log(f"YouTube title: {yt_title}")
         log(f"Script lines: {len(lines)} | Voice: {package['voice']}")
         
-        # Step 3: Prepare background
-        bg_path = fetch_and_prepare_bg(img_url)
+        # Step 3: Prepare real-photo background (never gradient)
+        bg_path = fetch_and_prepare_bg(img_url, headline=title, article_url=url)
         
         # Step 4: Create neural TTS
         tts_paths, durations = create_tts(lines, voice=package["voice"], rate=package["voice_rate"])
