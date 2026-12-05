@@ -79,9 +79,10 @@ def clean_text(text: str) -> str:
         return ""
     text = html.unescape(str(text))
     text = re.sub(r"\[\+\d+\s*chars\]", "", text, flags=re.IGNORECASE)
-    text = re.sub(r"[\x00-\x1f\x7f-\x9f]", "", text)
-    text = re.sub(r"\s+", " ", text).strip(" \"'")
-    return text
+    text = re.sub(r"[\x00-\x08\x0b-\x1f\x7f-\x9f]", "", text)
+    text = re.sub(r"[ \t]+", " ", text)
+    text = re.sub(r"\n{3,}", "\n\n", text)
+    return text.strip(" \"'\n")
 
 
 def fetch_google_news_rss(limit: int = 12) -> List[Dict[str, Any]]:
@@ -427,7 +428,7 @@ Return a raw JSON object with this exact schema:
             if top_vid:
                 desc += f"\n\nWatch next: https://www.youtube.com/watch?v={top_vid}"
             if source_url:
-                desc += f"\nSource: {source_url}"
+                desc += f"\n\nSource: {source_url}"
             tags = [clean_text(str(t)) for t in (llm_data.get("tags") or []) if clean_text(str(t))][:15]
             if video_format == "short" and "shorts" not in [t.lower() for t in tags]:
                 tags.insert(0, "shorts")
