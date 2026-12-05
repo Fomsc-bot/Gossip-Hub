@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-05T20:29:01+00:00",
+  "last_updated_utc": "2026-12-05T20:48:01+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -1843,6 +1843,52 @@
         "checked_at": "2026-12-05T20:28:48+00:00"
       },
       "performance_tier": "STALLED_NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "mw_eUrShbLg",
+      "format": "short",
+      "title": "The Odyssey's 19 Nods Break Record — Who Will Win? #Shorts",
+      "description": "The 2027 Critics Choice Awards just announced record-breaking nominations! 'The Odyssey' tops the list with 19 nods, while 'East of Eden' and 'The Diplomat' lead TV. Watch the full list and see who might win. #CriticsChoice #Oscars #FilmAwards #TheOdyssey\n\nWatch next: https://www.youtube.com/watch?v=B4icWzPrhkY\n\nSource: https://variety.com/2026/film/awards/critics-choice-awards-2027-nominations-full-list-1236965818/",
+      "tags": [
+        "shorts",
+        "CriticsChoice",
+        "TheOdyssey",
+        "EastOfEden",
+        "TheDiplomat",
+        "FilmAwards",
+        "TVNominations",
+        "Oscars2027",
+        "MovieNods"
+      ],
+      "source_headline": "Critics Choice Awards 2027 Nominations: ‘The Odyssey’ Breaks All-Time Record With 19 Nods; ‘East of Eden’ and ‘The Diplomat’ Lead TV - Variety",
+      "source_url": "https://variety.com/2026/film/awards/critics-choice-awards-2027-nominations-full-list-1236965818/",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "critics choice",
+        "the odyssey",
+        "record",
+        "tv"
+      ],
+      "duration_sec": 27.58,
+      "quality_score": 100,
+      "script_preview": "Did you know the 2027 Critics Choice nominations just shattered every record? | The epic film 'The Odyssey' just snagged 19 nominations, breaking the all-time Critics Choice record. | Meanwhile, 'East of Eden' and 'The Diplomat' are dominating the TV nominations, each pulling in 12 nods.",
+      "published_at": "2026-12-05T20:48:01+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
       "metadata_revisions": 0,
       "last_optimized_at": "",
       "engagement_comment_posted": false,
