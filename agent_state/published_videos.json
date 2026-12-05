@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-05T07:51:53+00:00",
+  "last_updated_utc": "2026-12-05T07:57:53+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -1407,6 +1407,52 @@
       "quality_score": 90,
       "script_preview": "Everyone is talking about this right now, and for good reason. Today on Gossip Hub, we are breaking down why Ex-Loose Women star Lisa Maxwell devastated as daughter s cause of death revealed. | Lisa Maxwell s daughter Beau died while studying in New York City last month | Fans across social media immediately started connecting the dots, pointing out how fast this situation escalated behind the sce",
       "published_at": "2026-12-05T07:51:53+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "-aHUSkYZo84",
+      "format": "short",
+      "title": "Nakoa-Wolf's Mom's Secret Dune Audition Hack! #Shorts",
+      "description": "Nakoa-Wolf reveals how his mother, Lisa Bonet, gave him the perfect advice before auditioning for Dune: Part Three. Learn the secret that made him stand out on set. #NakoaWolf #Dune #LisaBonet #Hollywood #E!News\n\nWatch next: https://www.youtube.com/watch?v=B4icWzPrhkY\n\nSource: https://www.eonline.com/news/1438594/nakoa-wolf-momoa-reveals-mom-lisa-bonets-advice-before-dune-audition",
+      "tags": [
+        "shorts",
+        "NakoaWolf",
+        "LisaBonet",
+        "Dune",
+        "JasonMomoa",
+        "Hollywood",
+        "MovieCasting",
+        "Entertainment",
+        "E!News"
+      ],
+      "source_headline": "Jason Momoa, Lisa Bonet's Son Nakoa-Wolf Reveals How His Mom Helped Him Clinch Dune Role - E! News",
+      "source_url": "https://www.eonline.com/news/1438594/nakoa-wolf-momoa-reveals-mom-lisa-bonets-advice-before-dune-audition",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "nakoawolf",
+        "lisabonet",
+        "dune",
+        "momoa"
+      ],
+      "duration_sec": 28.54,
+      "quality_score": 100,
+      "script_preview": "What did Nakoa-Wolf's mom whisper that landed him a role in Dune? | Momoa says his mom, Lisa Bonet, told him to 'just be yourself' before auditioning for Dune: Part Three. | He swore it made him stand out, but what secret advice did she actually give?",
+      "published_at": "2026-12-05T07:57:53+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
