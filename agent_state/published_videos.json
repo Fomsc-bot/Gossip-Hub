@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-05T11:03:28+00:00",
+  "last_updated_utc": "2026-12-05T12:10:19+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -1615,6 +1615,42 @@
       "quality_score": 0,
       "script_preview": "",
       "published_at": "2026-12-05T11:03:28+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "kp6vJY3OJqI",
+      "format": "short",
+      "title": "Al Jardine's Shocking Secret About Mike Love's Legacy #Shorts #Shorts",
+      "description": "Variety reports on Al Jardine’s emotional reaction to Mike Love’s passing and his memories of the Beach Boys’ creative chemistry that shaped pop music for gener\n\nAl Jardine Reflects on the Loss of Beach Boys Co‑Founder Mike Love\n\nVariety reports on Al Jardine’s emotional reaction to Mike Love’s passing and his memories of the Beach Boys’ creative chemistry that shaped pop music for gener\n\nRead the full story: https://gossiphubofficial.blogspot.com/2026/12/al-jardine-reflects-on-loss-of-beach.html\n\n#GossipHub #EntertainmentNews #BeachBoys #MusicLegacy #AlJardine #MikeLove",
+      "tags": [
+        "shorts",
+        "gossiphub",
+        "entertainment",
+        "celebrity"
+      ],
+      "source_headline": "Al Jardine's Shocking Secret About Mike Love's Legacy #Shorts",
+      "source_url": "",
+      "voice": "",
+      "hook_style": "",
+      "topic_keywords": [],
+      "duration_sec": 0.0,
+      "quality_score": 0,
+      "script_preview": "",
+      "published_at": "2026-12-05T12:10:19+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
