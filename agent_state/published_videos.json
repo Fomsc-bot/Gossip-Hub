@@ -1,6 +1,53 @@
 {
   "schema_version": 1,
   "channel_id": "",
-  "last_updated_utc": "",
-  "videos": []
+  "last_updated_utc": "2026-12-05T07:21:57+00:00",
+  "videos": [
+    {
+      "video_id": "oqFVgLPDeGE",
+      "format": "short",
+      "title": "Did Alexa Bliss Hide a PR Stunt? #Shorts",
+      "description": "Alexa Bliss calls out the toxic backlash after her Survivor Series injury and hints at a secret plan. Find out if it's a PR stunt or real recovery. #WWE #AlexaBliss #SurvivorSeries #ShortsSource: https://sports.yahoo.com/wrestling/articles/wwe-alexa-bliss-calls-toxic-191526143.html",
+      "tags": [
+        "shorts",
+        "Alexa Bliss",
+        "WWE",
+        "Survivor Series",
+        "WWE injury",
+        "PR stunt",
+        "Wrestling drama",
+        "WWE backstage",
+        "WWE short"
+      ],
+      "source_headline": "WWE’s Alexa Bliss Calls Out ‘Toxic’ Response to Her Shocking Injury at Survivor Series: WarGames",
+      "source_url": "https://sports.yahoo.com/wrestling/articles/wwe-alexa-bliss-calls-toxic-191526143.html",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "alexa bliss",
+        "survivor series",
+        "wwe injury",
+        "pr stunt"
+      ],
+      "duration_sec": 22.55,
+      "quality_score": 100,
+      "script_preview": "Alexa Bliss just called out the \"toxic\" backlash after her Survivor Series injury and you won't believe her reaction. | She blasted rumors, said nobody's at fault, and promised a quick comeback with her squad. | But did she really have a secret plan? The backstage footage suggests something even bigger.",
+      "published_at": "2026-12-05T07:21:57+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    }
+  ]
 }
