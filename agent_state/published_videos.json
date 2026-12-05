@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-05T22:10:26+00:00",
+  "last_updated_utc": "2026-12-05T22:29:15+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -1924,6 +1924,42 @@
       "quality_score": 100,
       "script_preview": "The royal couple's next home? New York or back to Buckingham? Find out! | Meghan and Harry are torn: Meghan wants a quiet life in the U.S., while Harry says the UK still matters. | Their family and fans are watching, and the royal press is buzzing will the Sussexes finally cross the Atlantic?",
       "published_at": "2026-12-05T22:10:26+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "bLWITr72h4E",
+      "format": "short",
+      "title": "Chi McBride’s Sudden Death: What Really Happened? #Shorts #Shorts",
+      "description": "Chi McBride, famed for roles on \"Boston Public\" and \"Hawaii Five-0,\" has died at 65. Union reps confirmed the death, but details remain sparse.\n\nActor Chi McBride, Known for \"Boston Public\" and \"Hawaii Five-0,\" Dies at 65\n\nChi McBride, famed for roles on \"Boston Public\" and \"Hawaii Five-0,\" has died at 65. Union reps confirmed the death, but details remain sparse.\n\nRead the full story: https://gossiphubofficial.blogspot.com/2026/12/actor-chi-mcbride-known-for-boston.html\n\n#GossipHub #EntertainmentNews #ChiMcBride #Entertainment #TelevisionActors #Obituaries",
+      "tags": [
+        "shorts",
+        "gossiphub",
+        "entertainment",
+        "celebrity"
+      ],
+      "source_headline": "Chi McBride’s Sudden Death: What Really Happened? #Shorts",
+      "source_url": "",
+      "voice": "",
+      "hook_style": "",
+      "topic_keywords": [],
+      "duration_sec": 0.0,
+      "quality_score": 0,
+      "script_preview": "",
+      "published_at": "2026-12-05T22:29:15+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
