@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-05T08:13:22+00:00",
+  "last_updated_utc": "2026-12-05T09:24:43+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -1498,6 +1498,51 @@
       "quality_score": 100,
       "script_preview": "Picture this: Meghan Markle, the former Hollywood star, steps into the spotlight again this time, not with a charity gala but a cozy, intimate snapshot of her and Prince Harry lounging by a crackling fireplace in their newly minted UK home. Why does this matter now? Because every glance into that photo whispers a secret about the couple s private life, a narrative that could rewrite the royal saga",
       "published_at": "2026-12-05T08:13:22+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "12xvxjjw95k",
+      "format": "short",
+      "title": "Critics Choice 2027: 'You Can See Everything' Wins History-Making Award! #Shorts",
+      "description": "The 2027 Critics Choice Awards delivered jaw‑dropping moments, from 'You Can See Everything' breaking records to Emily Blunt's unexpected nod and the shocking snub of 'Obsession'. Dive into the drama and find out who stole the spotlight. #CriticsChoice #FilmAwards #EmilyBlunt #YouCanSeeEverything #Obsession\n\nWatch next: https://www.youtube.com/watch?v=B4icWzPrhkY\n\nSource: https://www.yahoo.com/entertainment/movies/article/critics-choice-awards-2027-surprises-and-snubs-you-can-see-everything-makes-history-emily-blunts-out-of-nowhere-nod-and-obsession-snubbed-193551295.html",
+      "tags": [
+        "CriticsChoice",
+        "2027",
+        "EmilyBlunt",
+        "Obsession",
+        "FilmAwards",
+        "History",
+        "AwardDrama",
+        "Shorts"
+      ],
+      "source_headline": "Critics Choice Awards 2027 surprises and snubs: 'You Can See Everything' makes history, Emily Blunt's out-of-nowhere nod and 'Obsession' snubbed",
+      "source_url": "https://www.yahoo.com/entertainment/movies/article/critics-choice-awards-2027-surprises-and-snubs-you-can-see-everything-makes-history-emily-blunts-out-of-nowhere-nod-and-obsession-snubbed-193551295.html",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "shock_reveal",
+      "topic_keywords": [
+        "criticschoice",
+        "2027",
+        "emilyblunt",
+        "history"
+      ],
+      "duration_sec": 41.58,
+      "quality_score": 100,
+      "script_preview": "You won t believe who finally broke the Critics Choice record this year! | At the 2027 Critics Choice Awards, the film 'You Can See Everything' shattered all expectations, clinching a historic win that no one saw coming. The ceremony was a whirlwind of surprises, including a sudden nod to Emily Blunt that left fans buzzing. | But the night took an unexpected turn when 'Obsession' a fan favorite wa",
+      "published_at": "2026-12-05T09:24:43+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
