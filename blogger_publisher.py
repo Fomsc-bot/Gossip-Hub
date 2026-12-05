@@ -132,7 +132,21 @@ def publish_youtube_short(main3, video_path, title: str, summary: str, caption: 
     main3.YT_CLIENT_ID = os.environ["YT_CLIENT_ID"]
     main3.YT_CLIENT_SECRET = os.environ["YT_CLIENT_SECRET"]
     main3.YT_REFRESH_TOKEN = os.environ["YT_REFRESH_TOKEN"]
-    main3.upload_to_youtube(video_path, title_with_short_tag, description)
+    video_id = main3.upload_to_youtube(video_path, title_with_short_tag, description)
+    if video_id:
+        try:
+            from agents.state_store import record_published_video
+
+            record_published_video(
+                video_id=video_id,
+                video_format="short",
+                title=title_with_short_tag,
+                description=description,
+                tags=["shorts", "gossiphub", "entertainment", "celebrity"],
+                source_headline=title,
+            )
+        except Exception as exc:
+            print(f"Warning: could not record Blogger YouTube Short state: {exc}", flush=True)
 
 
 def publish_social_posts(title: str, summary: str, labels: list[str], post_url: str, image_url: str) -> None:

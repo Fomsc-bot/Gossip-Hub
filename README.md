@@ -12,23 +12,25 @@ These are the workflows documented here:
 
 | Workflow | Purpose | Runs |
 |---|---|---|
-| [Test (`test1.yml`)](https://github.com/Fomsc-bot/Gossip-Hub/actions/workflows/test1.yml) | Runs `main3.py` to create and upload a YouTube Short. | Scheduled and manual (`workflow_dispatch`) |
-| [Facebook Reels (`facebook_reels.yml`)](https://github.com/Fomsc-bot/Gossip-Hub/actions/workflows/facebook_reels.yml) | Renders a short and publishes it to the Facebook Page using Playwright. | Scheduled and manual |
-| [Blogger (`publish_blogger.yml`)](https://github.com/Fomsc-bot/Gossip-Hub/actions/workflows/publish_blogger.yml) | Publishes a Blogger article and then shares related content to connected social platforms. | Scheduled and manual |
-| [Long-form video (`run_long.yml`)](https://github.com/Fomsc-bot/Gossip-Hub/actions/workflows/run_long.yml) | Runs `main_long.py` to create and upload a long-form YouTube video. | Scheduled and manual |
+| [Test (`test1.yml`)](https://github.com/Fomsc-bot/Gossip-Hub/actions/workflows/test1.yml) | Runs `main3.py` with the Pre-Publish Agent to create, audit, and upload a YouTube Short. | Scheduled and manual (`workflow_dispatch`) |
+| [Blogger (`publish_blogger.yml`)](https://github.com/Fomsc-bot/Gossip-Hub/actions/workflows/publish_blogger.yml) | Publishes a Blogger article and shares related content to connected social platforms. | Scheduled and manual |
+| [Long-form video (`run_long.yml`)](https://github.com/Fomsc-bot/Gossip-Hub/actions/workflows/run_long.yml) | Runs `main_long.py` with the Pre-Publish Agent to create, audit, and upload a long-form YouTube video. | Scheduled and manual |
+| [Performance & Growth Agent (`viral_growth_agent.yml`)](https://github.com/Fomsc-bot/Gossip-Hub/actions/workflows/viral_growth_agent.yml) | Runs `agents/performance_agent.py` to pull YouTube metrics, optimize underperforming metadata/comments/thumbnails, queue viral follow-ups, and update `agent_state/viral_strategy.json`. | Every 6 hours and manual (`dry_run` supported) |
 
 To run one manually, open its workflow page, choose **Run workflow**, select the branch, and start the run. Automated schedules use UTC in the workflow files.
 
 ## How content is made
 
-The Python pipeline uses NewsAPI and/or GNews to find entertainment stories, generates narration, creates voice-over audio, and renders video assets. The Facebook Reels workflow uses Playwright to operate the Facebook Reel composer. The other publishing integrations use the platform APIs configured for each workflow.
+The Python pipeline uses NewsAPI, GNews, and Google News RSS to find entertainment stories, runs two **100% free autonomous AI agents** (`agents/pre_publish_agent.py` and `agents/performance_agent.py`) powered by free-tier Groq/Gemini LLMs, free `edge-tts` neural voices (with `gTTS` fallback), and `ffmpeg`/`ffprobe` quality gates, and shares persistent learning memory via `agent_state/`.
 
 The main entry points are:
 
-- `main3.py` — YouTube Shorts pipeline used by `test1.yml`.
-- `facebook_main.py` and `fb_playwright_poster.py` — Facebook Reel rendering and browser publishing.
+- `main3.py` — YouTube Shorts pipeline used by `test1.yml` (integrated with the Pre-Publish Agent).
+- `main_long.py` — long-form YouTube video pipeline used by `run_long.yml` (integrated with the Pre-Publish Agent).
 - `blogger_publisher.py` — Blogger article and related social publishing.
-- `main_long.py` — long-form YouTube video pipeline.
+- `agents/pre_publish_agent.py` — Pre-Publish Viral Quality & Production Agent (ranks viral stories, crafts CTR titles/scripts/tags, synthesizes neural voices, and runs full MP4/audio/frame QA before upload).
+- `agents/performance_agent.py` — Autonomous Performance & Growth Agent (tracks YouTube metrics/comments, updates underperforming titles/descriptions/tags/thumbnails, posts engagement comments, queues viral breakouts, and dispatches follow-up workflows).
+- `scripts/authorize_youtube_agent.py` — Optional one-time local helper if your `YT_REFRESH_TOKEN` only has `youtube.upload` scope and needs `youtube.force-ssl` + `yt-analytics.readonly` to unlock live YouTube edits and analytics.
 
 Generated and intermediate files are stored under `work/` and are excluded from Git.
 

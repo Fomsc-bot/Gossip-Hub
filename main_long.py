@@ -25,6 +25,17 @@ from googleapiclient.http import MediaFileUpload
 from google.oauth2.credentials import Credentials
 from google.auth.transport.requests import Request
 
+from agents.pre_publish_agent import (
+    audit_and_repair_video,
+    create_viral_package,
+    fetch_google_news_rss,
+    rank_candidate_articles,
+    select_voice_profile,
+)
+from agents.state_store import record_published_video
+from agents.thumbnail import create_viral_thumbnail
+from agents.voice_engine import synthesize_line
+
 # ---------------- Safely Configure Gemini ----------------
 genai = None
 GEMINI_API_KEY = os.getenv("GEMINI_API_KEY")
@@ -156,52 +167,51 @@ def validate_image_url(url: str) -> bool:
     return False
 
 def get_news_article(max_attempts: int = 15) -> Tuple[str, str, str, str, str]:
-    """Fetch a news article with a valid image URL."""
-    attempts = 0
-    articles = []
-    
-    # Collect articles from both sources
+    """Fetch and rank the highest-viral-potential entertainment article for long-form."""
+    articles: List[dict] = []
+
     if NEWS_API_KEY:
         articles.extend(_try_newsapi_fetch())
     if GNEWS_API_KEY:
         articles.extend(_try_gnews_fetch())
-        
+    if len(articles) < 5:
+        articles.extend(fetch_google_news_rss(limit=12))
+
     if not articles:
         raise RuntimeError("No articles fetched from any source. Ensure API keys are set correctly.")
-    
-    # Shuffle for variety
-    random.shuffle(articles)
-    
-    for art in articles:
+
+    ranked = rank_candidate_articles(articles, extra_duplicate_fn=has_uploaded, require_image=True)
+    if not ranked:
+        ranked = rank_candidate_articles(articles, extra_duplicate_fn=has_uploaded, require_image=False)
+
+    attempts = 0
+    for art in ranked:
         if attempts >= max_attempts:
             break
-            
         try:
             title = sanitize_text(art.get("title", ""))
             if not title or has_uploaded(title):
                 continue
-                
-            img_url = art.get("urlToImage") or art.get("image")
-            if not img_url or not validate_image_url(img_url):
-                continue
-                
+
+            img_url = art.get("urlToImage") or art.get("image") or ""
+            if img_url and not validate_image_url(img_url):
+                img_url = ""
+
             description = sanitize_text(art.get("description", ""))
             url = art.get("url") or art.get("link") or ""
-            
+
             lead = ""
-            if url and url.startswith(('http://', 'https://')):
+            if url and url.startswith(("http://", "https://")):
                 lead = fetch_article_lead(url)
-                time.sleep(0.5)
-            
-            log(f"Selected article for long-form: {title[:60]}...")
-            log(f"Article Image URL: {img_url}")
+                time.sleep(0.3)
+
+            log(f"Selected ranked article (score={art.get('_viral_score', 0)}): {title[:60]}...")
             return title, description, img_url, url, lead
-            
         except Exception as e:
             log(f"Error processing article attempt: {e}")
             attempts += 1
             continue
-            
+
     raise RuntimeError("No valid un-uploaded articles found with images after max attempts.")
 
 # ---------------- Script Generator (Gemini + Fallback) ----------------
@@ -594,46 +604,56 @@ def build_composite_slide(image_path: str) -> str:
     bg.save(out_path, quality=95)
     return str(out_path)
 
-def build_final_video(segments: List[dict], article_img_url: Optional[str], output_path: Path) -> None:
-    """Build landscape long-form video combining images, captions, voiceovers, and background music."""
+def build_final_video(
+    segments: List[dict],
+    article_img_url: Optional[str],
+    output_path: Path,
+    voice: Optional[str] = None,
+    voice_rate: Optional[str] = None,
+) -> Optional[Path]:
+    """Build landscape long-form video combining images, captions, neural voiceovers, and background music."""
     log("Compiling long-form landscape video...")
-    
+    if not voice or not voice_rate:
+        default_voice, default_rate = select_voice_profile("long")
+        voice = voice or default_voice
+        voice_rate = voice_rate or default_rate
+
     segment_clips = []
     tts_audio_clips = []
-    
+    first_raw_image: Optional[Path] = None
+
     for i, seg in enumerate(segments):
         idx = seg["segment_index"]
         text = seg["narration"]
         image_source = seg.get("image_source", "pexels")
-        query = seg["search_query"]
+        query = seg.get("search_query", "")
         caption = seg["caption"]
-        
-        # 1. TTS Generation
+
+        # 1. Free Neural TTS Generation (edge-tts with gTTS fallback)
         tts_path = WORKDIR / f"tts_{idx}.mp3"
-        tts = gTTS(text=text, lang="en", slow=False)
-        tts.save(str(tts_path))
-        
-        # Get voiceover duration
-        audio_clip = AudioFileClip(str(tts_path))
-        dur = audio_clip.duration + 0.5 # Add small buffer pause
-        audio_clip.close()
-        
-        # Save audio clips for concatenation
+        ok, engine, clip_dur = synthesize_line(text, tts_path, voice=voice, rate=voice_rate)
+        if not ok:
+            raise RuntimeError(f"TTS failed on long-form segment {idx}")
+        log(f"Segment {idx} voiced via {engine} ({clip_dur:.1f}s)")
+        dur = clip_dur + 0.45
+
         tts_audio_clips.append(AudioFileClip(str(tts_path)))
-        
+
         # 2. Curation and Visual Preparation
         raw_img = get_segment_image(image_source, query, idx, article_img_url)
+        if first_raw_image is None and raw_img and Path(raw_img).exists():
+            first_raw_image = Path(raw_img)
         composed_img = build_composite_slide(raw_img)
-        
+
         # 3. Create Slide Clip (Ken Burns Zoom effect)
         slide_clip = ImageClip(composed_img).set_duration(dur).fx(
-            vfx.resize, lambda t: 1.0 + 0.03 * (t / dur)
+            vfx.resize, lambda t, d=dur: 1.0 + 0.03 * (t / max(d, 0.1))
         )
-        
+
         # 4. Overlay Subtitle Card
         caption_img = create_landscape_caption(caption, idx)
         caption_clip = ImageClip(caption_img).set_duration(dur).set_position(("center", "center"))
-        
+
         # Composite Visual elements for the segment
         segment_video = CompositeVideoClip([slide_clip, caption_clip], size=(VIDEO_W, VIDEO_H))
         segment_clips.append(segment_video)
@@ -691,10 +711,22 @@ def build_final_video(segments: List[dict], article_img_url: Optional[str], outp
         clip.close()
     final_video.close()
     log(f"Long-form video generated successfully: {output_path}")
+    return first_raw_image
+
 
 # ---------------- YouTube Upload ----------------
-def upload_to_youtube(video_path: Path, title: str, description: str) -> str:
-    """Upload landscape video to YouTube as public long-form video."""
+def upload_to_youtube(
+    video_path: Path,
+    title: str,
+    description: str,
+    tags: Optional[List[str]] = None,
+    thumbnail_path: Optional[Path] = None,
+) -> str:
+    """Verify long-form video via Pre-Publish QA Gate and upload to YouTube."""
+    approved, qa_report = audit_and_repair_video(Path(video_path), video_format="long")
+    if not approved:
+        raise RuntimeError(f"Pre-Publish Video QA blocked long-form upload: {qa_report.get('failures')}")
+
     if not YT_REFRESH_TOKEN:
         log("YT_REFRESH_TOKEN missing. Skipping upload.")
         return ""
@@ -712,12 +744,13 @@ def upload_to_youtube(video_path: Path, title: str, description: str) -> str:
         creds.refresh(Request())
         youtube = build("youtube", "v3", credentials=creds, cache_discovery=False)
         
+        final_tags = tags or ["entertainment", "celebrity gossip", "news update", "hollywood", "gossiphub"]
         body = {
             "snippet": {
-                "title": title[:100], # YouTube limit
-                "description": description,
-                "tags": ["entertainment", "celebrity gossip", "news update", "hollywood", "gossiphub"],
-                "categoryId": "24" # Entertainment
+                "title": title[:100],
+                "description": description[:4900],
+                "tags": final_tags[:15],
+                "categoryId": "24"
             },
             "status": {
                 "privacyStatus": "public",
@@ -741,6 +774,17 @@ def upload_to_youtube(video_path: Path, title: str, description: str) -> str:
                 
         video_id = response.get("id", "")
         log(f"Video uploaded successfully! Video ID: {video_id}")
+
+        if video_id and thumbnail_path and Path(thumbnail_path).exists():
+            try:
+                youtube.thumbnails().set(
+                    videoId=video_id,
+                    media_body=MediaFileUpload(str(thumbnail_path), mimetype="image/jpeg"),
+                ).execute()
+                log("Custom high-CTR thumbnail uploaded successfully.")
+            except Exception as thumb_exc:
+                log(f"Thumbnail upload skipped (best-effort): {thumb_exc}")
+
         return video_id
         
     except Exception as e:
@@ -750,7 +794,7 @@ def upload_to_youtube(video_path: Path, title: str, description: str) -> str:
 # ---------------- Cleanup Temp Files ----------------
 def cleanup():
     """Remove temporary segment assets to keep workspace clean."""
-    temp_files = list(WORKDIR.glob("*.mp3")) + list(WORKDIR.glob("*.png")) + list(WORKDIR.glob("pexels_*.jpg")) + list(WORKDIR.glob("article_image_*.jpg")) + list(WORKDIR.glob("article_fallback_*.jpg")) + list(WORKDIR.glob("fallback_gradient_*.jpg")) + list(WORKDIR.glob("composed_*.jpg"))
+    temp_files = list(WORKDIR.glob("*.mp3")) + list(WORKDIR.glob("*.png")) + list(WORKDIR.glob("pexels_*.jpg")) + list(WORKDIR.glob("article_image_*.jpg")) + list(WORKDIR.glob("article_fallback_*.jpg")) + list(WORKDIR.glob("fallback_gradient_*.jpg")) + list(WORKDIR.glob("composed_*.jpg")) + list(WORKDIR.glob("thumb_*.jpg"))
     for temp_file in temp_files:
         try:
             # Don't delete background_music.mp3 or last_titles.txt
@@ -761,24 +805,63 @@ def cleanup():
 
 # ---------------- MAIN PIPELINE ----------------
 def main():
-    log("Starting Gossip Hub Long-form Video Pipeline...")
+    log("Starting Gossip Hub Long-form Video Pipeline with Pre-Publish Agent...")
     
     try:
-        # Step 1: News retrieval
+        # Step 1: News retrieval & viral ranking
         news_title, desc, img_url, article_url, lead = get_news_article()
         
-        # Step 2: Generate detailed narration script via Gemini
-        yt_title, segments = generate_script_with_gemini(news_title, desc, lead)
+        # Step 2: Generate viral creative package via Pre-Publish Agent
+        package = create_viral_package(
+            headline=news_title,
+            description=desc,
+            lead=lead,
+            source_url=article_url,
+            video_format="long",
+        )
+        yt_title = package["title"]
+        segments = package["segments"]
         
-        # Step 3: Compile final video
+        # Step 3: Compile final video with neural voiceover
         out_video = WORKDIR / "final_long_form.mp4"
-        build_final_video(segments, img_url, out_video)
+        hero_img = build_final_video(
+            segments,
+            img_url,
+            out_video,
+            voice=package["voice"],
+            voice_rate=package["voice_rate"],
+        )
+
+        # Step 4: Generate high-CTR thumbnail
+        thumb_path = WORKDIR / "thumb_long_form.jpg"
+        create_viral_thumbnail(yt_title, thumb_path, bg_image_path=hero_img, badge_text="GOSSIP HUB")
         
-        # Step 4: Upload to YouTube
-        yt_desc = f"{desc or lead}\n\nRead the full story here: {article_url}\n\nSubscribe to Gossip Hub for daily entertainment updates!"
-        upload_to_youtube(out_video, yt_title, yt_desc)
+        # Step 5: Pre-Publish QA Gate + Upload to YouTube
+        yt_desc = package["description"]
+        video_id = upload_to_youtube(
+            out_video,
+            yt_title,
+            yt_desc,
+            tags=package["tags"],
+            thumbnail_path=thumb_path,
+        )
         
-        # Step 5: Prevent duplicate runs
+        # Step 6: Record uploaded video for Performance Agent tracking & deduplication
+        record_published_video(
+            video_id=video_id,
+            video_format="long",
+            title=yt_title,
+            description=yt_desc,
+            tags=package["tags"],
+            source_headline=news_title,
+            source_url=article_url,
+            voice=package["voice"],
+            hook_style=package.get("hook_style", ""),
+            topic_keywords=package.get("topic_keywords", []),
+            duration_sec=0.0,
+            quality_score=package.get("quality_score", 0),
+            script_lines=[s.get("narration", "") for s in segments],
+        )
         save_uploaded(news_title)
         log("Long-form video pipeline completed successfully!")
         

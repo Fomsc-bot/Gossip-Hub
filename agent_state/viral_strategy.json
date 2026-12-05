@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "last_updated_utc": "",
+  "preferred_voices": {
+    "short": [
+      "en-US-AndrewMultilingualNeural",
+      "en-US-AriaNeural",
+      "en-US-GuyNeural"
+    ],
+    "long": [
+      "en-US-BrianNeural",
+      "en-US-JennyNeural",
+      "en-US-AndrewMultilingualNeural"
+    ]
+  },
+  "voice_rates": {
+    "short": "+8%",
+    "long": "+2%"
+  },
+  "voice_performance": {},
+  "winning_keywords": [
+    "shocking",
+    "revealed",
+    "secret",
+    "drama",
+    "viral",
+    "exclusive",
+    "breakup",
+    "feud",
+    "controversy"
+  ],
+  "avoid_keywords": [],
+  "winning_hook_styles": [
+    "curiosity_gap",
+    "shock_reveal",
+    "contrarian_twist"
+  ],
+  "title_guidelines": [
+    "Lead with the celebrity/entity name or shocking contrast",
+    "Keep core title under 65 characters for mobile CTR; append #Shorts for Shorts",
+    "Create an open curiosity loop without lying"
+  ],
+  "target_duration": {
+    "short_min_sec": 18,
+    "short_max_sec": 56,
+    "long_min_sec": 65,
+    "long_max_sec": 240
+  },
+  "queued_followups": [],
+  "best_upload_hours_utc": [1, 12, 15, 21],
+  "last_bonus_dispatch_utc": "",
+  "channel_summary": {
+    "total_tracked": 0,
+    "median_views": 0,
+    "median_views_per_hour": 0.0,
+    "top_video_id": "",
+    "top_video_title": ""
+  }
+}

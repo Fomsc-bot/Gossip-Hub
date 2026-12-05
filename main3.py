@@ -15,13 +15,24 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
 from moviepy.editor import (
     ImageClip, AudioFileClip, CompositeVideoClip,
-    concatenate_audioclips, vfx
+    concatenate_audioclips, vfx, afx
 )
+from moviepy.audio.AudioClip import CompositeAudioClip
 
 from googleapiclient.discovery import build
 from googleapiclient.http import MediaFileUpload
 from google.oauth2.credentials import Credentials
 from google.auth.transport.requests import Request
+
+from agents.pre_publish_agent import (
+    audit_and_repair_video,
+    create_viral_package,
+    fetch_google_news_rss,
+    rank_candidate_articles,
+    select_voice_profile,
+)
+from agents.state_store import record_published_video
+from agents.voice_engine import synthesize_script
 
 # ---------------- CONFIG ----------------
 NEWS_API_KEY = os.getenv("NEWS_API_KEY")
@@ -148,56 +159,66 @@ def validate_image_url(url: str) -> bool:
     
     return False
 
-def get_news_article(max_attempts: int = 10) -> Tuple[str, str, str, str, str]:
-    """Fetch a news article with a valid image URL."""
-    attempts = 0
-    articles = []
-    
-    # Collect articles from both sources
-    newsapi_articles = _try_newsapi_fetch()
-    gnews_articles = _try_gnews_fetch()
-    articles = newsapi_articles + gnews_articles
-    
+def get_news_article(max_attempts: int = 15) -> Tuple[str, str, str, str, str]:
+    """Fetch and rank the highest-viral-potential entertainment article."""
+    articles: List[dict] = []
+
+    if NEWS_API_KEY:
+        articles.extend(_try_newsapi_fetch())
+    if GNEWS_API_KEY:
+        articles.extend(_try_gnews_fetch())
+
+    # Free unlimited entertainment RSS supplement if primary pools are thin
+    if len(articles) < 5:
+        articles.extend(fetch_google_news_rss(limit=12))
+
     if not articles:
         raise RuntimeError("No articles fetched from any source")
-    
-    # Filter and shuffle articles for variety
-    random.shuffle(articles)
-    
-    for art in articles:
+
+    ranked_articles = rank_candidate_articles(
+        articles,
+        extra_duplicate_fn=has_uploaded,
+        require_image=True,
+    )
+    if not ranked_articles:
+        # Retry allowing articles without primary image (background generator handles fallback)
+        ranked_articles = rank_candidate_articles(
+            articles,
+            extra_duplicate_fn=has_uploaded,
+            require_image=False,
+        )
+
+    attempts = 0
+    for art in ranked_articles:
         if attempts >= max_attempts:
             break
-            
         try:
             title = sanitize_text(art.get("title", "Entertainment Update"))
             if not title or has_uploaded(title):
                 continue
-                
-            img_url = art.get("urlToImage") or art.get("image")
-            if not img_url or not validate_image_url(img_url):
-                continue
-                
+
+            img_url = art.get("urlToImage") or art.get("image") or ""
+            if img_url and not validate_image_url(img_url):
+                img_url = ""
+
             description = sanitize_text(art.get("description", ""))
             url = art.get("url") or art.get("link") or ""
-            
-            # Fetch lead only if we have a valid URL
+
             lead = ""
-            if url and url.startswith(('http://', 'https://')):
+            if url and url.startswith(("http://", "https://")):
                 lead = fetch_article_lead(url)
-                # Add small delay to avoid rate limiting
-                time.sleep(0.5)
-            
-            log(f"Attempting article: {title[:50]}...")
-            log(f"Image URL: {img_url}")
-            
+                time.sleep(0.3)
+
+            log(f"Selected ranked article (score={art.get('_viral_score', 0)}): {title[:60]}...")
+            if img_url:
+                log(f"Image URL: {img_url}")
             return title, description, img_url, url, lead
-            
         except Exception as e:
             log(f"Error processing article: {e}")
             attempts += 1
             continue
-    
-    raise RuntimeError("No valid articles found after max attempts")
+
+    raise RuntimeError("No valid un-uploaded articles found after max attempts")
 
 # ---------------- AUTO EMOJI SELECTION ----------------
 EMOJI_MAP = {
@@ -433,76 +454,56 @@ def fetch_and_prepare_bg(image_url: str) -> str:
     return str(out_path)
 
 # ---------------- Script generator ----------------
+_LAST_VOICE_USED = "en-US-AndrewMultilingualNeural"
+
+
 def generate_script(headline: str, description: str, lead: str) -> Tuple[str, List[str]]:
-    """Generate script lines for the video."""
-    lines = [
-        generate_hook(headline),
-        headline,
-        description or lead or "Here's what we know so far.",
-        "Fans are reacting fast online.",
-        "Follow for more entertainment updates!"
-    ]
-    
-    # Filter out empty lines
-    lines = [line for line in lines if line.strip()]
-    
-    title = generate_title(headline)
-    return title, lines
+    """Generate viral script lines and title via Pre-Publish Agent."""
+    package = create_viral_package(
+        headline=headline,
+        description=description,
+        lead=lead,
+        video_format="short",
+    )
+    lines = [seg["narration"] for seg in package.get("segments", []) if seg.get("narration")]
+    return package["title"], lines
+
 
 # ---------------- TTS ----------------
-def create_tts(lines: List[str]) -> Tuple[List[str], List[float]]:
-    """Generate TTS audio for each line."""
-    paths = []
-    durations = []
-    
-    for i, line in enumerate(lines):
-        try:
-            out_path = WORKDIR / f"tts_{i}.mp3"
-            
-            # Add small delay between TTS requests
-            if i > 0:
-                time.sleep(0.5)
-            
-            # Generate TTS with error handling
-            tts = gTTS(text=line, lang='en', slow=False)
-            tts.save(str(out_path))
-            
-            # Verify audio file was created
-            if out_path.exists() and out_path.stat().st_size > 0:
-                clip = AudioFileClip(str(out_path))
-                durations.append(clip.duration + 0.3)  # Add small pause
-                clip.close()
-                paths.append(str(out_path))
-                log(f"Created TTS for line {i}: {line[:50]}...")
-            else:
-                raise RuntimeError(f"TTS file was not created properly for line {i}")
-                
-        except Exception as e:
-            log(f"Error creating TTS for line {i}: {e}")
-            # Use a fallback: create silent audio
-            out_path = WORKDIR / f"tts_{i}.mp3"
-            # Create minimal silent audio (1 second)
-            silent_clip = AudioFileClip(str(WORKDIR / "silent.mp3")) if (WORKDIR / "silent.mp3").exists() else None
-            if silent_clip:
-                durations.append(1.0)
-                paths.append(str(WORKDIR / "silent.mp3"))
-            else:
-                # Estimate duration based on word count
-                estimated_duration = max(2.0, len(line.split()) * 0.5)
-                durations.append(estimated_duration)
-                paths.append(str(out_path))
-    
+def create_tts(
+    lines: List[str],
+    voice: Optional[str] = None,
+    rate: Optional[str] = None,
+) -> Tuple[List[str], List[float]]:
+    """Generate neural TTS audio (edge-tts with gTTS fallback) for each line."""
+    global _LAST_VOICE_USED
+    if not voice or not rate:
+        chosen_voice, chosen_rate = select_voice_profile("short")
+        voice = voice or chosen_voice
+        rate = rate or chosen_rate
+    _LAST_VOICE_USED = voice
+
+    paths, durations, engine = synthesize_script(
+        lines,
+        WORKDIR,
+        voice=voice,
+        rate=rate,
+        pause_sec=0.25,
+    )
+    log(f"Synthesized {len(paths)} voice clips using {engine} (total={sum(durations):.1f}s)")
     return paths, durations
+
 
 # ---------------- Captions ----------------
 def create_caption(text: str, index: int) -> Path:
-    """Create caption image for text."""
-    # Try multiple font paths
+    """Create crisp high-contrast caption image for Shorts."""
     font_paths = [
+        "C:\\Windows\\Fonts\\arialbd.ttf",
+        "C:\\Windows\\Fonts\\segoeuib.ttf",
         "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
         "/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf",
         "/usr/share/fonts/truetype/ubuntu/Ubuntu-B.ttf",
-        "Arial",  # Will use PIL's default if others fail
+        "Arial",
     ]
     
     font = None
@@ -510,7 +511,7 @@ def create_caption(text: str, index: int) -> Path:
         try:
             font = ImageFont.truetype(font_path, BASE_FONT_SIZE)
             break
-        except:
+        except Exception:
             continue
     
     if font is None:
@@ -521,35 +522,52 @@ def create_caption(text: str, index: int) -> Path:
     draw = ImageDraw.Draw(img)
     
     # Wrap text
-    max_chars_per_line = 35
-    wrapped_lines = textwrap.wrap(text, width=max_chars_per_line)
+    max_chars_per_line = 32
+    wrapped_lines = textwrap.wrap(text, width=max_chars_per_line)[:4]
     
     # Calculate text position
-    line_height = BASE_FONT_SIZE + 10
+    line_height = BASE_FONT_SIZE + 12
     total_height = len(wrapped_lines) * line_height
-    y_start = (CAPTION_HEIGHT - total_height) // 2
+    y_start = max(12, (CAPTION_HEIGHT - total_height) // 2)
     
     # Draw each line
     for i, line in enumerate(wrapped_lines):
-        # Calculate text width for centering
         bbox = draw.textbbox((0, 0), line, font=font)
         text_width = bbox[2] - bbox[0]
         x = (VIDEO_W - text_width) // 2
         y = y_start + i * line_height
         
-        # Draw text with shadow for better readability
-        draw.text((x+2, y+2), line, font=font, fill=(0, 0, 0, 255))
+        draw.text((x+3, y+3), line, font=font, fill=(0, 0, 0, 255))
         draw.text((x, y), line, font=font, fill="white")
     
     out_path = WORKDIR / f"cap_{index}.png"
     img.save(out_path)
     return out_path
 
+
+def _download_short_bg_music() -> str:
+    """Optionally fetch background music track if MUSIC_URL is set."""
+    music_url = (os.getenv("MUSIC_URL") or "").strip()
+    if not music_url:
+        return ""
+    music_path = WORKDIR / "short_bg_music.mp3"
+    if music_path.exists() and music_path.stat().st_size > 50_000:
+        return str(music_path)
+    try:
+        resp = requests.get(music_url, timeout=25)
+        resp.raise_for_status()
+        music_path.write_bytes(resp.content)
+        return str(music_path)
+    except Exception as exc:
+        log(f"Background music download skipped: {exc}")
+        return ""
+
+
 # ---------------- Video build ----------------
 def build_video(bg_path: str, lines: List[str], tts_paths: List[str], 
                 durations: List[float], output_path: Path) -> None:
     """Build the final video with effects."""
-    total_duration = sum(durations) + 1.0  # Add extra second
+    total_duration = min(58.0, sum(durations) + 0.6)
     
     # Create background clip with zoom effect
     bg_clip = ImageClip(bg_path).set_duration(total_duration).fx(
@@ -563,15 +581,16 @@ def build_video(bg_path: str, lines: List[str], tts_paths: List[str],
     
     # Create caption clips
     caption_clips = []
-    current_time = 0
+    current_time = 0.0
     
     for i, (line, duration) in enumerate(zip(lines, durations)):
-        if i < len(tts_paths):  # Safety check
+        if i < len(tts_paths) and current_time < total_duration:
+            seg_dur = min(duration, total_duration - current_time)
             cap_img_path = create_caption(line, i)
-            cap_clip = ImageClip(str(cap_img_path)).set_duration(duration).set_start(current_time)
-            cap_clip = cap_clip.set_position(("center", VIDEO_H * 0.78))
+            cap_clip = ImageClip(str(cap_img_path)).set_duration(seg_dur).set_start(current_time)
+            cap_clip = cap_clip.set_position(("center", VIDEO_H * 0.76))
             caption_clips.append(cap_clip)
-            current_time += duration
+            current_time += seg_dur
     
     # Load and concatenate audio
     audio_clips = []
@@ -584,15 +603,26 @@ def build_video(bg_path: str, lines: List[str], tts_paths: List[str],
                 log(f"Error loading audio {tts_path}: {e}")
                 continue
     
+    bg_music_clip = None
     if audio_clips:
-        final_audio = concatenate_audioclips(audio_clips)
+        voice_audio = concatenate_audioclips(audio_clips)
+        if voice_audio.duration > total_duration:
+            voice_audio = voice_audio.subclip(0, total_duration)
+        bg_music_path = _download_short_bg_music()
+        if bg_music_path:
+            try:
+                bg_music_clip = AudioFileClip(bg_music_path).fx(afx.audio_loop, duration=total_duration).fx(afx.volumex, 0.09)
+                final_audio = CompositeAudioClip([voice_audio, bg_music_clip])
+            except Exception:
+                final_audio = voice_audio
+        else:
+            final_audio = voice_audio
     else:
-        # Create silent audio if no TTS files
         from moviepy.audio.AudioClip import AudioClip
         final_audio = AudioClip(lambda t: 0, duration=total_duration)
     
     # Composite all clips
-    final_video = CompositeVideoClip([bg_clip, fg_clip] + caption_clips)
+    final_video = CompositeVideoClip([bg_clip, fg_clip] + caption_clips, size=(VIDEO_W, VIDEO_H))
     final_video = final_video.set_audio(final_audio)
     
     # Write video file with compression
@@ -610,12 +640,23 @@ def build_video(bg_path: str, lines: List[str], tts_paths: List[str],
     # Clean up
     for clip in audio_clips:
         clip.close()
+    if bg_music_clip is not None:
+        bg_music_clip.close()
     final_video.close()
     log(f"Video created: {output_path}")
 
 # ---------------- YouTube upload ----------------
-def upload_to_youtube(video_path: Path, title: str, description: str) -> None:
-    """Upload video to YouTube."""
+def upload_to_youtube(
+    video_path: Path,
+    title: str,
+    description: str,
+    tags: Optional[List[str]] = None,
+) -> str:
+    """Verify video via Pre-Publish QA Gate and upload to YouTube."""
+    approved, qa_report = audit_and_repair_video(Path(video_path), video_format="short")
+    if not approved:
+        raise RuntimeError(f"Pre-Publish Video QA blocked upload: {qa_report.get('failures')}")
+
     try:
         creds = Credentials(
             token=None,
@@ -630,14 +671,15 @@ def upload_to_youtube(video_path: Path, title: str, description: str) -> None:
         creds.refresh(Request())
         
         # Build YouTube service
-        youtube = build("youtube", "v3", credentials=creds)
+        youtube = build("youtube", "v3", credentials=creds, cache_discovery=False)
         
+        final_tags = tags or ["shorts", "ytshorts", "entertainment", "news", "celebrity", "viral"]
         # Prepare video metadata
         body = {
             "snippet": {
-                "title": title,
-                "description": f"{description}\n\n{select_hashtags(title)}",
-                "tags": ["shorts", "ytshorts", "entertainment", "news", "celebrity", "viral"],
+                "title": title[:100],
+                "description": f"{description}\n\n{select_hashtags(title)}"[:4900],
+                "tags": final_tags[:15],
                 "categoryId": "24"  # Entertainment category
             },
             "status": {
@@ -656,7 +698,9 @@ def upload_to_youtube(video_path: Path, title: str, description: str) -> None:
         )
         
         response = request.execute()
-        log(f"Video uploaded successfully! Video ID: {response.get('id')}")
+        video_id = response.get("id", "")
+        log(f"Video uploaded successfully! Video ID: {video_id}")
+        return video_id
         
     except Exception as e:
         log(f"YouTube upload failed: {e}")
@@ -665,33 +709,61 @@ def upload_to_youtube(video_path: Path, title: str, description: str) -> None:
 # ---------------- MAIN ----------------
 def main():
     """Main execution function."""
-    log("Starting pipeline...")
+    log("Starting Gossip Hub Shorts Pipeline with Pre-Publish Agent...")
     
     try:
-        # Step 1: Fetch news article
+        # Step 1: Fetch & score viral news article
         title, desc, img_url, url, lead = get_news_article()
         log(f"Selected article: {title}")
         log(f"Description: {desc[:100]}...")
         
-        # Step 2: Generate script
-        yt_title, lines = generate_script(title, desc, lead)
+        # Step 2: Generate viral creative package (title, script, tags, voice)
+        package = create_viral_package(
+            headline=title,
+            description=desc,
+            lead=lead,
+            source_url=url,
+            video_format="short",
+        )
+        yt_title = package["title"]
+        lines = [seg["narration"] for seg in package["segments"]]
         log(f"YouTube title: {yt_title}")
-        log(f"Script lines: {len(lines)}")
+        log(f"Script lines: {len(lines)} | Voice: {package['voice']}")
         
         # Step 3: Prepare background
         bg_path = fetch_and_prepare_bg(img_url)
         
-        # Step 4: Create TTS
-        tts_paths, durations = create_tts(lines)
+        # Step 4: Create neural TTS
+        tts_paths, durations = create_tts(lines, voice=package["voice"], rate=package["voice_rate"])
         
         # Step 5: Build video
         output_path = WORKDIR / "final.mp4"
         build_video(bg_path, lines, tts_paths, durations, output_path)
         
-        # Step 6: Upload to YouTube
-        upload_to_youtube(output_path, yt_title, desc or lead)
+        # Step 6: Pre-Publish QA Gate + Upload to YouTube
+        video_id = upload_to_youtube(
+            output_path,
+            yt_title,
+            package["description"],
+            tags=package["tags"],
+        )
         
-        # Step 7: Save uploaded title
+        # Step 7: Record uploaded video for Performance Agent tracking & deduplication
+        record_published_video(
+            video_id=video_id,
+            video_format="short",
+            title=yt_title,
+            description=package["description"],
+            tags=package["tags"],
+            source_headline=title,
+            source_url=url,
+            voice=package["voice"],
+            hook_style=package.get("hook_style", ""),
+            topic_keywords=package.get("topic_keywords", []),
+            duration_sec=sum(durations),
+            quality_score=package.get("quality_score", 0),
+            script_lines=lines,
+        )
         save_uploaded(title)
         
         log("Pipeline completed successfully!")
