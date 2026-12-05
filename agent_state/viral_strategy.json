@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated_utc": "2026-12-05T07:24:01+00:00",
+  "last_updated_utc": "2026-12-05T07:40:21+00:00",
   "preferred_voices": {
     "short": [
       "en-US-AndrewMultilingualNeural",
@@ -17,17 +17,28 @@
     "short": "+8%",
     "long": "+2%"
   },
-  "voice_performance": {},
+  "voice_performance": {
+    "en-US-AndrewMultilingualNeural": {
+      "samples": 1,
+      "avg_score": 3.0
+    }
+  },
   "winning_keywords": [
+    "noah",
+    "cyrus",
+    "makes",
+    "revelation",
+    "about",
+    "harry",
+    "meghan",
+    "denied",
+    "cunningham",
+    "longtime",
     "shocking",
     "revealed",
     "secret",
     "drama",
-    "viral",
-    "exclusive",
-    "breakup",
-    "feud",
-    "controversy"
+    "viral"
   ],
   "avoid_keywords": [],
   "winning_hook_styles": [
@@ -46,19 +57,100 @@
     "long_min_sec": 65,
     "long_max_sec": 240
   },
-  "queued_followups": [],
+  "queued_followups": [
+    {
+      "id": "520bdb57",
+      "topic": "Cunningham Longtime Patron 🔥🎬✨  #news #media #currentevents #popculture",
+      "reason": "VIRAL_BREAKOUT (180 views)",
+      "source_video_id": "9DVkVxN6OgA",
+      "format": "long",
+      "comments_hint": [],
+      "created_at": "2026-12-05T07:40:20+00:00",
+      "consumed": false
+    },
+    {
+      "id": "4bd45819",
+      "topic": "Matt Damon Daughter 🔥🎬✨  #buzz #mustwatch #viralpost #update",
+      "reason": "VIRAL_BREAKOUT (143 views)",
+      "source_video_id": "Q9y1-oIvYmk",
+      "format": "long",
+      "comments_hint": [],
+      "created_at": "2026-12-05T07:40:20+00:00",
+      "consumed": false
+    },
+    {
+      "id": "37f552f8",
+      "topic": "Pink Carey Hart 🔥🎬✨  #buzz #mustwatch #viralpost #update",
+      "reason": "VIRAL_BREAKOUT (510 views)",
+      "source_video_id": "lYWP6TSJgME",
+      "format": "long",
+      "comments_hint": [],
+      "created_at": "2026-12-05T07:40:20+00:00",
+      "consumed": false
+    },
+    {
+      "id": "1c8405d0",
+      "topic": "Harry Meghan Denied 🔥🎬✨  #buzz #mustwatch #viralpost #update",
+      "reason": "VIRAL_BREAKOUT (812 views)",
+      "source_video_id": "OMklWesA1to",
+      "format": "long",
+      "comments_hint": [],
+      "created_at": "2026-12-05T07:40:20+00:00",
+      "consumed": false
+    },
+    {
+      "id": "470e53e8",
+      "topic": "Mcbride Actor Known 📰🔥⚡ #News #Update  #buzz #mustwatch #viralpost #update",
+      "reason": "VIRAL_BREAKOUT (306 views)",
+      "source_video_id": "vE3umd6MlWU",
+      "format": "long",
+      "comments_hint": [],
+      "created_at": "2026-12-05T07:40:20+00:00",
+      "consumed": false
+    },
+    {
+      "id": "b1ff022d",
+      "topic": "Amanda Seyfried Files 🔥🎬✨  #reels #hotnews #trendingnow #viralvideo",
+      "reason": "VIRAL_BREAKOUT (402 views)",
+      "source_video_id": "pLvzix5Wswk",
+      "format": "long",
+      "comments_hint": [],
+      "created_at": "2026-12-05T07:40:20+00:00",
+      "consumed": false
+    },
+    {
+      "id": "9e32abad",
+      "topic": "Alicia Keys Announced 🔥🎬✨  #ytshorts #breakingnews #explore #entertainment",
+      "reason": "VIRAL_BREAKOUT (949 views)",
+      "source_video_id": "B4icWzPrhkY",
+      "format": "long",
+      "comments_hint": [],
+      "created_at": "2026-12-05T07:40:20+00:00",
+      "consumed": false
+    },
+    {
+      "id": "5da6d210",
+      "topic": "Rick Reveals Surprise 🔥🎬✨  #trending #viral #fyp #youtubeshorts",
+      "reason": "VIRAL_BREAKOUT (776 views)",
+      "source_video_id": "oumwfXs8M5Y",
+      "format": "long",
+      "comments_hint": [],
+      "created_at": "2026-12-05T07:40:20+00:00",
+      "consumed": false
+    }
+  ],
   "best_upload_hours_utc": [
     1,
     12,
     15,
     21
   ],
-  "last_bonus_dispatch_utc": "",
+  "last_bonus_dispatch_utc": "2026-12-05T07:40:21+00:00",
   "channel_summary": {
-    "total_tracked": 1,
-    "median_views": 0,
-    "median_views_per_hour": 0.0,
-    "top_video_id": "oqFVgLPDeGE",
-    "top_video_title": "Did Alexa Bliss Hide a PR Stunt? #Shorts"
+    "total_tracked": 30,
+    "median_views": 17,
+    "median_views_per_hour": 0.89,
+    "top_video_id": "B4icWzPrhkY",
+    "top_video_title": "Alicia Keys Announced 🔥🎬✨ #shorts #ytshorts #breakingnews #explore #entertainment"
   }
 }
