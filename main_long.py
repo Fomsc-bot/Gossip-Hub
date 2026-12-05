@@ -11,8 +11,11 @@ from pathlib import Path
 from io import BytesIO
 from typing import Optional, Tuple, List
 
-from gtts import gTTS
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
+
+# MoviePy 1.x references Image.ANTIALIAS, which was removed in Pillow 10+.
+if not hasattr(Image, "ANTIALIAS") and hasattr(Image, "Resampling"):
+    Image.ANTIALIAS = Image.Resampling.LANCZOS
 
 from moviepy.editor import (
     ImageClip, AudioFileClip, CompositeVideoClip,
