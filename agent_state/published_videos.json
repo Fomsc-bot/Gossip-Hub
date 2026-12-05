@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-05T12:10:19+00:00",
+  "last_updated_utc": "2026-12-05T16:04:29+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -1651,6 +1651,42 @@
       "quality_score": 0,
       "script_preview": "",
       "published_at": "2026-12-05T12:10:19+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "dK3yB3MASXU",
+      "format": "short",
+      "title": "Charlie Sheen's Secret Love Revealed After Sobriety #Shorts #Shorts",
+      "description": "Page Six reports that Charlie Sheen, sober since 2017, has made a surprising confession about his love life, but details remain unclear.\n\nCharlie Sheen’s Sobriety Sparks New Confession About Love Life\n\nPage Six reports that Charlie Sheen, sober since 2017, has made a surprising confession about his love life, but details remain unclear.\n\nRead the full story: https://gossiphubofficial.blogspot.com/2026/12/charlie-sheens-sobriety-sparks-new.html\n\n#GossipHub #EntertainmentNews #CharlieSheen #Sobriety #Charlie #Sheen",
+      "tags": [
+        "shorts",
+        "gossiphub",
+        "entertainment",
+        "celebrity"
+      ],
+      "source_headline": "Charlie Sheen's Secret Love Revealed After Sobriety #Shorts",
+      "source_url": "",
+      "voice": "",
+      "hook_style": "",
+      "topic_keywords": [],
+      "duration_sec": 0.0,
+      "quality_score": 0,
+      "script_preview": "",
+      "published_at": "2026-12-05T16:04:29+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
