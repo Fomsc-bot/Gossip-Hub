@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-05T07:40:21+00:00",
+  "last_updated_utc": "2026-12-05T07:51:53+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -1367,6 +1367,56 @@
         "checked_at": "2026-12-05T07:40:12+00:00"
       },
       "performance_tier": "STALLED_NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "xDG9OnYw0MM",
+      "format": "long",
+      "title": "Ex-Loose Women star Lisa Maxwell ‘devastated’ as daughter’s cause — The Untold Story",
+      "description": "Ex-Loose Women star Lisa Maxwell ‘devastated’ as daughter’s cause of death revealed\n\nLisa Maxwell’s daughter Beau died while studying in New York City last month\nWatch our trending video: https://www.youtube.com/watch?v=B4icWzPrhkY\n\nSource: https://www.independent.co.uk/news/uk/home-news/lisa-maxwell-daughter-beau-jessup-eating-disorder-b3097108.html\n\n#GossipHub #CelebrityNews #EntertainmentNews #Hollywood",
+      "tags": [
+        "loose",
+        "women",
+        "star",
+        "lisa",
+        "maxwell",
+        "devastated",
+        "gossip hub",
+        "celebrity news",
+        "entertainment",
+        "viral",
+        "news update"
+      ],
+      "source_headline": "Ex-Loose Women star Lisa Maxwell ‘devastated’ as daughter’s cause of death revealed",
+      "source_url": "https://www.independent.co.uk/news/uk/home-news/lisa-maxwell-daughter-beau-jessup-eating-disorder-b3097108.html",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "breaking_insider",
+      "topic_keywords": [
+        "Loose",
+        "Women",
+        "star",
+        "Lisa",
+        "Maxwell",
+        "devastated"
+      ],
+      "duration_sec": 0.0,
+      "quality_score": 90,
+      "script_preview": "Everyone is talking about this right now, and for good reason. Today on Gossip Hub, we are breaking down why Ex-Loose Women star Lisa Maxwell devastated as daughter s cause of death revealed. | Lisa Maxwell s daughter Beau died while studying in New York City last month | Fans across social media immediately started connecting the dots, pointing out how fast this situation escalated behind the sce",
+      "published_at": "2026-12-05T07:51:53+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
       "metadata_revisions": 0,
       "last_optimized_at": "",
       "engagement_comment_posted": false,
