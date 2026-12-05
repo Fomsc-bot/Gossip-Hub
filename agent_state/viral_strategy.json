@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated_utc": "2026-12-05T07:40:21+00:00",
+  "last_updated_utc": "2026-12-05T20:29:01+00:00",
   "preferred_voices": {
     "short": [
       "en-US-AndrewMultilingualNeural",
@@ -19,8 +19,8 @@
   },
   "voice_performance": {
     "en-US-AndrewMultilingualNeural": {
-      "samples": 1,
-      "avg_score": 3.0
+      "samples": 6,
+      "avg_score": 17.09
     }
   },
   "winning_keywords": [
@@ -29,16 +29,16 @@
     "makes",
     "revelation",
     "about",
+    "alexa bliss",
+    "survivor series",
+    "wwe injury",
+    "pr stunt",
+    "cunningham",
     "harry",
     "meghan",
     "denied",
-    "cunningham",
     "longtime",
-    "shocking",
-    "revealed",
-    "secret",
-    "drama",
-    "viral"
+    "shocking"
   ],
   "avoid_keywords": [],
   "winning_hook_styles": [
@@ -137,6 +137,28 @@
       "comments_hint": [],
       "created_at": "2026-12-05T07:40:20+00:00",
       "consumed": false
+    },
+    {
+      "id": "b17786e1",
+      "topic": "Did Alexa Bliss Hide a PR Stunt?",
+      "reason": "VIRAL_BREAKOUT (316 views)",
+      "source_video_id": "oqFVgLPDeGE",
+      "format": "long",
+      "comments_hint": [
+        "Do you think Alexa Bliss was hiding a PR stunt? Drop your thoughts below—let's debate! #Shorts\n\nMore trending drama: https://www.youtube.com/watch?v=B4icWzPrhkY"
+      ],
+      "created_at": "2026-12-05T20:28:59+00:00",
+      "consumed": false
+    },
+    {
+      "id": "03fb28cb",
+      "topic": "Nakoa-Wolf's Mom's Secret Dune Audition Hack!",
+      "reason": "VIRAL_BREAKOUT (297 views)",
+      "source_video_id": "-aHUSkYZo84",
+      "format": "long",
+      "comments_hint": [],
+      "created_at": "2026-12-05T20:28:59+00:00",
+      "consumed": false
     }
   ],
   "best_upload_hours_utc": [
@@ -145,11 +167,11 @@
     15,
     21
   ],
-  "last_bonus_dispatch_utc": "2026-12-05T07:40:21+00:00",
+  "last_bonus_dispatch_utc": "2026-12-05T20:29:01+00:00",
   "channel_summary": {
-    "total_tracked": 30,
-    "median_views": 17,
-    "median_views_per_hour": 0.89,
+    "total_tracked": 40,
+    "median_views": 22,
+    "median_views_per_hour": 0.93,
     "top_video_id": "B4icWzPrhkY",
     "top_video_title": "Alicia Keys Announced 🔥🎬✨ #shorts #ytshorts #breakingnews #explore #entertainment"
   }
