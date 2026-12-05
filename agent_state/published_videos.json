@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-05T16:04:29+00:00",
+  "last_updated_utc": "2026-12-05T20:00:15+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -1687,6 +1687,56 @@
       "quality_score": 0,
       "script_preview": "",
       "published_at": "2026-12-05T16:04:29+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "7Z7cN8rkaU4",
+      "format": "long",
+      "title": "Exclusive | Pink and Carey Hart’s unusual family dynamic leading — The Untold Story",
+      "description": "Exclusive | Pink and Carey Hart’s unusual family dynamic leading up to their split revealed\n\n“Their whole lives the kids have been used to Pink and Carey living very independently from one another,” a source exclusively told Page Six.\nWatch our trending video: https://www.youtube.com/watch?v=B4icWzPrhkY\n\nSource: https://pagesix.com/2026/12/04/parents/pink-and-carey-harts-unusual-family-dynamic-leading-up-to-their-split-revealed/\n\n#GossipHub #CelebrityNews #EntertainmentNews #Hollywood",
+      "tags": [
+        "exclusive",
+        "pink",
+        "carey",
+        "hart",
+        "unusual",
+        "family",
+        "gossip hub",
+        "celebrity news",
+        "entertainment",
+        "viral",
+        "news update"
+      ],
+      "source_headline": "Exclusive | Pink and Carey Hart’s unusual family dynamic leading up to their split revealed - Page Six",
+      "source_url": "https://pagesix.com/2026/12/04/parents/pink-and-carey-harts-unusual-family-dynamic-leading-up-to-their-split-revealed/",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "contrarian_twist",
+      "topic_keywords": [
+        "Exclusive",
+        "Pink",
+        "Carey",
+        "Hart",
+        "unusual",
+        "family"
+      ],
+      "duration_sec": 0.0,
+      "quality_score": 90,
+      "script_preview": "Nobody saw this celebrity twist coming. Today on Gossip Hub, we are breaking down why Exclusive Pink and Carey Hart s unusual family dynamic leading up to their split revealed. | Their whole lives the kids have been used to Pink and Carey living very independently from one another, a source exclusively told Page Six. | Fans across social media immediately started connecting the dots, pointing out ",
+      "published_at": "2026-12-05T20:00:15+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
