@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-06T20:30:45+00:00",
+  "last_updated_utc": "2026-12-06T20:48:57+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -2336,6 +2336,51 @@
       "actions_taken": [
         "2026-12-06T20:30:31+00:00: posted engagement comment"
       ]
+    },
+    {
+      "video_id": "VPg38oDvs1I",
+      "format": "short",
+      "title": "Ricky Wilson Leaves the Jungle—Why? #Shorts",
+      "description": "Ant & Declan reveal Ricky Wilson is leaving I’m A Celebrity's jungle. Find out why this exit could change the drama. #RickyWilson #IAmACelebrity #Shorts\n\nWatch next: https://www.youtube.com/watch?v=lYWP6TSJgME\n\nSource: https://www.the-independent.com/arts-entertainment/tv/news/im-a-celeb-2026-who-left-the-jungle-b3097460.html",
+      "tags": [
+        "RickyWilson",
+        "AntandDeclan",
+        "IAmACelebrity",
+        "JungleExit",
+        "RealityTV",
+        "CelebrityNews",
+        "Shorts",
+        "Drama"
+      ],
+      "source_headline": "Final four revealed as eighth contestant eliminated from I’m A Celebrity",
+      "source_url": "https://www.the-independent.com/arts-entertainment/tv/news/im-a-celeb-2026-who-left-the-jungle-b3097460.html",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "ricky wilson",
+        "ant and declan",
+        "im a celebrity",
+        "jungle exit"
+      ],
+      "duration_sec": 22.7,
+      "quality_score": 100,
+      "script_preview": "What if I told you the jungle's biggest shock is about to drop? | Ant and Declan just announced that Kaiser Chiefs frontman Ricky Wilson is leaving the show but why now? | Could this be a strategic move to keep the drama high, or is there a deeper reason behind the exit?",
+      "published_at": "2026-12-06T20:48:57+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
     }
   ]
 }
