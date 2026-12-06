@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated_utc": "2026-12-05T20:29:01+00:00",
+  "last_updated_utc": "2026-12-06T07:30:30+00:00",
   "preferred_voices": {
     "short": [
       "en-US-AndrewMultilingualNeural",
@@ -19,26 +19,30 @@
   },
   "voice_performance": {
     "en-US-AndrewMultilingualNeural": {
-      "samples": 6,
-      "avg_score": 17.09
+      "samples": 9,
+      "avg_score": 186.87
+    },
+    "en-US-JennyNeural": {
+      "samples": 1,
+      "avg_score": 0.19
     }
   },
   "winning_keywords": [
+    "exclusive",
+    "unusual",
+    "family",
+    "pink",
+    "carey",
+    "hart",
+    "security",
+    "sussex",
+    "still",
+    "hidden",
     "noah",
     "cyrus",
     "makes",
     "revelation",
-    "about",
-    "alexa bliss",
-    "survivor series",
-    "wwe injury",
-    "pr stunt",
-    "cunningham",
-    "harry",
-    "meghan",
-    "denied",
-    "longtime",
-    "shocking"
+    "about"
   ],
   "avoid_keywords": [],
   "winning_hook_styles": [
@@ -159,6 +163,26 @@
       "comments_hint": [],
       "created_at": "2026-12-05T20:28:59+00:00",
       "consumed": false
+    },
+    {
+      "id": "557d3ff0",
+      "topic": "Charlie Sheen's Secret Love Revealed After Sobriety",
+      "reason": "VIRAL_BREAKOUT (250 views)",
+      "source_video_id": "dK3yB3MASXU",
+      "format": "long",
+      "comments_hint": [],
+      "created_at": "2026-12-06T07:30:30+00:00",
+      "consumed": false
+    },
+    {
+      "id": "f9948301",
+      "topic": "New York or UK? The Sussexes' Next Move Revealed",
+      "reason": "VIRAL_BREAKOUT (336 views)",
+      "source_video_id": "rBQIQNoSK1k",
+      "format": "long",
+      "comments_hint": [],
+      "created_at": "2026-12-06T07:30:30+00:00",
+      "consumed": false
     }
   ],
   "best_upload_hours_utc": [
@@ -169,10 +193,10 @@
   ],
   "last_bonus_dispatch_utc": "2026-12-05T20:29:01+00:00",
   "channel_summary": {
-    "total_tracked": 40,
-    "median_views": 22,
-    "median_views_per_hour": 0.93,
-    "top_video_id": "B4icWzPrhkY",
-    "top_video_title": "Alicia Keys Announced 🔥🎬✨ #shorts #ytshorts #breakingnews #explore #entertainment"
+    "total_tracked": 46,
+    "median_views": 29,
+    "median_views_per_hour": 0.86,
+    "top_video_id": "OMklWesA1to",
+    "top_video_title": "Harry Meghan Denied 🔥🎬✨ #shorts #buzz #mustwatch #viralpost #update #Shorts"
   }
 }
