@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated_utc": "2026-12-06T07:30:30+00:00",
+  "last_updated_utc": "2026-12-06T20:30:45+00:00",
   "preferred_voices": {
     "short": [
       "en-US-AndrewMultilingualNeural",
@@ -19,30 +19,30 @@
   },
   "voice_performance": {
     "en-US-AndrewMultilingualNeural": {
-      "samples": 9,
-      "avg_score": 186.87
+      "samples": 11,
+      "avg_score": 285.24
     },
     "en-US-JennyNeural": {
       "samples": 1,
-      "avg_score": 0.19
+      "avg_score": 125.65
     }
   },
   "winning_keywords": [
-    "exclusive",
+    "john wayne",
+    "sean duffy",
+    "airport",
     "unusual",
-    "family",
-    "pink",
     "carey",
     "hart",
+    "exclusive",
+    "family",
+    "pink",
+    "celebrity",
     "security",
     "sussex",
     "still",
     "hidden",
-    "noah",
-    "cyrus",
-    "makes",
-    "revelation",
-    "about"
+    "noah"
   ],
   "avoid_keywords": [],
   "winning_hook_styles": [
@@ -183,6 +183,26 @@
       "comments_hint": [],
       "created_at": "2026-12-06T07:30:30+00:00",
       "consumed": false
+    },
+    {
+      "id": "f2b702fc",
+      "topic": "When Art Meets TikTok: Natalie Portman's Satirical Film Revealed",
+      "reason": "VIRAL_BREAKOUT (239 views)",
+      "source_video_id": "IQ2JRo__uy0",
+      "format": "long",
+      "comments_hint": [],
+      "created_at": "2026-12-06T20:30:43+00:00",
+      "consumed": false
+    },
+    {
+      "id": "daff8781",
+      "topic": "Mckenna Grace’s 2‑Year Chase for Daphne: The Untold Scooby‑Doo Drama",
+      "reason": "VIRAL_BREAKOUT (120 views)",
+      "source_video_id": "DTZUMwl_GVs",
+      "format": "long",
+      "comments_hint": [],
+      "created_at": "2026-12-06T20:30:43+00:00",
+      "consumed": false
     }
   ],
   "best_upload_hours_utc": [
@@ -191,12 +211,12 @@
     15,
     21
   ],
-  "last_bonus_dispatch_utc": "2026-12-05T20:29:01+00:00",
+  "last_bonus_dispatch_utc": "2026-12-06T20:30:45+00:00",
   "channel_summary": {
-    "total_tracked": 46,
-    "median_views": 29,
-    "median_views_per_hour": 0.86,
-    "top_video_id": "OMklWesA1to",
-    "top_video_title": "Harry Meghan Denied 🔥🎬✨ #shorts #buzz #mustwatch #viralpost #update #Shorts"
+    "total_tracked": 50,
+    "median_views": 33,
+    "median_views_per_hour": 0.7,
+    "top_video_id": "lYWP6TSJgME",
+    "top_video_title": "Pink Carey Hart 🔥🎬✨ #shorts #buzz #mustwatch #viralpost #update"
   }
 }
