@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-06T20:48:57+00:00",
+  "last_updated_utc": "2026-12-06T20:54:40+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -2366,6 +2366,42 @@
       "quality_score": 100,
       "script_preview": "What if I told you the jungle's biggest shock is about to drop? | Ant and Declan just announced that Kaiser Chiefs frontman Ricky Wilson is leaving the show but why now? | Could this be a strategic move to keep the drama high, or is there a deeper reason behind the exit?",
       "published_at": "2026-12-06T20:48:57+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "LYTJZpu2mpc",
+      "format": "short",
+      "title": "Harry vs. Charles: Royal Christmas Face-Off #Shorts #Shorts",
+      "description": "Prince Harry met King Charles to set Christmas plans and ground rules. The discussion also touched on the rift with Prince William, according to Around Prague.\n\nPrince Harry Meets King Charles: Christmas Plans and Ground Rules\n\nPrince Harry met King Charles to set Christmas plans and ground rules. The discussion also touched on the rift with Prince William, according to Around Prague.\n\nRead the full story: https://gossiphubofficial.blogspot.com/2026/12/prince-harry-meets-king-charles.html\n\n#GossipHub #EntertainmentNews #RoyalFamily #PrinceHarry #KingCharles #Christmas",
+      "tags": [
+        "shorts",
+        "gossiphub",
+        "entertainment",
+        "celebrity"
+      ],
+      "source_headline": "Harry vs. Charles: Royal Christmas Face-Off #Shorts",
+      "source_url": "",
+      "voice": "",
+      "hook_style": "",
+      "topic_keywords": [],
+      "duration_sec": 0.0,
+      "quality_score": 0,
+      "script_preview": "",
+      "published_at": "2026-12-06T20:54:40+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
