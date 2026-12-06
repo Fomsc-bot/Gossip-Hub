@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-06T22:16:21+00:00",
+  "last_updated_utc": "2026-12-06T22:31:11+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -2450,6 +2450,42 @@
       "quality_score": 100,
       "script_preview": "What if the show that everyone thought would be Prime Video's biggest hit just got dethroned? | Alan Ritchson's 'Reacher' was the star of 2026, but a surprise newcomer has taken the crown. | Off Campus has surged to number one globally, leaving fans stunned and critics scrambling.",
       "published_at": "2026-12-06T22:16:21+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "oc12bzbAawQ",
+      "format": "short",
+      "title": "Ella Langley's New Haircut Shocked Fans—Ashlee 2000s Vibe? #Shorts #Shorts",
+      "description": "Ella Langley’s new short haircut, styled by Ashley Wahler, has shocked fans and evoked 2000s Ashlee Simpson vibes, according to USA Today.\n\nElla Langley’s New Haircut Sparks Fan Shock, Evokes 00s Ashlee\n\nElla Langley’s new short haircut, styled by Ashley Wahler, has shocked fans and evoked 2000s Ashlee Simpson vibes, according to USA Today.\n\nRead the full story: https://gossiphubofficial.blogspot.com/2026/12/ella-langleys-new-haircut-sparks-fan.html\n\n#GossipHub #EntertainmentNews #EllaLangley #Haircut #CelebrityStyle #MusicNews",
+      "tags": [
+        "shorts",
+        "gossiphub",
+        "entertainment",
+        "celebrity"
+      ],
+      "source_headline": "Ella Langley's New Haircut Shocked Fans—Ashlee 2000s Vibe? #Shorts",
+      "source_url": "",
+      "voice": "",
+      "hook_style": "",
+      "topic_keywords": [],
+      "duration_sec": 0.0,
+      "quality_score": 0,
+      "script_preview": "",
+      "published_at": "2026-12-06T22:31:11+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
