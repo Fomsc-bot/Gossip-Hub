@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-06T16:08:22+00:00",
+  "last_updated_utc": "2026-12-06T20:00:47+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -2245,6 +2245,51 @@
       "quality_score": 0,
       "script_preview": "",
       "published_at": "2026-12-06T16:08:22+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "C09L-SguVRo",
+      "format": "long",
+      "title": "Ella Langley's Shocking New Cut: 00s Ashlee Simpson Vibes?",
+      "description": "Ella Langley's new haircut is turning heads—and sparking a wave of online debate. Dive into the details of her bold transformation, the stylist behind the cut, and why fans are calling it a '00s Ashlee Simpson revival. #EllaLangley #Haircut #PopCulture\n\nWatch next: https://www.youtube.com/watch?v=OMklWesA1to\n\nSource: https://www.usatoday.com/story/entertainment/style/2026/12/05/ella-langley-new-haircut-photo-reactions/93099399007/",
+      "tags": [
+        "Ella Langley",
+        "Haircut",
+        "Ashlee Simpson",
+        "Pop Culture",
+        "Celebrity Hair",
+        "Music",
+        "Trending",
+        "Beauty"
+      ],
+      "source_headline": "Ella Langley reveals dramatic new haircut – and it's giving '00s Ashlee Simpson - USA Today",
+      "source_url": "https://www.usatoday.com/story/entertainment/style/2026/12/05/ella-langley-new-haircut-photo-reactions/93099399007/",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "exclusive",
+        "unusual",
+        "family",
+        "pink"
+      ],
+      "duration_sec": 0.0,
+      "quality_score": 100,
+      "script_preview": "If you thought Ella Langley's 00s pop style was the last word in hair trends, think again today she drops a jaw dropping cut that s already blowing up the internet. | The singer went from her signature layered waves to a razor sharp bob that screams 2000s nostalgia, a look straight out of Ashlee Simpson s era. The move is more than a style shift; it s a statement. | Behind the transformation is st",
+      "published_at": "2026-12-06T20:00:47+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
