@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-06T07:30:30+00:00",
+  "last_updated_utc": "2026-12-06T09:04:51+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -2142,6 +2142,52 @@
         "2026-12-06T07:30:26+00:00: optimized metadata -> Sussex Royals: Why They’re Still in the UK After Security Denial",
         "2026-12-06T07:30:30+00:00: updated custom thumbnail"
       ]
+    },
+    {
+      "video_id": "rC-Gh_XyHnk",
+      "format": "short",
+      "title": "Why James Tobin Quit Sunrise After 19 Years? #Shorts",
+      "description": "James Tobin, the longtime Weekend Sunrise weather presenter, is quitting after 19 years to spend more time with his family. Find out the surprising reason behind his departure and what it means for the show. #JamesTobin #Sunrise #Weather #Family #Exclusive\n\nWatch next: https://www.youtube.com/watch?v=OMklWesA1to\n\nSource: https://www.news.com.au/entertainment/tv/sunrise-weather-presenter-james-tobin-quits-role-after-19-years-onair/news-story/622bfe892dad3c758172ea6814793378",
+      "tags": [
+        "shorts",
+        "James Tobin",
+        "Sunrise",
+        "weather",
+        "exclusive",
+        "family",
+        "retirement",
+        "TV",
+        "news"
+      ],
+      "source_headline": "Sunrise weather presenter James Tobin quits role after 19 years on-air",
+      "source_url": "https://www.news.com.au/entertainment/tv/sunrise-weather-presenter-james-tobin-quits-role-after-19-years-onair/news-story/622bfe892dad3c758172ea6814793378",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "family",
+        "exclusive",
+        "sunrise",
+        "weather"
+      ],
+      "duration_sec": 27.06,
+      "quality_score": 100,
+      "script_preview": "He just walked off the set after 19 years why did he do it? | James Tobin, the familiar face of Weekend Sunrise's weather, announced on-air this weekend that he's stepping down to focus on family. | But the real reason behind his surprise exit? Rumors say a secret family crisis and a shocking new opportunity might be involved.",
+      "published_at": "2026-12-06T09:04:51+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
     }
   ]
 }
