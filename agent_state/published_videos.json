@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-06T09:04:51+00:00",
+  "last_updated_utc": "2026-12-06T10:45:07+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -2173,6 +2173,42 @@
       "quality_score": 100,
       "script_preview": "He just walked off the set after 19 years why did he do it? | James Tobin, the familiar face of Weekend Sunrise's weather, announced on-air this weekend that he's stepping down to focus on family. | But the real reason behind his surprise exit? Rumors say a secret family crisis and a shocking new opportunity might be involved.",
       "published_at": "2026-12-06T09:04:51+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "IQ2JRo__uy0",
+      "format": "short",
+      "title": "When Art Meets TikTok: Natalie Portman's Satirical Film Revealed #Shorts #Shorts",
+      "description": "Explore how Natalie Portman's new film 'The Gallerist' uses satire to examine the intersection of art, influencers, and viral culture, as reported by Page Six.\n\nNatalie Portman Leads Dark Comedy That Satirizes Art and Influencer Culture\n\nExplore how Natalie Portman's new film 'The Gallerist' uses satire to examine the intersection of art, influencers, and viral culture, as reported by Page Six.\n\nRead the full story: https://gossiphubofficial.blogspot.com/2026/12/natalie-portman-leads-dark-comedy-that.html\n\n#GossipHub #EntertainmentNews #NataliePortman #TheGallerist #ArtWorldSatire #InfluencerCulture",
+      "tags": [
+        "shorts",
+        "gossiphub",
+        "entertainment",
+        "celebrity"
+      ],
+      "source_headline": "When Art Meets TikTok: Natalie Portman's Satirical Film Revealed #Shorts",
+      "source_url": "",
+      "voice": "",
+      "hook_style": "",
+      "topic_keywords": [],
+      "duration_sec": 0.0,
+      "quality_score": 0,
+      "script_preview": "",
+      "published_at": "2026-12-06T10:45:07+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
