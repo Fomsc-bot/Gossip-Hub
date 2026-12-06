@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-06T20:54:40+00:00",
+  "last_updated_utc": "2026-12-06T22:16:21+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -2402,6 +2402,54 @@
       "quality_score": 0,
       "script_preview": "",
       "published_at": "2026-12-06T20:54:40+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "IwxS8H2slKc",
+      "format": "short",
+      "title": "Prime Video's 2026 King: Off Campus dethrones Reacher! #Shorts",
+      "description": "Prime Video's 2026 crown has shifted from Alan Ritchson's Reacher to the unexpected Off Campus. Find out how this surprise hit climbed to #1 and what it means for streaming fans. Watch the full breakdown and join the debate! #PrimeVideo #Reacher #OffCampus #Streaming\n\nWatch next: https://www.youtube.com/watch?v=lYWP6TSJgME\n\nSource: https://collider.com/alan-ritchson-reacher-off-campus-prime-video-streaming-success/",
+      "tags": [
+        "shorts",
+        "Reacher",
+        "Prime Video",
+        "Off Campus",
+        "Streaming",
+        "John Wayne",
+        "Exclusive",
+        "Family",
+        "Unusual"
+      ],
+      "source_headline": "Alan Ritchson’s ‘Reacher’ Officially Dethroned as Prime Video’s Biggest Series of 2026",
+      "source_url": "https://collider.com/alan-ritchson-reacher-off-campus-prime-video-streaming-success/",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "reacher",
+        "prime video",
+        "off campus",
+        "streaming",
+        "john wayne",
+        "exclusive"
+      ],
+      "duration_sec": 24.06,
+      "quality_score": 100,
+      "script_preview": "What if the show that everyone thought would be Prime Video's biggest hit just got dethroned? | Alan Ritchson's 'Reacher' was the star of 2026, but a surprise newcomer has taken the crown. | Off Campus has surged to number one globally, leaving fans stunned and critics scrambling.",
+      "published_at": "2026-12-06T22:16:21+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
