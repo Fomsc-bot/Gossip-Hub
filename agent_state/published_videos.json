@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-06T10:45:07+00:00",
+  "last_updated_utc": "2026-12-06T16:08:22+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -2209,6 +2209,42 @@
       "quality_score": 0,
       "script_preview": "",
       "published_at": "2026-12-06T10:45:07+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "DTZUMwl_GVs",
+      "format": "short",
+      "title": "Mckenna Grace’s 2‑Year Chase for Daphne: The Untold Scooby‑Doo Drama #Shorts #Shorts",
+      "description": "Mckenna Grace discusses her two-year pursuit of the Daphne Blake role in the new Scooby‑Doo series and how she was told she was too old.\n\nMckenna Grace’s Two-Year Chase for Daphne in Scooby‑Doo\n\nMckenna Grace discusses her two-year pursuit of the Daphne Blake role in the new Scooby‑Doo series and how she was told she was too old.\n\nRead the full story: https://gossiphubofficial.blogspot.com/2026/12/mckenna-graces-two-year-chase-for.html\n\n#GossipHub #EntertainmentNews #MckennaGrace #ScoobyDoo #CastingChallenges #Mckenna",
+      "tags": [
+        "shorts",
+        "gossiphub",
+        "entertainment",
+        "celebrity"
+      ],
+      "source_headline": "Mckenna Grace’s 2‑Year Chase for Daphne: The Untold Scooby‑Doo Drama #Shorts",
+      "source_url": "",
+      "voice": "",
+      "hook_style": "",
+      "topic_keywords": [],
+      "duration_sec": 0.0,
+      "quality_score": 0,
+      "script_preview": "",
+      "published_at": "2026-12-06T16:08:22+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
