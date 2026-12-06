@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-06T00:50:57+00:00",
+  "last_updated_utc": "2026-12-06T02:08:41+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -2005,6 +2005,51 @@
       "quality_score": 100,
       "script_preview": "What if your favorite airport's name was about to disappear overnight? | Transportation Secretary Sean Duffy just told the FAA to lock in John Wayne Airport's name on all charts. | Orange County voters voted to strip the name over past racist comments, but the federal guard rails have changed.",
       "published_at": "2026-12-06T00:50:57+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "Xit-iHUNmTI",
+      "format": "long",
+      "title": "Lisa Maxwell’s Daughter’s Shocking Death Cause Revealed – What Happened?",
+      "description": "When Lisa Maxwell finally reveals the cause behind her daughter Beau Jessup’s death, the world is left stunned. Learn the truth behind the tragedy, the genetic risk, and the call for health screenings. #LisaMaxwell #BeauJessup #HealthAwareness #CelebrityTragedy\n\nWatch next: https://www.youtube.com/watch?v=B4icWzPrhkY\n\nSource: https://people.com/lisa-maxwell-daughter-beau-jessup-cause-of-death-revealed-12338305",
+      "tags": [
+        "Lisa Maxwell",
+        "Beau Jessup",
+        "celebrity death",
+        "genetic disorder",
+        "cardiac event",
+        "health screening",
+        "entertainment news",
+        "viral story"
+      ],
+      "source_headline": "British Actress Lisa Maxwell Reveals Cause of Death for 27-Year-Old Daughter Beau Jessup - Yahoo News Canada",
+      "source_url": "https://people.com/lisa-maxwell-daughter-beau-jessup-cause-of-death-revealed-12338305",
+      "voice": "en-US-JennyNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "celebrity",
+        "health",
+        "genetic",
+        "tragedy"
+      ],
+      "duration_sec": 0.0,
+      "quality_score": 100,
+      "script_preview": "In a world where celebrity tragedies feel like distant news, the death of Lisa Maxwell's 27 year old daughter, Beau Jessup, has just taken a shocking turn. The cause of death, long shrouded in silence, was revealed today changing the narrative forever. | Lisa Maxwell, known for her roles in indie dramas, faced a heartbreak that echoed across the globe. Beau, a rising star in the theatre scene, dis",
+      "published_at": "2026-12-06T02:08:41+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
