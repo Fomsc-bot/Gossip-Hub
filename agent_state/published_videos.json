@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-07T01:04:02+00:00",
+  "last_updated_utc": "2026-12-07T02:25:08+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -2532,6 +2532,51 @@
       "quality_score": 100,
       "script_preview": "What if a top chef's secret baby reveal turns the internet upside down? | Chef Park Eun-young, the famed 'Chinese Cuisine Goddess', stunned fans on JTBC s Please Take Care of Me when she announced she's expecting a baby due April 2027, just seven months after tying the knot. | The couple, who celebrated a quiet wedding last year, kept the pregnancy a secret, but now the world is buzzing. Will her ",
       "published_at": "2026-12-07T01:04:02+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "pZ2G1XINv0o",
+      "format": "long",
+      "title": "Harrison Ford’s 84‑Year‑Old Secret: 16 Years of Marriage Revealed",
+      "description": "Harrison Ford finally breaks his silence on his 16‑year marriage to Calista Flockhart, revealing the hidden challenges of their Hollywood life. Discover why this admission matters now and how it could reshape the legend’s legacy. #HarrisonFord #CalistaFlockhart #CelebritySecrets\n\nWatch next: https://www.youtube.com/watch?v=lYWP6TSJgME\n\nSource: https://pagesix.com/2026/12/05/celebrity-news/harrison-ford-84-makes-rare-admission-about-his-16-year-marriage-to-calista-flockhart-62/",
+      "tags": [
+        "Harrison Ford",
+        "Calista Flockhart",
+        "Hollywood",
+        "Celebrity Marriage",
+        "Page Six",
+        "Liam",
+        "Family",
+        "Exclusive"
+      ],
+      "source_headline": "Harrison Ford, 84, makes rare admission about his 16-year marriage to Calista Flockhart, 62 - Page Six",
+      "source_url": "https://pagesix.com/2026/12/05/celebrity-news/harrison-ford-84-makes-rare-admission-about-his-16-year-marriage-to-calista-flockhart-62/",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "harrison ford",
+        "calista flockhart",
+        "celebrity marriage",
+        "family"
+      ],
+      "duration_sec": 0.0,
+      "quality_score": 100,
+      "script_preview": "Did you know the legendary Harrison Ford just broke his silence after 16 years of marriage? In a surprise interview, the 84 year old actor revealed the hidden truth about his life with Calista Flockhart, and why it matters now. | Ford and Flockhart tied the knot in June 2010, a union that seemed Hollywood perfect. They adopted Liam, now 25, who has been the center of their private world. Their mar",
+      "published_at": "2026-12-07T02:25:08+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
