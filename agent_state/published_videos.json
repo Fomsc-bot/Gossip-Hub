@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-07T10:05:18+00:00",
+  "last_updated_utc": "2026-12-07T11:56:30+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -2714,6 +2714,42 @@
       "quality_score": 100,
       "script_preview": "Picture a hidden speakeasy under a Beverly Hills hotel only the bravest dare enter. | Inside, guests sip cocktails in candlelit rooms, guarded by a tattooed bartender who never leaves the door. But when the elevator doors close, one arm shoots out, stopping the descent why? | Rumor says the bar was built by a famed Hollywood icon, and only those with the right tattoos get in.",
       "published_at": "2026-12-07T10:05:18+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "AsSUeBAU_fw",
+      "format": "short",
+      "title": "GTA 6's Taiwanese Flag Sparks Worldwide Outcry #Shorts #Shorts",
+      "description": "Chinese gamers and state media react to a Taiwanese flag in GTA 6, sparking debate over political symbolism. The incident underscores tensions between gamers an\n\nTaiwanese Flag in GTA 6 Sparks Online Outcry\n\nChinese gamers and state media react to a Taiwanese flag in GTA 6, sparking debate over political symbolism. The incident underscores tensions between gamers an\n\nRead the full story: https://gossiphubofficial.blogspot.com/2026/12/taiwanese-flag-in-gta-6-sparks-online.html\n\n#GossipHub #EntertainmentNews #Gaming #Politics #GTA6 #Taiwan",
+      "tags": [
+        "shorts",
+        "gossiphub",
+        "entertainment",
+        "celebrity"
+      ],
+      "source_headline": "GTA 6's Taiwanese Flag Sparks Worldwide Outcry #Shorts",
+      "source_url": "",
+      "voice": "",
+      "hook_style": "",
+      "topic_keywords": [],
+      "duration_sec": 0.0,
+      "quality_score": 0,
+      "script_preview": "",
+      "published_at": "2026-12-07T11:56:30+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
