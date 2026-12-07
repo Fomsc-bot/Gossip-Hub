@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-06T22:31:11+00:00",
+  "last_updated_utc": "2026-12-07T01:04:02+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -2486,6 +2486,52 @@
       "quality_score": 0,
       "script_preview": "",
       "published_at": "2026-12-06T22:31:11+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "XNJNU0_ofsI",
+      "format": "short",
+      "title": "Chef Park's Shocking Pregnancy Reveal! #Shorts",
+      "description": "Chef Park Eun-young, the 'Chinese Cuisine Goddess', just announced she's expecting a baby due April 2027, only seven months after her wedding. Watch the full reveal and find out why fans are buzzing. #ChefPark #Pregnancy #CelebrityBaby #JTBC #Shorts\n\nWatch next: https://www.youtube.com/watch?v=lYWP6TSJgME\n\nSource: https://www.mk.co.kr/en/hot-issues/12227339",
+      "tags": [
+        "ChefPark",
+        "pregnancy",
+        "celebritybaby",
+        "JTBC",
+        "ChineseCuisine",
+        "Shorts",
+        "foodgossip",
+        "news"
+      ],
+      "source_headline": "young Announces Pregnancy: Son Due April 2027, Seven Months After Wedding",
+      "source_url": "https://www.mk.co.kr/en/hot-issues/12227339",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "shock_reveal",
+      "topic_keywords": [
+        "chef",
+        "pregnancy",
+        "celebrity baby",
+        "jtbc",
+        "chinese cuisine"
+      ],
+      "duration_sec": 34.29,
+      "quality_score": 100,
+      "script_preview": "What if a top chef's secret baby reveal turns the internet upside down? | Chef Park Eun-young, the famed 'Chinese Cuisine Goddess', stunned fans on JTBC s Please Take Care of Me when she announced she's expecting a baby due April 2027, just seven months after tying the knot. | The couple, who celebrated a quiet wedding last year, kept the pregnancy a secret, but now the world is buzzing. Will her ",
+      "published_at": "2026-12-07T01:04:02+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
