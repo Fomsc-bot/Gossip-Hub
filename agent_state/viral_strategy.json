@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated_utc": "2026-12-06T20:30:45+00:00",
+  "last_updated_utc": "2026-12-07T08:08:10+00:00",
   "preferred_voices": {
     "short": [
       "en-US-AndrewMultilingualNeural",
@@ -19,24 +19,24 @@
   },
   "voice_performance": {
     "en-US-AndrewMultilingualNeural": {
-      "samples": 11,
-      "avg_score": 285.24
+      "samples": 15,
+      "avg_score": 230.23
     },
     "en-US-JennyNeural": {
       "samples": 1,
-      "avg_score": 125.65
+      "avg_score": 88.82
     }
   },
   "winning_keywords": [
-    "john wayne",
     "sean duffy",
-    "airport",
     "unusual",
+    "john wayne",
+    "airport",
     "carey",
     "hart",
     "exclusive",
-    "family",
     "pink",
+    "family",
     "celebrity",
     "security",
     "sussex",
@@ -62,56 +62,6 @@
     "long_max_sec": 240
   },
   "queued_followups": [
-    {
-      "id": "520bdb57",
-      "topic": "Cunningham Longtime Patron 🔥🎬✨  #news #media #currentevents #popculture",
-      "reason": "VIRAL_BREAKOUT (180 views)",
-      "source_video_id": "9DVkVxN6OgA",
-      "format": "long",
-      "comments_hint": [],
-      "created_at": "2026-12-05T07:40:20+00:00",
-      "consumed": false
-    },
-    {
-      "id": "4bd45819",
-      "topic": "Matt Damon Daughter 🔥🎬✨  #buzz #mustwatch #viralpost #update",
-      "reason": "VIRAL_BREAKOUT (143 views)",
-      "source_video_id": "Q9y1-oIvYmk",
-      "format": "long",
-      "comments_hint": [],
-      "created_at": "2026-12-05T07:40:20+00:00",
-      "consumed": false
-    },
-    {
-      "id": "37f552f8",
-      "topic": "Pink Carey Hart 🔥🎬✨  #buzz #mustwatch #viralpost #update",
-      "reason": "VIRAL_BREAKOUT (510 views)",
-      "source_video_id": "lYWP6TSJgME",
-      "format": "long",
-      "comments_hint": [],
-      "created_at": "2026-12-05T07:40:20+00:00",
-      "consumed": false
-    },
-    {
-      "id": "1c8405d0",
-      "topic": "Harry Meghan Denied 🔥🎬✨  #buzz #mustwatch #viralpost #update",
-      "reason": "VIRAL_BREAKOUT (812 views)",
-      "source_video_id": "OMklWesA1to",
-      "format": "long",
-      "comments_hint": [],
-      "created_at": "2026-12-05T07:40:20+00:00",
-      "consumed": false
-    },
-    {
-      "id": "470e53e8",
-      "topic": "Mcbride Actor Known 📰🔥⚡ #News #Update  #buzz #mustwatch #viralpost #update",
-      "reason": "VIRAL_BREAKOUT (306 views)",
-      "source_video_id": "vE3umd6MlWU",
-      "format": "long",
-      "comments_hint": [],
-      "created_at": "2026-12-05T07:40:20+00:00",
-      "consumed": false
-    },
     {
       "id": "b1ff022d",
       "topic": "Amanda Seyfried Files 🔥🎬✨  #reels #hotnews #trendingnow #viralvideo",
@@ -203,6 +153,66 @@
       "comments_hint": [],
       "created_at": "2026-12-06T20:30:43+00:00",
       "consumed": false
+    },
+    {
+      "id": "7e888dc8",
+      "topic": "Al Jardine's Shocking Secret About Mike Love's Legacy",
+      "reason": "VIRAL_BREAKOUT (375 views)",
+      "source_video_id": "kp6vJY3OJqI",
+      "format": "long",
+      "comments_hint": [],
+      "created_at": "2026-12-07T08:08:10+00:00",
+      "consumed": false
+    },
+    {
+      "id": "74e79340",
+      "topic": "The Odyssey's 19 Nods Break Record — Who Will Win?",
+      "reason": "VIRAL_BREAKOUT (303 views)",
+      "source_video_id": "mw_eUrShbLg",
+      "format": "long",
+      "comments_hint": [],
+      "created_at": "2026-12-07T08:08:10+00:00",
+      "consumed": false
+    },
+    {
+      "id": "631f8105",
+      "topic": "Ricky Wilson Leaves the Jungle—Why?",
+      "reason": "VIRAL_BREAKOUT (221 views)",
+      "source_video_id": "VPg38oDvs1I",
+      "format": "long",
+      "comments_hint": [],
+      "created_at": "2026-12-07T08:08:10+00:00",
+      "consumed": false
+    },
+    {
+      "id": "05eef6a5",
+      "topic": "Harry vs. Charles: Royal Christmas Face-Off",
+      "reason": "VIRAL_BREAKOUT (411 views)",
+      "source_video_id": "LYTJZpu2mpc",
+      "format": "long",
+      "comments_hint": [],
+      "created_at": "2026-12-07T08:08:10+00:00",
+      "consumed": false
+    },
+    {
+      "id": "4c7e38e2",
+      "topic": "Prime Video's 2026 King: Off Campus dethrones Reacher!",
+      "reason": "VIRAL_BREAKOUT (334 views)",
+      "source_video_id": "IwxS8H2slKc",
+      "format": "long",
+      "comments_hint": [],
+      "created_at": "2026-12-07T08:08:10+00:00",
+      "consumed": false
+    },
+    {
+      "id": "9dbe9a1c",
+      "topic": "Chef Park's Shocking Pregnancy Reveal!",
+      "reason": "VIRAL_BREAKOUT (174 views)",
+      "source_video_id": "XNJNU0_ofsI",
+      "format": "long",
+      "comments_hint": [],
+      "created_at": "2026-12-07T08:08:10+00:00",
+      "consumed": false
     }
   ],
   "best_upload_hours_utc": [
@@ -213,9 +223,9 @@
   ],
   "last_bonus_dispatch_utc": "2026-12-06T20:30:45+00:00",
   "channel_summary": {
-    "total_tracked": 50,
-    "median_views": 33,
-    "median_views_per_hour": 0.7,
+    "total_tracked": 57,
+    "median_views": 44,
+    "median_views_per_hour": 0.64,
     "top_video_id": "lYWP6TSJgME",
     "top_video_title": "Pink Carey Hart 🔥🎬✨ #shorts #buzz #mustwatch #viralpost #update"
   }
