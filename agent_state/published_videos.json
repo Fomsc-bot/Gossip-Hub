@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-08T05:32:04+00:00",
+  "last_updated_utc": "2026-12-08T06:25:07+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -3070,6 +3070,51 @@
       "quality_score": 0,
       "script_preview": "",
       "published_at": "2026-12-08T05:32:04+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "GH1n5eEYaD0",
+      "format": "short",
+      "title": "Prue Leith Calls Welsh Cakes the WORST TV Dessert! #Shorts",
+      "description": "Watch as GBBO legend Prue Leith slams Welsh cakes, calling them the worst thing she's ever judged on TV. Angela Hartnett joins in, calling the dish a 'dreadful idea'. Find out why this classic dessert sparked a culinary showdown! #GBBO #PrueLeith #AngelaHartnett #WelshCakes #CookingDrama\n\nWatch next: https://www.youtube.com/watch?v=lYWP6TSJgME\n\nSource: https://www.bbc.com/news/articles/crgj30z11l51o",
+      "tags": [
+        "Prue Leith",
+        "Angela Hartnett",
+        "Great British Bake Off",
+        "Welsh cakes",
+        "food controversy",
+        "TV judges",
+        "cooking drama",
+        "shorts"
+      ],
+      "source_headline": "Dame Prue Leith says Welsh cakes dish was the worst thing she has judged on TV",
+      "source_url": "https://www.bbc.com/news/articles/crgj30z11l51o",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "shock_reveal",
+      "topic_keywords": [
+        "prue leith",
+        "angela hartnett",
+        "welsh cakes",
+        "great british bake off"
+      ],
+      "duration_sec": 28.98,
+      "quality_score": 100,
+      "script_preview": "Imagine your favorite TV judge calling a classic dessert the worst thing she's ever seen. | Prue Leith, the legendary GBBO judge, just slammed a Welsh cakes challenge, calling it the worst thing she's ever judged on TV. | And guess what? Chef Angela Hartnett joined the chorus, labeling the pudding a 'dreadful idea' but why did they both hate it so much?",
+      "published_at": "2026-12-08T06:25:07+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
