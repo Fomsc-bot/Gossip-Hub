@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-07T20:28:20+00:00",
+  "last_updated_utc": "2026-12-08T01:26:09+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -2786,6 +2786,51 @@
       "quality_score": 0,
       "script_preview": "",
       "published_at": "2026-12-07T20:28:20+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "9hbSGawda8I",
+      "format": "long",
+      "title": "Gayle King’s Heart‑Wrenching Return to CBS Mornings",
+      "description": "Gayle King’s return to CBS Mornings after her son‑in‑law’s sudden death stunned viewers. Find out what happened behind the scenes and why this moment matters now. #CBSMornings #GayleKing #CelebrityNews\n\nWatch next: https://www.youtube.com/watch?v=lYWP6TSJgME\n\nSource: https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/07/gayle-king-cbs-mornings-return-virgil-miller-death/93056735007/",
+      "tags": [
+        "Gayle King",
+        "CBS Mornings",
+        "Virgil Miller",
+        "TV News",
+        "Celebrity News",
+        "Morning Show",
+        "Breaking News",
+        "Entertainment"
+      ],
+      "source_headline": "Gayle King 'CBS Mornings' return after son in law Virgil Miller death",
+      "source_url": "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/07/gayle-king-cbs-mornings-return-virgil-miller-death/93056735007/",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "gayle king",
+        "cbs mornings",
+        "virgil miller",
+        "return"
+      ],
+      "duration_sec": 0.0,
+      "quality_score": 100,
+      "script_preview": "Imagine the newsroom lights dimming, a silence hanging like a curtain CBS Mornings paused, but why? Gayle King s return after her son in law s death shocked fans worldwide. | Virgil Miller, the charismatic husband of Gayle s daughter, died unexpectedly last month. The news hit the network like a thunderclap, leaving the studio in a stunned hush. | Gayle took a week off, stepping away from the came",
+      "published_at": "2026-12-08T01:26:09+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
