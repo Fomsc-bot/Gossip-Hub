@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-08T02:26:57+00:00",
+  "last_updated_utc": "2026-12-08T02:30:42+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -2917,6 +2917,42 @@
       "quality_score": 100,
       "script_preview": "Taylor Swift just walked out of a Hollywood Q&A in a jaw dropping black dress what's the secret? | The pop superstar joined Conan O Brien in Los Angeles to promote her latest Pixar powered single, a track that could land her first Oscar nod. | But why did she choose that sleek black look? And what does the song mean for her career? Stay tuned.",
       "published_at": "2026-12-08T02:26:57+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "25_wd47L1Mc",
+      "format": "short",
+      "title": "Prince Harry And Meghan Kids' American Accents Revealed #Shorts #Shorts",
+      "description": "Yahoo reports that Archie and Lilibet’s American accents are evident in a rare audio clip, highlighting their California roots and raising questions about the r\n\nHarry and Meghan’s Children Show Off American Accents in Rare Audio\n\nYahoo reports that Archie and Lilibet’s American accents are evident in a rare audio clip, highlighting their California roots and raising questions about the r\n\nRead the full story: https://gossiphubofficial.blogspot.com/2026/12/harry-and-meghans-children-show-off.html\n\n#GossipHub #EntertainmentNews #RoyalFamily #MeghanMarkle #Archie #Lilibet",
+      "tags": [
+        "shorts",
+        "gossiphub",
+        "entertainment",
+        "celebrity"
+      ],
+      "source_headline": "Prince Harry And Meghan Kids' American Accents Revealed #Shorts",
+      "source_url": "",
+      "voice": "",
+      "hook_style": "",
+      "topic_keywords": [],
+      "duration_sec": 0.0,
+      "quality_score": 0,
+      "script_preview": "",
+      "published_at": "2026-12-08T02:30:42+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
