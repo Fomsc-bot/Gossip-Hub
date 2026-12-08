@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-08T18:24:00+00:00",
+  "last_updated_utc": "2026-12-08T19:17:51+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -3346,6 +3346,42 @@
         "checked_at": "2026-12-08T18:23:45+00:00"
       },
       "performance_tier": "STALLED_NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "ffGwyRljpCI",
+      "format": "short",
+      "title": "Broadway 2026: Cats & Flying Vampires! #Shorts #Shorts",
+      "description": "EW lists 10 standout 2026 Broadway productions, featuring Dancing Cats, flying vampires, and transsexual Transylvanians, highlighting the season’s diverse creat\n\nBroadway’s 2026 Highlights: From Dancing Cats to Flying Vampires\n\nEW lists 10 standout 2026 Broadway productions, featuring Dancing Cats, flying vampires, and transsexual Transylvanians, highlighting the season’s diverse creat\n\nRead the full story: https://gossiphubofficial.blogspot.com/2026/12/broadways-2026-highlights-from-dancing.html\n\n#GossipHub #EntertainmentNews #Broadway #Entertainment #2026 #EW",
+      "tags": [
+        "shorts",
+        "gossiphub",
+        "entertainment",
+        "celebrity"
+      ],
+      "source_headline": "Broadway 2026: Cats & Flying Vampires! #Shorts",
+      "source_url": "",
+      "voice": "",
+      "hook_style": "",
+      "topic_keywords": [],
+      "duration_sec": 0.0,
+      "quality_score": 0,
+      "script_preview": "",
+      "published_at": "2026-12-08T19:17:51+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
       "metadata_revisions": 0,
       "last_optimized_at": "",
       "engagement_comment_posted": false,
