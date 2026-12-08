@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-08T02:30:42+00:00",
+  "last_updated_utc": "2026-12-08T03:59:56+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -2953,6 +2953,51 @@
       "quality_score": 0,
       "script_preview": "",
       "published_at": "2026-12-08T02:30:42+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "v5qcgbtXts0",
+      "format": "short",
+      "title": "Did Banksy Just Honor Sir Michael Caine? #Shorts",
+      "description": "Discover how Banksy honored Sir Michael Caine with a hidden mural on Whitehall. Watch the reveal and share your thoughts! #Banksy #SirMichaelCaine #StreetArt\n\nWatch next: https://www.youtube.com/watch?v=lYWP6TSJgME\n\nSource: https://www.aol.co.uk/articles/banksy-pays-tribute-sir-michael-155152000.html",
+      "tags": [
+        "Banksy",
+        "Sir Michael Caine",
+        "tribute",
+        "London",
+        "streetart",
+        "wallart",
+        "viral",
+        "shorts"
+      ],
+      "source_headline": "Banksy pays tribute to Sir Michael Caine with artwork on London wall",
+      "source_url": "https://www.aol.co.uk/articles/banksy-pays-tribute-sir-michael-155152000.html",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "banksy",
+        "sir michael caine",
+        "tribute",
+        "london wall"
+      ],
+      "duration_sec": 32.73,
+      "quality_score": 100,
+      "script_preview": "Banksy just unveiled a secret tribute to Sir Michael Caine did he paint his face? | After the legendary actor s passing, the elusive street artist claimed to have sprayed a nose and grin on a Whitehall wall, hidden under CCTV. | The mural, located at Gwydyr House, eerily mirrors Caine s iconic smile, sparking a frenzy of speculation was it a genuine homage or a clever stunt?",
+      "published_at": "2026-12-08T03:59:56+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
