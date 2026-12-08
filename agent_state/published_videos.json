@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-08T23:18:27+00:00",
+  "last_updated_utc": "2026-12-08T23:43:29+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -3417,6 +3417,51 @@
       "quality_score": 100,
       "script_preview": "Imagine a world where the eyes of a legendary actor watch over you now that world is real. Banksy has turned two London security cameras into the unmistakable smirk of the late Michael Caine, turning public surveillance into a living tribute. | Michael Caine, a British icon known for his roles in films like 'The Dark Knight' and 'The Italian Job,' recently passed away. His legacy of wit and charm ",
       "published_at": "2026-12-08T23:18:27+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "TAa6JJbRp_s",
+      "format": "short",
+      "title": "Delilah's Daughter Tanginique: The Shocking New Details Revealed #Shorts",
+      "description": "Delilah's daughter Tanginique, 40, mother of four, died under mysterious circumstances. New details have emerged from the heartbreaking TikTok announcement. #Delilah #Tanginique #CelebrityNews #Shorts\n\nWatch next: https://www.youtube.com/watch?v=25_wd47L1Mc\n\nSource: https://pagesix.com/2026/12/07/celebrity-news/heartbreaking-new-details-in-death-of-radio-host-delilahs-daughter-tanginique-revealed/",
+      "tags": [
+        "Delilah",
+        "Tanginique",
+        "CelebrityNews",
+        "RadioHost",
+        "TikTok",
+        "FamilyDrama",
+        "Shorts",
+        "MysteriousDeath"
+      ],
+      "source_headline": "Heartbreaking new details in death of radio host Delilah’s daughter Tanginique revealed - Page Six",
+      "source_url": "https://pagesix.com/2026/12/07/celebrity-news/heartbreaking-new-details-in-death-of-radio-host-delilahs-daughter-tanginique-revealed/",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "shock_reveal",
+      "topic_keywords": [
+        "family",
+        "exclusive",
+        "delilah",
+        "tanginique"
+      ],
+      "duration_sec": 28.85,
+      "quality_score": 100,
+      "script_preview": "The shocking truth about Delilah's daughter Tanginique just hit the internet. | Tanginique, 40, was a devoted mother of four and had been adopted by the beloved radio host in the 90s. | Last month, Delilah posted a heartbreaking TikTok video announcing Tanginique's death, leaving fans in shock.",
+      "published_at": "2026-12-08T23:43:29+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
