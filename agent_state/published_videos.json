@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-08T12:01:13+00:00",
+  "last_updated_utc": "2026-12-08T13:35:29+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -3206,6 +3206,42 @@
       "quality_score": 100,
       "script_preview": "Did you know the truth behind Mike Love s death certificate could change how we view aging? | The certificate reveals he battled bladder cancer and a silent heart condition for years, yet his public image remained that of a rock legend. | Despite the diagnosis, he kept touring until 2024, hiding the pain behind a smile. What secret did he keep from fans?",
       "published_at": "2026-12-08T12:01:13+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "GrRHuk-CRlw",
+      "format": "short",
+      "title": "Esparza's 'Galileo': History vs. Camp Showdown #Shorts #Shorts",
+      "description": "Raúl Esparza stars in Broadway's 'Galileo,' a rock musical that mixes history lessons with camp, leaving critics and audiences puzzled about its direction.\n\nEsparza's 'Galileo' Struggles Between History and Camp\n\nRaúl Esparza stars in Broadway's 'Galileo,' a rock musical that mixes history lessons with camp, leaving critics and audiences puzzled about its direction.\n\nRead the full story: https://gossiphubofficial.blogspot.com/2026/12/esparzas-galileo-struggles-between.html\n\n#GossipHub #EntertainmentNews #Broadway #RaLEsparza #Musical #Rock",
+      "tags": [
+        "shorts",
+        "gossiphub",
+        "entertainment",
+        "celebrity"
+      ],
+      "source_headline": "Esparza's 'Galileo': History vs. Camp Showdown #Shorts",
+      "source_url": "",
+      "voice": "",
+      "hook_style": "",
+      "topic_keywords": [],
+      "duration_sec": 0.0,
+      "quality_score": 0,
+      "script_preview": "",
+      "published_at": "2026-12-08T13:35:29+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
