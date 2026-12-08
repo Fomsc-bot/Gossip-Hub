@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-08T01:59:24+00:00",
+  "last_updated_utc": "2026-12-08T02:26:57+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -2885,6 +2885,53 @@
       "actions_taken": [
         "2026-12-08T01:59:12+00:00: posted engagement comment"
       ]
+    },
+    {
+      "video_id": "BmgyP695ekU",
+      "format": "short",
+      "title": "Did Taylor Swift’s Black Dress Signal an Oscar? #Shorts",
+      "description": "Taylor Swift dazzles in a sleek black dress at the Toy Story 5 Q&A with Conan O'Brien—could this be her first Oscar moment? Watch the full reveal and get the inside scoop! #TaylorSwift #ToyStory5 #Oscars #ConanOBrian #MusicNews\n\nWatch next: https://www.youtube.com/watch?v=lYWP6TSJgME\n\nSource: https://www.usatoday.com/story/entertainment/music/2026/12/06/taylor-swift-black-dress-toy-story-5-qa-los-angeles-photos/93110531007/",
+      "tags": [
+        "shorts",
+        "Taylor Swift",
+        "Toy Story 5",
+        "Conan O'Brien",
+        "Oscars",
+        "Black Dress",
+        "Music",
+        "Pixar",
+        "Hollywood"
+      ],
+      "source_headline": "Taylor Swift stuns in sleek black dress at 'Toy Story 5' Q&A – See photos - USA Today",
+      "source_url": "https://www.usatoday.com/story/entertainment/music/2026/12/06/taylor-swift-black-dress-toy-story-5-qa-los-angeles-photos/93110531007/",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "taylor swift",
+        "toy story 5",
+        "conan o'brien",
+        "oscar nomination",
+        "black dress"
+      ],
+      "duration_sec": 27.04,
+      "quality_score": 100,
+      "script_preview": "Taylor Swift just walked out of a Hollywood Q&A in a jaw dropping black dress what's the secret? | The pop superstar joined Conan O Brien in Los Angeles to promote her latest Pixar powered single, a track that could land her first Oscar nod. | But why did she choose that sleek black look? And what does the song mean for her career? Stay tuned.",
+      "published_at": "2026-12-08T02:26:57+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
     }
   ]
 }
