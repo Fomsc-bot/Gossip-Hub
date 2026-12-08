@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-08T03:59:56+00:00",
+  "last_updated_utc": "2026-12-08T04:36:17+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -2998,6 +2998,42 @@
       "quality_score": 100,
       "script_preview": "Banksy just unveiled a secret tribute to Sir Michael Caine did he paint his face? | After the legendary actor s passing, the elusive street artist claimed to have sprayed a nose and grin on a Whitehall wall, hidden under CCTV. | The mural, located at Gwydyr House, eerily mirrors Caine s iconic smile, sparking a frenzy of speculation was it a genuine homage or a clever stunt?",
       "published_at": "2026-12-08T03:59:56+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "14g_vEco2Uk",
+      "format": "short",
+      "title": "Why Tom Cruise Finally Got a Golden Globe Nod #Shorts #Shorts",
+      "description": "Tom Cruise receives his first Golden Globe nomination since 2009, raising questions about the film that earned him the nod.\n\nTom Cruise Earns First Golden Globe Nod in 17 Years\n\nTom Cruise receives his first Golden Globe nomination since 2009, raising questions about the film that earned him the nod.\n\nRead the full story: https://gossiphubofficial.blogspot.com/2026/12/tom-cruise-earns-first-golden-globe-nod.html\n\n#GossipHub #EntertainmentNews #TomCruise #GoldenGlobes #Hollywood #Awards",
+      "tags": [
+        "shorts",
+        "gossiphub",
+        "entertainment",
+        "celebrity"
+      ],
+      "source_headline": "Why Tom Cruise Finally Got a Golden Globe Nod #Shorts",
+      "source_url": "",
+      "voice": "",
+      "hook_style": "",
+      "topic_keywords": [],
+      "duration_sec": 0.0,
+      "quality_score": 0,
+      "script_preview": "",
+      "published_at": "2026-12-08T04:36:17+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
