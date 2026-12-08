@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-08T19:17:51+00:00",
+  "last_updated_utc": "2026-12-08T23:18:27+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -3372,6 +3372,51 @@
       "quality_score": 0,
       "script_preview": "",
       "published_at": "2026-12-08T19:17:51+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "CsJNhBzDTtU",
+      "format": "long",
+      "title": "Banksy Turns Cameras Into Michael Caine's Eyes—Shocking Tribute!",
+      "description": "Discover how Banksy transformed London security cameras into a moving tribute to the late Michael Caine. Watch the viral reaction and join the debate! #Banksy #MichaelCaine #Graffiti #Art #London\n\nWatch next: https://www.youtube.com/watch?v=25_wd47L1Mc\n\nSource: https://apnews.com/article/banksy-michael-caine-eyes-camera-london-graffiti-b10d647a5e13cd6329c04faddbd3018e",
+      "tags": [
+        "Banksy",
+        "Michael Caine",
+        "Graffiti",
+        "Tribute",
+        "London",
+        "Art",
+        "Surveillance",
+        "Viral"
+      ],
+      "source_headline": "Banksy sees the eyes of Michael Caine in security cameras in tribute to late British actor - AP News",
+      "source_url": "https://apnews.com/article/banksy-michael-caine-eyes-camera-london-graffiti-b10d647a5e13cd6329c04faddbd3018e",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "banksy",
+        "michael caine",
+        "graffiti",
+        "tribute"
+      ],
+      "duration_sec": 0.0,
+      "quality_score": 100,
+      "script_preview": "Imagine a world where the eyes of a legendary actor watch over you now that world is real. Banksy has turned two London security cameras into the unmistakable smirk of the late Michael Caine, turning public surveillance into a living tribute. | Michael Caine, a British icon known for his roles in films like 'The Dark Knight' and 'The Italian Job,' recently passed away. His legacy of wit and charm ",
+      "published_at": "2026-12-08T23:18:27+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
