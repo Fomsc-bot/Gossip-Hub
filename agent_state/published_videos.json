@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-08T06:25:07+00:00",
+  "last_updated_utc": "2026-12-08T07:07:41+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -3115,6 +3115,51 @@
       "quality_score": 100,
       "script_preview": "Imagine your favorite TV judge calling a classic dessert the worst thing she's ever seen. | Prue Leith, the legendary GBBO judge, just slammed a Welsh cakes challenge, calling it the worst thing she's ever judged on TV. | And guess what? Chef Angela Hartnett joined the chorus, labeling the pudding a 'dreadful idea' but why did they both hate it so much?",
       "published_at": "2026-12-08T06:25:07+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "EqQeiawVkCk",
+      "format": "long",
+      "title": "Pink's Husband Leaves NYC Home—What Really Happened?",
+      "description": "Pink’s star‑powered marriage faces a sudden twist as Carey Hart abandons their NYC home for Las Vegas. Find out what sparked the split and why the world is buzzing. #CareyHart #Pink #CelebrityDrama #LasVegas\n\nWatch next: https://www.youtube.com/watch?v=lYWP6TSJgME\n\nSource: https://www.yahoo.com/entertainment/celebrity/articles/pinks-husband-carey-hart-leaves-184737875.html",
+      "tags": [
+        "Carey Hart",
+        "Pink",
+        "Las Vegas",
+        "Motocross",
+        "Celebrity split",
+        "NYC",
+        "Pop music",
+        "Viral"
+      ],
+      "source_headline": "Pink's husband Carey Hart leaves family home behind amid split reports: 'Knew that was gonna happen",
+      "source_url": "https://www.yahoo.com/entertainment/celebrity/articles/pinks-husband-carey-hart-leaves-184737875.html",
+      "voice": "en-US-BrianNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "carey hart",
+        "pink",
+        "las vegas",
+        "family"
+      ],
+      "duration_sec": 0.0,
+      "quality_score": 100,
+      "script_preview": "If you re a Pink fan, you ll want to know why her husband s sudden move from New York City to Las Vegas is shaking the pop world right now. | Carey Hart, the famed motocross champion, has been a pillar of Pink s personal and public life. Together they built a high profile household in Manhattan, but that s all about to change. | Sources say Hart left the family home behind amid rumors of a split. ",
+      "published_at": "2026-12-08T07:07:41+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
