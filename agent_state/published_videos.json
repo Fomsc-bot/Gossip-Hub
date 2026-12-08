@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-08T07:07:41+00:00",
+  "last_updated_utc": "2026-12-08T12:01:13+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -3160,6 +3160,52 @@
       "quality_score": 100,
       "script_preview": "If you re a Pink fan, you ll want to know why her husband s sudden move from New York City to Las Vegas is shaking the pop world right now. | Carey Hart, the famed motocross champion, has been a pillar of Pink s personal and public life. Together they built a high profile household in Manhattan, but that s all about to change. | Sources say Hart left the family home behind amid rumors of a split. ",
       "published_at": "2026-12-08T07:07:41+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "YTQl8BSSfoU",
+      "format": "short",
+      "title": "Mike Love's Death Certificate Reveals Shocking Secrets #Shorts",
+      "description": "Mike Love's death certificate has been making headlines, revealing a hidden battle with bladder cancer and a silent heart condition. Learn how these health struggles impacted the legendary musician's final years. #MikeLove #DeathCertificate #HealthSecrets #MusicHistory\n\nWatch next: https://www.youtube.com/watch?v=lYWP6TSJgME\n\nSource: https://www.usatoday.com/story/entertainment/music/2026/12/07/mike-love-death-certificate-bladder-cancer/93011210007/",
+      "tags": [
+        "shorts",
+        "Mike Love",
+        "Death Certificate",
+        "Bladder Cancer",
+        "Cardiac Arrest",
+        "Music Legends",
+        "Health Secrets",
+        "Rock Music",
+        "Celebrity Health"
+      ],
+      "source_headline": "Mike Love death certificate",
+      "source_url": "https://www.usatoday.com/story/entertainment/music/2026/12/07/mike-love-death-certificate-bladder-cancer/93011210007/",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "mike love",
+        "death certificate",
+        "bladder cancer",
+        "cardiac arrest"
+      ],
+      "duration_sec": 30.57,
+      "quality_score": 100,
+      "script_preview": "Did you know the truth behind Mike Love s death certificate could change how we view aging? | The certificate reveals he battled bladder cancer and a silent heart condition for years, yet his public image remained that of a rock legend. | Despite the diagnosis, he kept touring until 2024, hiding the pain behind a smile. What secret did he keep from fans?",
+      "published_at": "2026-12-08T12:01:13+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
