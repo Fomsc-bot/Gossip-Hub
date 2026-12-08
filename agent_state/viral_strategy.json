@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated_utc": "2026-12-07T08:08:10+00:00",
+  "last_updated_utc": "2026-12-08T01:59:24+00:00",
   "preferred_voices": {
     "short": [
       "en-US-AndrewMultilingualNeural",
@@ -19,30 +19,30 @@
   },
   "voice_performance": {
     "en-US-AndrewMultilingualNeural": {
-      "samples": 15,
-      "avg_score": 230.23
+      "samples": 17,
+      "avg_score": 113.09
     },
     "en-US-JennyNeural": {
       "samples": 1,
-      "avg_score": 88.82
+      "avg_score": 83.73
     }
   },
   "winning_keywords": [
     "sean duffy",
-    "unusual",
     "john wayne",
     "airport",
+    "unusual",
     "carey",
     "hart",
-    "exclusive",
-    "pink",
     "family",
+    "pink",
+    "exclusive",
+    "harrison ford",
     "celebrity",
     "security",
     "sussex",
     "still",
-    "hidden",
-    "noah"
+    "hidden"
   ],
   "avoid_keywords": [],
   "winning_hook_styles": [
@@ -62,58 +62,6 @@
     "long_max_sec": 240
   },
   "queued_followups": [
-    {
-      "id": "b1ff022d",
-      "topic": "Amanda Seyfried Files 🔥🎬✨  #reels #hotnews #trendingnow #viralvideo",
-      "reason": "VIRAL_BREAKOUT (402 views)",
-      "source_video_id": "pLvzix5Wswk",
-      "format": "long",
-      "comments_hint": [],
-      "created_at": "2026-12-05T07:40:20+00:00",
-      "consumed": false
-    },
-    {
-      "id": "9e32abad",
-      "topic": "Alicia Keys Announced 🔥🎬✨  #ytshorts #breakingnews #explore #entertainment",
-      "reason": "VIRAL_BREAKOUT (949 views)",
-      "source_video_id": "B4icWzPrhkY",
-      "format": "long",
-      "comments_hint": [],
-      "created_at": "2026-12-05T07:40:20+00:00",
-      "consumed": false
-    },
-    {
-      "id": "5da6d210",
-      "topic": "Rick Reveals Surprise 🔥🎬✨  #trending #viral #fyp #youtubeshorts",
-      "reason": "VIRAL_BREAKOUT (776 views)",
-      "source_video_id": "oumwfXs8M5Y",
-      "format": "long",
-      "comments_hint": [],
-      "created_at": "2026-12-05T07:40:20+00:00",
-      "consumed": false
-    },
-    {
-      "id": "b17786e1",
-      "topic": "Did Alexa Bliss Hide a PR Stunt?",
-      "reason": "VIRAL_BREAKOUT (316 views)",
-      "source_video_id": "oqFVgLPDeGE",
-      "format": "long",
-      "comments_hint": [
-        "Do you think Alexa Bliss was hiding a PR stunt? Drop your thoughts below—let's debate! #Shorts\n\nMore trending drama: https://www.youtube.com/watch?v=B4icWzPrhkY"
-      ],
-      "created_at": "2026-12-05T20:28:59+00:00",
-      "consumed": false
-    },
-    {
-      "id": "03fb28cb",
-      "topic": "Nakoa-Wolf's Mom's Secret Dune Audition Hack!",
-      "reason": "VIRAL_BREAKOUT (297 views)",
-      "source_video_id": "-aHUSkYZo84",
-      "format": "long",
-      "comments_hint": [],
-      "created_at": "2026-12-05T20:28:59+00:00",
-      "consumed": false
-    },
     {
       "id": "557d3ff0",
       "topic": "Charlie Sheen's Secret Love Revealed After Sobriety",
@@ -213,6 +161,56 @@
       "comments_hint": [],
       "created_at": "2026-12-07T08:08:10+00:00",
       "consumed": false
+    },
+    {
+      "id": "b325f23b",
+      "topic": "Cunningham Longtime Patron 🔥🎬✨  #news #media #currentevents #popculture",
+      "reason": "VIRAL_BREAKOUT (900 views)",
+      "source_video_id": "9DVkVxN6OgA",
+      "format": "long",
+      "comments_hint": [],
+      "created_at": "2026-12-08T01:59:22+00:00",
+      "consumed": false
+    },
+    {
+      "id": "0852b67c",
+      "topic": "Matt Damon Daughter 🔥🎬✨  #buzz #mustwatch #viralpost #update",
+      "reason": "VIRAL_BREAKOUT (954 views)",
+      "source_video_id": "Q9y1-oIvYmk",
+      "format": "long",
+      "comments_hint": [],
+      "created_at": "2026-12-08T01:59:22+00:00",
+      "consumed": false
+    },
+    {
+      "id": "36f734e1",
+      "topic": "Pink Carey Hart 🔥🎬✨  #buzz #mustwatch #viralpost #update",
+      "reason": "VIRAL_BREAKOUT (993 views)",
+      "source_video_id": "lYWP6TSJgME",
+      "format": "long",
+      "comments_hint": [],
+      "created_at": "2026-12-08T01:59:22+00:00",
+      "consumed": false
+    },
+    {
+      "id": "9b682f90",
+      "topic": "Harry Meghan Denied 🔥🎬✨  #buzz #mustwatch #viralpost #update",
+      "reason": "VIRAL_BREAKOUT (957 views)",
+      "source_video_id": "OMklWesA1to",
+      "format": "long",
+      "comments_hint": [],
+      "created_at": "2026-12-08T01:59:22+00:00",
+      "consumed": false
+    },
+    {
+      "id": "b60a24cb",
+      "topic": "Mcbride Actor Known 📰🔥⚡ #News #Update  #buzz #mustwatch #viralpost #update",
+      "reason": "VIRAL_BREAKOUT (341 views)",
+      "source_video_id": "vE3umd6MlWU",
+      "format": "long",
+      "comments_hint": [],
+      "created_at": "2026-12-08T01:59:22+00:00",
+      "consumed": false
     }
   ],
   "best_upload_hours_utc": [
@@ -221,11 +219,11 @@
     15,
     21
   ],
-  "last_bonus_dispatch_utc": "2026-12-06T20:30:45+00:00",
+  "last_bonus_dispatch_utc": "2026-12-08T01:59:24+00:00",
   "channel_summary": {
-    "total_tracked": 57,
-    "median_views": 44,
-    "median_views_per_hour": 0.64,
+    "total_tracked": 61,
+    "median_views": 30,
+    "median_views_per_hour": 0.58,
     "top_video_id": "lYWP6TSJgME",
     "top_video_title": "Pink Carey Hart 🔥🎬✨ #shorts #buzz #mustwatch #viralpost #update"
   }
