@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated_utc": "2026-12-08T01:59:24+00:00",
+  "last_updated_utc": "2026-12-08T18:24:00+00:00",
   "preferred_voices": {
     "short": [
       "en-US-AndrewMultilingualNeural",
@@ -19,12 +19,16 @@
   },
   "voice_performance": {
     "en-US-AndrewMultilingualNeural": {
-      "samples": 17,
-      "avg_score": 113.09
+      "samples": 21,
+      "avg_score": 101.18
     },
     "en-US-JennyNeural": {
       "samples": 1,
-      "avg_score": 83.73
+      "avg_score": 83.63
+    },
+    "en-US-BrianNeural": {
+      "samples": 1,
+      "avg_score": 0.8
     }
   },
   "winning_keywords": [
@@ -35,14 +39,14 @@
     "carey",
     "hart",
     "family",
-    "pink",
     "exclusive",
+    "pink",
+    "gayle king",
     "harrison ford",
     "celebrity",
     "security",
     "sussex",
-    "still",
-    "hidden"
+    "still"
   ],
   "avoid_keywords": [],
   "winning_hook_styles": [
@@ -62,96 +66,6 @@
     "long_max_sec": 240
   },
   "queued_followups": [
-    {
-      "id": "557d3ff0",
-      "topic": "Charlie Sheen's Secret Love Revealed After Sobriety",
-      "reason": "VIRAL_BREAKOUT (250 views)",
-      "source_video_id": "dK3yB3MASXU",
-      "format": "long",
-      "comments_hint": [],
-      "created_at": "2026-12-06T07:30:30+00:00",
-      "consumed": false
-    },
-    {
-      "id": "f9948301",
-      "topic": "New York or UK? The Sussexes' Next Move Revealed",
-      "reason": "VIRAL_BREAKOUT (336 views)",
-      "source_video_id": "rBQIQNoSK1k",
-      "format": "long",
-      "comments_hint": [],
-      "created_at": "2026-12-06T07:30:30+00:00",
-      "consumed": false
-    },
-    {
-      "id": "f2b702fc",
-      "topic": "When Art Meets TikTok: Natalie Portman's Satirical Film Revealed",
-      "reason": "VIRAL_BREAKOUT (239 views)",
-      "source_video_id": "IQ2JRo__uy0",
-      "format": "long",
-      "comments_hint": [],
-      "created_at": "2026-12-06T20:30:43+00:00",
-      "consumed": false
-    },
-    {
-      "id": "daff8781",
-      "topic": "Mckenna Grace’s 2‑Year Chase for Daphne: The Untold Scooby‑Doo Drama",
-      "reason": "VIRAL_BREAKOUT (120 views)",
-      "source_video_id": "DTZUMwl_GVs",
-      "format": "long",
-      "comments_hint": [],
-      "created_at": "2026-12-06T20:30:43+00:00",
-      "consumed": false
-    },
-    {
-      "id": "7e888dc8",
-      "topic": "Al Jardine's Shocking Secret About Mike Love's Legacy",
-      "reason": "VIRAL_BREAKOUT (375 views)",
-      "source_video_id": "kp6vJY3OJqI",
-      "format": "long",
-      "comments_hint": [],
-      "created_at": "2026-12-07T08:08:10+00:00",
-      "consumed": false
-    },
-    {
-      "id": "74e79340",
-      "topic": "The Odyssey's 19 Nods Break Record — Who Will Win?",
-      "reason": "VIRAL_BREAKOUT (303 views)",
-      "source_video_id": "mw_eUrShbLg",
-      "format": "long",
-      "comments_hint": [],
-      "created_at": "2026-12-07T08:08:10+00:00",
-      "consumed": false
-    },
-    {
-      "id": "631f8105",
-      "topic": "Ricky Wilson Leaves the Jungle—Why?",
-      "reason": "VIRAL_BREAKOUT (221 views)",
-      "source_video_id": "VPg38oDvs1I",
-      "format": "long",
-      "comments_hint": [],
-      "created_at": "2026-12-07T08:08:10+00:00",
-      "consumed": false
-    },
-    {
-      "id": "05eef6a5",
-      "topic": "Harry vs. Charles: Royal Christmas Face-Off",
-      "reason": "VIRAL_BREAKOUT (411 views)",
-      "source_video_id": "LYTJZpu2mpc",
-      "format": "long",
-      "comments_hint": [],
-      "created_at": "2026-12-07T08:08:10+00:00",
-      "consumed": false
-    },
-    {
-      "id": "4c7e38e2",
-      "topic": "Prime Video's 2026 King: Off Campus dethrones Reacher!",
-      "reason": "VIRAL_BREAKOUT (334 views)",
-      "source_video_id": "IwxS8H2slKc",
-      "format": "long",
-      "comments_hint": [],
-      "created_at": "2026-12-07T08:08:10+00:00",
-      "consumed": false
-    },
     {
       "id": "9dbe9a1c",
       "topic": "Chef Park's Shocking Pregnancy Reveal!",
@@ -211,6 +125,98 @@
       "comments_hint": [],
       "created_at": "2026-12-08T01:59:22+00:00",
       "consumed": false
+    },
+    {
+      "id": "fdc87974",
+      "topic": "Did Alexa Bliss Hide a PR Stunt?",
+      "reason": "VIRAL_BREAKOUT (790 views)",
+      "source_video_id": "oqFVgLPDeGE",
+      "format": "long",
+      "comments_hint": [
+        "Do you think Alexa Bliss was hiding a PR stunt? Drop your thoughts below—let's debate! #Shorts\n\nMore trending drama: https://www.youtube.com/watch?v=B4icWzPrhkY"
+      ],
+      "created_at": "2026-12-08T18:23:59+00:00",
+      "consumed": false
+    },
+    {
+      "id": "529a13f1",
+      "topic": "Amanda Seyfried Files 🔥🎬✨  #reels #hotnews #trendingnow #viralvideo",
+      "reason": "VIRAL_BREAKOUT (407 views)",
+      "source_video_id": "pLvzix5Wswk",
+      "format": "long",
+      "comments_hint": [],
+      "created_at": "2026-12-08T18:23:59+00:00",
+      "consumed": false
+    },
+    {
+      "id": "0d2566c2",
+      "topic": "Alicia Keys Announced 🔥🎬✨  #ytshorts #breakingnews #explore #entertainment",
+      "reason": "VIRAL_BREAKOUT (945 views)",
+      "source_video_id": "B4icWzPrhkY",
+      "format": "long",
+      "comments_hint": [],
+      "created_at": "2026-12-08T18:23:59+00:00",
+      "consumed": false
+    },
+    {
+      "id": "61f4cda7",
+      "topic": "Rick Reveals Surprise 🔥🎬✨  #trending #viral #fyp #youtubeshorts",
+      "reason": "VIRAL_BREAKOUT (796 views)",
+      "source_video_id": "oumwfXs8M5Y",
+      "format": "long",
+      "comments_hint": [],
+      "created_at": "2026-12-08T18:23:59+00:00",
+      "consumed": false
+    },
+    {
+      "id": "90a01f1d",
+      "topic": "Nakoa-Wolf's Mom's Secret Dune Audition Hack!",
+      "reason": "VIRAL_BREAKOUT (927 views)",
+      "source_video_id": "-aHUSkYZo84",
+      "format": "long",
+      "comments_hint": [],
+      "created_at": "2026-12-08T18:23:59+00:00",
+      "consumed": false
+    },
+    {
+      "id": "45c86160",
+      "topic": "Did Taylor Swift’s Black Dress Signal an Oscar?",
+      "reason": "VIRAL_BREAKOUT (949 views)",
+      "source_video_id": "BmgyP695ekU",
+      "format": "long",
+      "comments_hint": [],
+      "created_at": "2026-12-08T18:23:59+00:00",
+      "consumed": false
+    },
+    {
+      "id": "12d38fce",
+      "topic": "Prince Harry And Meghan Kids' American Accents Revealed",
+      "reason": "VIRAL_BREAKOUT (1109 views)",
+      "source_video_id": "25_wd47L1Mc",
+      "format": "long",
+      "comments_hint": [],
+      "created_at": "2026-12-08T18:23:59+00:00",
+      "consumed": false
+    },
+    {
+      "id": "7061573c",
+      "topic": "Did Banksy Just Honor Sir Michael Caine?",
+      "reason": "VIRAL_BREAKOUT (340 views)",
+      "source_video_id": "v5qcgbtXts0",
+      "format": "long",
+      "comments_hint": [],
+      "created_at": "2026-12-08T18:23:59+00:00",
+      "consumed": false
+    },
+    {
+      "id": "4d5830d3",
+      "topic": "Why Tom Cruise Finally Got a Golden Globe Nod",
+      "reason": "VIRAL_BREAKOUT (215 views)",
+      "source_video_id": "14g_vEco2Uk",
+      "format": "long",
+      "comments_hint": [],
+      "created_at": "2026-12-08T18:23:59+00:00",
+      "consumed": false
     }
   ],
   "best_upload_hours_utc": [
@@ -219,12 +225,12 @@
     15,
     21
   ],
-  "last_bonus_dispatch_utc": "2026-12-08T01:59:24+00:00",
+  "last_bonus_dispatch_utc": "2026-12-08T18:24:00+00:00",
   "channel_summary": {
-    "total_tracked": 61,
-    "median_views": 30,
-    "median_views_per_hour": 0.58,
-    "top_video_id": "lYWP6TSJgME",
-    "top_video_title": "Pink Carey Hart 🔥🎬✨ #shorts #buzz #mustwatch #viralpost #update"
+    "total_tracked": 71,
+    "median_views": 35,
+    "median_views_per_hour": 0.8,
+    "top_video_id": "25_wd47L1Mc",
+    "top_video_title": "Prince Harry And Meghan Kids' American Accents Revealed #Shorts #Shorts"
   }
 }
