@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-09T04:03:37+00:00",
+  "last_updated_utc": "2026-12-09T05:29:39+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -3556,6 +3556,51 @@
       "quality_score": 100,
       "script_preview": "Ever wonder how a film's soundtrack can rewrite the story and become a silent director? | DP Damián García says music became Tony Gilroy's drama's second script, guiding every cut and framing each beat. | He explains how the score nudged actors, set the pace, and even altered plot beats, turning silence into dialogue.",
       "published_at": "2026-12-09T04:03:37+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "EJ3FQcJefrs",
+      "format": "long",
+      "title": "Pink’s Shocking Split: Why the 21-Year Marriage Just Ended",
+      "description": "Pink announces divorce from Carey Hart after 21 years—what does this mean for their kids and her music? Get the inside scoop on this high‑profile split. #Pink #CareyHart #Divorce #MusicDrama\n\nWatch next: https://www.youtube.com/watch?v=25_wd47L1Mc\n\nSource: https://www.the-independent.com/life-style/pink-carey-hart-divorce-b3099029.html",
+      "tags": [
+        "pink",
+        "carey hart",
+        "divorce",
+        "family drama",
+        "music",
+        "motocross",
+        "exclusive",
+        "celebrity news"
+      ],
+      "source_headline": "Pink files for divorce from husband Carey Hart after 21 years of marriage: ‘This wasn’t sudden’",
+      "source_url": "https://www.the-independent.com/life-style/pink-carey-hart-divorce-b3099029.html",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "pink divorce",
+        "carey hart",
+        "family drama",
+        "exclusive"
+      ],
+      "duration_sec": 0.0,
+      "quality_score": 100,
+      "script_preview": "In a shock that rattled the music world, Pink announced she is filing for divorce from her husband of 21 years, Carey Hart. If you thought their love story was forever, think again. This split could reshape the lives of their two children, and maybe even the future of their music collaborations. | Carey Hart, known for his fearless motocross career, has been a pillar of Pink s personal and profess",
+      "published_at": "2026-12-09T05:29:39+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
