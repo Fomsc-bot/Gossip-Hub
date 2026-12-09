@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-08T23:43:29+00:00",
+  "last_updated_utc": "2026-12-09T01:09:52+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -3462,6 +3462,53 @@
       "quality_score": 100,
       "script_preview": "The shocking truth about Delilah's daughter Tanginique just hit the internet. | Tanginique, 40, was a devoted mother of four and had been adopted by the beloved radio host in the 90s. | Last month, Delilah posted a heartbreaking TikTok video announcing Tanginique's death, leaving fans in shock.",
       "published_at": "2026-12-08T23:43:29+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "oSz4Jf37ALI",
+      "format": "short",
+      "title": "Seven-Figure Netflix Deal? Sofia Franklyn's 'Daddy Issues' Shocks Hollywood #Shorts",
+      "description": "Netflix just made a seven-figure deal for Sofia Franklyn's provocative manuscript 'Daddy Issues'—the first film purchase of its kind. Find out what this means for the future of controversial stories on streaming. #Netflix #SofiaFranklyn #DaddyIssues #SevenFigureDeal #FilmIndustry\n\nWatch next: https://www.youtube.com/watch?v=25_wd47L1Mc\n\nSource: https://deadline.com/2026/12/sofia-franklyn-daddy-issues-netflix-de-luca-abdy-1237241778/",
+      "tags": [
+        "shorts",
+        "Netflix",
+        "SofiaFranklyn",
+        "DaddyIssues",
+        "SevenFigureDeal",
+        "FilmIndustry",
+        "Exclusive",
+        "Streaming",
+        "ControversialStories"
+      ],
+      "source_headline": "Sofia Franklyn's 'Daddy Issues' Nabbed By Netflix For Film (Exclusive)",
+      "source_url": "https://deadline.com/2026/12/sofia-franklyn-daddy-issues-netflix-de-luca-abdy-1237241778/",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "netflix",
+        "sofia franklyn",
+        "seven-figure",
+        "daddy issues",
+        "exclusive"
+      ],
+      "duration_sec": 31.95,
+      "quality_score": 100,
+      "script_preview": "What if your next Netflix blockbuster starts with a seven-figure deal and a scandalous title? | Sofia Franklyn's provocative manuscript 'Daddy Issues' just got snapped up by Michael De Luca and Pam Abdy for Netflix. | The deal is rumored to be a seven-figure sum, the first of its kind Netflix has ever paid for a film.",
+      "published_at": "2026-12-09T01:09:52+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
