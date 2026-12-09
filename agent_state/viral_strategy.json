@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated_utc": "2026-12-08T18:24:00+00:00",
+  "last_updated_utc": "2026-12-09T11:20:20+00:00",
   "preferred_voices": {
     "short": [
       "en-US-AndrewMultilingualNeural",
@@ -19,16 +19,16 @@
   },
   "voice_performance": {
     "en-US-AndrewMultilingualNeural": {
-      "samples": 21,
-      "avg_score": 101.18
+      "samples": 26,
+      "avg_score": 81.06
     },
     "en-US-JennyNeural": {
       "samples": 1,
-      "avg_score": 83.63
+      "avg_score": 79.18
     },
     "en-US-BrianNeural": {
       "samples": 1,
-      "avg_score": 0.8
+      "avg_score": 0.35
     }
   },
   "winning_keywords": [
@@ -38,15 +38,15 @@
     "unusual",
     "carey",
     "hart",
-    "family",
-    "exclusive",
     "pink",
+    "family",
     "gayle king",
+    "cbs mornings",
+    "exclusive",
     "harrison ford",
     "celebrity",
     "security",
-    "sussex",
-    "still"
+    "sussex"
   ],
   "avoid_keywords": [],
   "winning_hook_styles": [
@@ -66,98 +66,6 @@
     "long_max_sec": 240
   },
   "queued_followups": [
-    {
-      "id": "9dbe9a1c",
-      "topic": "Chef Park's Shocking Pregnancy Reveal!",
-      "reason": "VIRAL_BREAKOUT (174 views)",
-      "source_video_id": "XNJNU0_ofsI",
-      "format": "long",
-      "comments_hint": [],
-      "created_at": "2026-12-07T08:08:10+00:00",
-      "consumed": false
-    },
-    {
-      "id": "b325f23b",
-      "topic": "Cunningham Longtime Patron 🔥🎬✨  #news #media #currentevents #popculture",
-      "reason": "VIRAL_BREAKOUT (900 views)",
-      "source_video_id": "9DVkVxN6OgA",
-      "format": "long",
-      "comments_hint": [],
-      "created_at": "2026-12-08T01:59:22+00:00",
-      "consumed": false
-    },
-    {
-      "id": "0852b67c",
-      "topic": "Matt Damon Daughter 🔥🎬✨  #buzz #mustwatch #viralpost #update",
-      "reason": "VIRAL_BREAKOUT (954 views)",
-      "source_video_id": "Q9y1-oIvYmk",
-      "format": "long",
-      "comments_hint": [],
-      "created_at": "2026-12-08T01:59:22+00:00",
-      "consumed": false
-    },
-    {
-      "id": "36f734e1",
-      "topic": "Pink Carey Hart 🔥🎬✨  #buzz #mustwatch #viralpost #update",
-      "reason": "VIRAL_BREAKOUT (993 views)",
-      "source_video_id": "lYWP6TSJgME",
-      "format": "long",
-      "comments_hint": [],
-      "created_at": "2026-12-08T01:59:22+00:00",
-      "consumed": false
-    },
-    {
-      "id": "9b682f90",
-      "topic": "Harry Meghan Denied 🔥🎬✨  #buzz #mustwatch #viralpost #update",
-      "reason": "VIRAL_BREAKOUT (957 views)",
-      "source_video_id": "OMklWesA1to",
-      "format": "long",
-      "comments_hint": [],
-      "created_at": "2026-12-08T01:59:22+00:00",
-      "consumed": false
-    },
-    {
-      "id": "b60a24cb",
-      "topic": "Mcbride Actor Known 📰🔥⚡ #News #Update  #buzz #mustwatch #viralpost #update",
-      "reason": "VIRAL_BREAKOUT (341 views)",
-      "source_video_id": "vE3umd6MlWU",
-      "format": "long",
-      "comments_hint": [],
-      "created_at": "2026-12-08T01:59:22+00:00",
-      "consumed": false
-    },
-    {
-      "id": "fdc87974",
-      "topic": "Did Alexa Bliss Hide a PR Stunt?",
-      "reason": "VIRAL_BREAKOUT (790 views)",
-      "source_video_id": "oqFVgLPDeGE",
-      "format": "long",
-      "comments_hint": [
-        "Do you think Alexa Bliss was hiding a PR stunt? Drop your thoughts below—let's debate! #Shorts\n\nMore trending drama: https://www.youtube.com/watch?v=B4icWzPrhkY"
-      ],
-      "created_at": "2026-12-08T18:23:59+00:00",
-      "consumed": false
-    },
-    {
-      "id": "529a13f1",
-      "topic": "Amanda Seyfried Files 🔥🎬✨  #reels #hotnews #trendingnow #viralvideo",
-      "reason": "VIRAL_BREAKOUT (407 views)",
-      "source_video_id": "pLvzix5Wswk",
-      "format": "long",
-      "comments_hint": [],
-      "created_at": "2026-12-08T18:23:59+00:00",
-      "consumed": false
-    },
-    {
-      "id": "0d2566c2",
-      "topic": "Alicia Keys Announced 🔥🎬✨  #ytshorts #breakingnews #explore #entertainment",
-      "reason": "VIRAL_BREAKOUT (945 views)",
-      "source_video_id": "B4icWzPrhkY",
-      "format": "long",
-      "comments_hint": [],
-      "created_at": "2026-12-08T18:23:59+00:00",
-      "consumed": false
-    },
     {
       "id": "61f4cda7",
       "topic": "Rick Reveals Surprise 🔥🎬✨  #trending #viral #fyp #youtubeshorts",
@@ -217,6 +125,96 @@
       "comments_hint": [],
       "created_at": "2026-12-08T18:23:59+00:00",
       "consumed": false
+    },
+    {
+      "id": "f27d026d",
+      "topic": "Al Jardine's Shocking Secret About Mike Love's Legacy",
+      "reason": "VIRAL_BREAKOUT (416 views)",
+      "source_video_id": "kp6vJY3OJqI",
+      "format": "long",
+      "comments_hint": [],
+      "created_at": "2026-12-09T11:20:18+00:00",
+      "consumed": false
+    },
+    {
+      "id": "3a3fb394",
+      "topic": "Charlie Sheen's Secret Love Revealed After Sobriety",
+      "reason": "VIRAL_BREAKOUT (578 views)",
+      "source_video_id": "dK3yB3MASXU",
+      "format": "long",
+      "comments_hint": [],
+      "created_at": "2026-12-09T11:20:18+00:00",
+      "consumed": false
+    },
+    {
+      "id": "03f9c6f5",
+      "topic": "The Odyssey's 19 Nods Break Record — Who Will Win?",
+      "reason": "VIRAL_BREAKOUT (328 views)",
+      "source_video_id": "mw_eUrShbLg",
+      "format": "long",
+      "comments_hint": [],
+      "created_at": "2026-12-09T11:20:18+00:00",
+      "consumed": false
+    },
+    {
+      "id": "4416fc3d",
+      "topic": "New York or UK? The Sussexes' Next Move Revealed",
+      "reason": "VIRAL_BREAKOUT (956 views)",
+      "source_video_id": "rBQIQNoSK1k",
+      "format": "long",
+      "comments_hint": [],
+      "created_at": "2026-12-09T11:20:18+00:00",
+      "consumed": false
+    },
+    {
+      "id": "466ccc69",
+      "topic": "When Art Meets TikTok: Natalie Portman's Satirical Film Revealed",
+      "reason": "VIRAL_BREAKOUT (938 views)",
+      "source_video_id": "IQ2JRo__uy0",
+      "format": "long",
+      "comments_hint": [],
+      "created_at": "2026-12-09T11:20:18+00:00",
+      "consumed": false
+    },
+    {
+      "id": "7abefb5f",
+      "topic": "Mckenna Grace’s 2‑Year Chase for Daphne: The Untold Scooby‑Doo Drama",
+      "reason": "VIRAL_BREAKOUT (948 views)",
+      "source_video_id": "DTZUMwl_GVs",
+      "format": "long",
+      "comments_hint": [],
+      "created_at": "2026-12-09T11:20:18+00:00",
+      "consumed": false
+    },
+    {
+      "id": "78d32042",
+      "topic": "Ricky Wilson Leaves the Jungle—Why?",
+      "reason": "VIRAL_BREAKOUT (631 views)",
+      "source_video_id": "VPg38oDvs1I",
+      "format": "long",
+      "comments_hint": [],
+      "created_at": "2026-12-09T11:20:18+00:00",
+      "consumed": false
+    },
+    {
+      "id": "fd2a2cd6",
+      "topic": "Harry vs. Charles: Royal Christmas Face-Off",
+      "reason": "VIRAL_BREAKOUT (980 views)",
+      "source_video_id": "LYTJZpu2mpc",
+      "format": "long",
+      "comments_hint": [],
+      "created_at": "2026-12-09T11:20:18+00:00",
+      "consumed": false
+    },
+    {
+      "id": "b0ffd23c",
+      "topic": "Prime Video's 2026 King: Off Campus dethrones Reacher!",
+      "reason": "VIRAL_BREAKOUT (831 views)",
+      "source_video_id": "IwxS8H2slKc",
+      "format": "long",
+      "comments_hint": [],
+      "created_at": "2026-12-09T11:20:18+00:00",
+      "consumed": false
     }
   ],
   "best_upload_hours_utc": [
@@ -225,11 +223,11 @@
     15,
     21
   ],
-  "last_bonus_dispatch_utc": "2026-12-08T18:24:00+00:00",
+  "last_bonus_dispatch_utc": "2026-12-09T11:20:20+00:00",
   "channel_summary": {
-    "total_tracked": 71,
-    "median_views": 35,
-    "median_views_per_hour": 0.8,
+    "total_tracked": 79,
+    "median_views": 34,
+    "median_views_per_hour": 0.45,
     "top_video_id": "25_wd47L1Mc",
     "top_video_title": "Prince Harry And Meghan Kids' American Accents Revealed #Shorts #Shorts"
   }
