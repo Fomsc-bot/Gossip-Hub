@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-09T13:04:23+00:00",
+  "last_updated_utc": "2026-12-09T15:18:41+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -3784,6 +3784,42 @@
       "quality_score": 100,
       "script_preview": "He texted her a message that would change her life forever. | Rashida Nicole says the texts were cruel, emotional, and downright abusive. | She claims LiAngelo filed for divorce while she was pregnant, sparking a brutal backlash.",
       "published_at": "2026-12-09T13:04:23+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "S5hT3IZHex8",
+      "format": "short",
+      "title": "What 14 Books Obama Chose for 2026? #Shorts #Shorts",
+      "description": "Explore Barack Obama’s 2026 book list of 14 favorites, as reported by Hindustan Times, and consider what this tradition says about his reading habits and cultur\n\nObama Reveals 14 Favorite Books for 2026, Continuing Annual Reading Tradition\n\nExplore Barack Obama’s 2026 book list of 14 favorites, as reported by Hindustan Times, and consider what this tradition says about his reading habits and cultur\n\nRead the full story: https://gossiphubofficial.blogspot.com/2026/12/obama-reveals-14-favorite-books-for.html\n\n#GossipHub #EntertainmentNews #BarackObama #BookRecommendations #LiteraryTrends #ReadingList",
+      "tags": [
+        "shorts",
+        "gossiphub",
+        "entertainment",
+        "celebrity"
+      ],
+      "source_headline": "What 14 Books Obama Chose for 2026? #Shorts",
+      "source_url": "",
+      "voice": "",
+      "hook_style": "",
+      "topic_keywords": [],
+      "duration_sec": 0.0,
+      "quality_score": 0,
+      "script_preview": "",
+      "published_at": "2026-12-09T15:18:41+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
