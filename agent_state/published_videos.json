@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-09T11:20:20+00:00",
+  "last_updated_utc": "2026-12-09T13:04:23+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -3748,6 +3748,52 @@
         "checked_at": "2026-12-09T11:20:06+00:00"
       },
       "performance_tier": "STALLED_NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "PBGrS6xsXUo",
+      "format": "short",
+      "title": "LiAngelo Ball's Texts to Pregnant Wife Shocked the World #Shorts",
+      "description": "LiAngelo Ball's alleged abusive texts to his pregnant wife Rashida Nicole ignite a scandal. Watch the shocking reveal and decide if he's truly guilty. #LiAngeloBall #RashidaNicole #AbusiveTexts #DivorceDrama\n\nWatch next: https://www.youtube.com/watch?v=25_wd47L1Mc\n\nSource: https://www.tmz.com/2026/12/08/liangelo-ball-baby-mama-rashida-reveals-his-alleged-disparaging-texts/",
+      "tags": [
+        "shorts",
+        "LiAngelo Ball",
+        "Rashida Nicole",
+        "abusive texts",
+        "divorce",
+        "NBA",
+        "celebrity scandal",
+        "family drama",
+        "TMZ"
+      ],
+      "source_headline": "LiAngelo Ball's Baby Mama Rashida Reveals His Alleged 'Disparaging' Texts, Claims LaVar Slammed Her - TMZ",
+      "source_url": "https://www.tmz.com/2026/12/08/liangelo-ball-baby-mama-rashida-reveals-his-alleged-disparaging-texts/",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "shock_reveal",
+      "topic_keywords": [
+        "liangelo ball",
+        "rashida nicole",
+        "divorce",
+        "abusive texts"
+      ],
+      "duration_sec": 26.67,
+      "quality_score": 100,
+      "script_preview": "He texted her a message that would change her life forever. | Rashida Nicole says the texts were cruel, emotional, and downright abusive. | She claims LiAngelo filed for divorce while she was pregnant, sparking a brutal backlash.",
+      "published_at": "2026-12-09T13:04:23+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
       "metadata_revisions": 0,
       "last_optimized_at": "",
       "engagement_comment_posted": false,
