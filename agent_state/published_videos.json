@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-09T01:09:52+00:00",
+  "last_updated_utc": "2026-12-09T04:03:37+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -3509,6 +3509,53 @@
       "quality_score": 100,
       "script_preview": "What if your next Netflix blockbuster starts with a seven-figure deal and a scandalous title? | Sofia Franklyn's provocative manuscript 'Daddy Issues' just got snapped up by Michael De Luca and Pam Abdy for Netflix. | The deal is rumored to be a seven-figure sum, the first of its kind Netflix has ever paid for a film.",
       "published_at": "2026-12-09T01:09:52+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "GfqqgKYtYdA",
+      "format": "short",
+      "title": "DP Damián García: Music as the Film’s Secret Script #Shorts",
+      "description": "Discover how DP Damián García turned music into the second script of Tony Gilroy's drama, reshaping the film's narrative. Get the inside scoop on how soundtracks can steer storytelling. #MusicInFilm #TonyGilroy #DP #FilmScore #BehindTheScenes\n\nWatch next: https://www.youtube.com/watch?v=25_wd47L1Mc\n\nSource: https://www.motionpictures.org/2026/12/behemoth-dp-damian-garcia-on-letting-music-become-the-films-second-script/",
+      "tags": [
+        "shorts",
+        "music",
+        "film score",
+        "Tony Gilroy",
+        "DP",
+        "second script",
+        "behind the scenes",
+        "cinematography",
+        "movie soundtrack"
+      ],
+      "source_headline": "Behemoth!\" DP Damián García on Letting Music Become the Film’s “Second Script”",
+      "source_url": "https://www.motionpictures.org/2026/12/behemoth-dp-damian-garcia-on-letting-music-become-the-films-second-script/",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "music",
+        "film score",
+        "tony gilroy",
+        "dp",
+        "second script"
+      ],
+      "duration_sec": 27.5,
+      "quality_score": 100,
+      "script_preview": "Ever wonder how a film's soundtrack can rewrite the story and become a silent director? | DP Damián García says music became Tony Gilroy's drama's second script, guiding every cut and framing each beat. | He explains how the score nudged actors, set the pace, and even altered plot beats, turning silence into dialogue.",
+      "published_at": "2026-12-09T04:03:37+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
