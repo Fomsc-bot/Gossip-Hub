@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-10T03:29:03+00:00",
+  "last_updated_utc": "2026-12-10T05:28:09+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -4026,6 +4026,53 @@
       "quality_score": 100,
       "script_preview": "Did a self recorded video reveal a star s final moments? | Presley Gerber, the son of famous parents, recorded himself just hours before his tragic death at a Santa Monica sober living facility. | In the clip, he s visibly disoriented, speaking about hurrah and laughing, raising questions about the safety of these facilities.",
       "published_at": "2026-12-10T03:29:03+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "Hs_z-lKZD_o",
+      "format": "short",
+      "title": "Tony & Ziva's Shocking Finale Twist Revealed! #Shorts",
+      "description": "The NCIS boss spills the truth behind the shocking fall finale kiss between Tony and Ziva, and what it means for McGee's future. Find out the twist that could change the series forever. #NCIS #TonyAndZiva #McGee #TVInsider\n\nWatch next: https://www.youtube.com/watch?v=25_wd47L1Mc\n\nSource: https://www.tvinsider.com/1307814/ncis-tony-marsh-kiss-ziva-relationship-explained/",
+      "tags": [
+        "shorts",
+        "NCIS",
+        "Tony Marsh",
+        "Ziva",
+        "McGee",
+        "NCIS finale",
+        "secret kiss",
+        "TV Insider",
+        "TV drama"
+      ],
+      "source_headline": "NCIS' Boss Explains What the Shocking Fall Finale Ending Means for Tony & Ziva (Exclusive) - TV Insider",
+      "source_url": "https://www.tvinsider.com/1307814/ncis-tony-marsh-kiss-ziva-relationship-explained/",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "tony marsh",
+        "ziva",
+        "mcgee",
+        "ncis finale",
+        "secret kiss"
+      ],
+      "duration_sec": 23.92,
+      "quality_score": 100,
+      "script_preview": "What did the shocking fall finale reveal about Tony & Ziva? | The boss drops the truth: a secret kiss that rewrites the series finale, leaving fans stunned and begging for answers. | And it s not just them McGee s future hangs in the balance, with a twist that could derail his career forever.",
+      "published_at": "2026-12-10T05:28:09+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
