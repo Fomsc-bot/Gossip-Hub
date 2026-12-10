@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-10T08:07:24+00:00",
+  "last_updated_utc": "2026-12-10T09:23:25+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -4154,6 +4154,51 @@
       "quality_score": 100,
       "script_preview": "D4vd's car drop just turned into a murder mystery here's what you need to know. | Celeste Rivas Hernandez, 14, was found dead inside the singer s vehicle, sparking a legal firestorm that has stunned the city. | The family insists they re focusing solely on the criminal case, but the lawsuit s twists keep piling up.",
       "published_at": "2026-12-10T08:07:24+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "ntlhm46utSo",
+      "format": "long",
+      "title": "What Happened at the Best Family’s Birthday? Shocking Reveal Inside!",
+      "description": "The final episode of Best Medicine turns a birthday bash into a murder mystery, exposing shocking truths that shake the family to its core. Watch the heart‑breaking confessions and decide who you trust. #BestMedicine #MurderMystery #TVDrama\n\nWatch next: https://www.youtube.com/watch?v=25_wd47L1Mc\n\nSource: https://www.tvline.com/2340272/best-medicine-season-1-episode-10-recap-robert-returns-martin-clunes-welkome-back/",
+      "tags": [
+        "Best Medicine",
+        "Murder Mystery",
+        "TV Drama",
+        "Family Secrets",
+        "Birthday Party",
+        "TVSeries",
+        "Best Family",
+        "Plot Twist"
+      ],
+      "source_headline": "Best Medicine's Martin And Robert Share Heartbreaking Confessions In Fall Finale — Read Recap - TVLine",
+      "source_url": "https://www.tvline.com/2340272/best-medicine-season-1-episode-10-recap-robert-returns-martin-clunes-welkome-back/",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "best medicine",
+        "murder mystery",
+        "birthday party",
+        "family drama"
+      ],
+      "duration_sec": 0.0,
+      "quality_score": 100,
+      "script_preview": "When the Best family gathered for a seemingly innocent birthday celebration, the air turned electric. Suddenly, a murder mystery erupted, turning the party into a battlefield of secrets. If you thought family drama was predictable, think again this finale rewrites everything you know about the Bests. | The party's glittering façade crumbled as clues surfaced: a hidden diary, a cryptic message, and",
+      "published_at": "2026-12-10T09:23:25+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
