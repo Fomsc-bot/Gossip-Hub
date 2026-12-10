@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-10T15:35:47+00:00",
+  "last_updated_utc": "2026-12-10T17:09:09+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -4244,6 +4244,42 @@
       "quality_score": 100,
       "script_preview": "Michael Douglas just handed a note to his ex co star what does it say? | When the note appeared at his door after he publicly admitted a secret romance, fans went wild. | Inside, a cryptic message hints at a long hidden truth that could change Hollywood history.",
       "published_at": "2026-12-10T15:35:47+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "vueaPuNrhIo",
+      "format": "short",
+      "title": "Why Sara Ali Khan Is Talking About Her Brother’s Court Battle #Shorts #Shorts",
+      "description": "NDTV reports on Sara Ali Khan revealing her brother Ibrahim's 70% hearing loss from an illness and his continued speech therapy, highlighting the family's chall\n\nSara Ali Khan Shares Brother's Ongoing Hearing Journey\n\nNDTV reports on Sara Ali Khan revealing her brother Ibrahim's 70% hearing loss from an illness and his continued speech therapy, highlighting the family's chall\n\nRead the full story: https://gossiphubofficial.blogspot.com/2026/12/sara-ali-khan-shares-brothers-ongoing.html\n\n#GossipHub #EntertainmentNews #FamilyHealth #HearingLoss #SpeechTherapy #Celebrity",
+      "tags": [
+        "shorts",
+        "gossiphub",
+        "entertainment",
+        "celebrity"
+      ],
+      "source_headline": "Why Sara Ali Khan Is Talking About Her Brother’s Court Battle #Shorts",
+      "source_url": "",
+      "voice": "",
+      "hook_style": "",
+      "topic_keywords": [],
+      "duration_sec": 0.0,
+      "quality_score": 0,
+      "script_preview": "",
+      "published_at": "2026-12-10T17:09:09+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
