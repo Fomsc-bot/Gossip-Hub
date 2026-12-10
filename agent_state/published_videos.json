@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-10T09:23:25+00:00",
+  "last_updated_utc": "2026-12-10T15:35:47+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -4199,6 +4199,51 @@
       "quality_score": 100,
       "script_preview": "When the Best family gathered for a seemingly innocent birthday celebration, the air turned electric. Suddenly, a murder mystery erupted, turning the party into a battlefield of secrets. If you thought family drama was predictable, think again this finale rewrites everything you know about the Bests. | The party's glittering façade crumbled as clues surfaced: a hidden diary, a cryptic message, and",
       "published_at": "2026-12-10T09:23:25+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "kfml6FHW9Cc",
+      "format": "short",
+      "title": "Secret Note Shock: Michael Douglas & Kathleen Turner Drama #Shorts",
+      "description": "Michael Douglas confesses a secret romance with Kathleen Turner, and a mysterious note turns up at his door! Watch the shocking reveal and find out what the note could mean for Hollywood. #MichaelDouglas #KathleenTurner #HollywoodScandal #Shorts\n\nWatch next: https://www.youtube.com/watch?v=25_wd47L1Mc\n\nSource: https://www.nine.com.au/entertainment/celebrity/michael-douglas-kathleen-turner-affair-secret-note-20261210-p61lfs.html",
+      "tags": [
+        "Michael Douglas",
+        "Kathleen Turner",
+        "Hollywood scandal",
+        "secret affair",
+        "Romancing the Stone",
+        "Celebrity gossip",
+        "Shorts",
+        "Hollywood drama"
+      ],
+      "source_headline": "Michael Douglas affair: Kathleen Turner’s note to actor after he revealed their secret romance",
+      "source_url": "https://www.nine.com.au/entertainment/celebrity/michael-douglas-kathleen-turner-affair-secret-note-20261210-p61lfs.html",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "shock_reveal",
+      "topic_keywords": [
+        "michael douglas",
+        "kathleen turner",
+        "secret affair",
+        "hollywood scandal"
+      ],
+      "duration_sec": 30.79,
+      "quality_score": 100,
+      "script_preview": "Michael Douglas just handed a note to his ex co star what does it say? | When the note appeared at his door after he publicly admitted a secret romance, fans went wild. | Inside, a cryptic message hints at a long hidden truth that could change Hollywood history.",
+      "published_at": "2026-12-10T15:35:47+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
