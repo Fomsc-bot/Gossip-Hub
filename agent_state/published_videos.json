@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-10T05:28:09+00:00",
+  "last_updated_utc": "2026-12-10T05:55:15+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -4073,6 +4073,42 @@
       "quality_score": 100,
       "script_preview": "What did the shocking fall finale reveal about Tony & Ziva? | The boss drops the truth: a secret kiss that rewrites the series finale, leaving fans stunned and begging for answers. | And it s not just them McGee s future hangs in the balance, with a twist that could derail his career forever.",
       "published_at": "2026-12-10T05:28:09+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "f2DLiwRC0rw",
+      "format": "short",
+      "title": "James Taylor's House on Fire—What Could It Mean? #Shorts #Shorts",
+      "description": "WRGB reports a Monday night fire destroyed James Taylor’s Lenox, Massachusetts home, causing extensive damage with no injuries. The incident leaves questions ab\n\nJames Taylor’s Lenox Home Devastated by Fire, No Injuries Reported\n\nWRGB reports a Monday night fire destroyed James Taylor’s Lenox, Massachusetts home, causing extensive damage with no injuries. The incident leaves questions ab\n\nRead the full story: https://gossiphubofficial.blogspot.com/2026/12/james-taylors-lenox-home-devastated-by.html\n\n#GossipHub #EntertainmentNews #Entertainment #Fire #JamesTaylor #RealEstate",
+      "tags": [
+        "shorts",
+        "gossiphub",
+        "entertainment",
+        "celebrity"
+      ],
+      "source_headline": "James Taylor's House on Fire—What Could It Mean? #Shorts",
+      "source_url": "",
+      "voice": "",
+      "hook_style": "",
+      "topic_keywords": [],
+      "duration_sec": 0.0,
+      "quality_score": 0,
+      "script_preview": "",
+      "published_at": "2026-12-10T05:55:15+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
