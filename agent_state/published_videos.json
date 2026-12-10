@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-09T22:00:20+00:00",
+  "last_updated_utc": "2026-12-10T02:40:19+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -3856,6 +3856,51 @@
       "quality_score": 0,
       "script_preview": "",
       "published_at": "2026-12-09T22:00:20+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "40gdtmis7Sg",
+      "format": "long",
+      "title": "Jordan Peele’s Secret Summer 2027 Film: Universal’s Big Bet?",
+      "description": "Jordan Peele teams up with Universal for a mysterious summer 2027 film that could reshape horror and comedy. Stay tuned for all the behind‑the‑scenes details and insider rumors. #JordanPeele #Universal #Summer2027 #FilmNews\n\nWatch next: https://www.youtube.com/watch?v=25_wd47L1Mc\n\nSource: http://deadline.com/2026/12/jordan-peele-next-movie-universal-2-1237243834/",
+      "tags": [
+        "Jordan Peele",
+        "Universal Studios",
+        "Horror Comedy",
+        "2027 Film",
+        "Movie News",
+        "Hollywood Insider",
+        "Film Rumors",
+        "Blockbuster"
+      ],
+      "source_headline": "Jordan Peele’s Next Film A Go At Universal; Eyeing Summer 2027 Shoot - Deadline",
+      "source_url": "http://deadline.com/2026/12/jordan-peele-next-movie-universal-2-1237243834/",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "jordan peele",
+        "universal",
+        "summer 2027",
+        "horror comedy"
+      ],
+      "duration_sec": 0.0,
+      "quality_score": 100,
+      "script_preview": "Picture a Hollywood blockbuster that could redefine horror and comedy in one shot Jordan Peele is back, and Universal wants to make it happen. Why does this matter now? Because the next big film could hit screens in 2027, and fans are already buzzing with speculation. | Peele, known for turning social commentary into chilling narratives, delivered 'Get Out' and 'Us' as both critical and box office",
+      "published_at": "2026-12-10T02:40:19+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
