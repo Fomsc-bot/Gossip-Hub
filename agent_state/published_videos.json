@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-10T03:00:34+00:00",
+  "last_updated_utc": "2026-12-10T03:29:03+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -3995,6 +3995,52 @@
         "2026-12-10T03:00:23+00:00: optimized metadata -> Bronson Reed’s 2024 Death: What the Official Report Reveals",
         "2026-12-10T03:00:28+00:00: updated custom thumbnail"
       ]
+    },
+    {
+      "video_id": "uBmGx2yDZnA",
+      "format": "short",
+      "title": "Presley Gerber’s Final Video: The Shocking Ketamine Moment #Shorts",
+      "description": "The chilling self‑recorded video of Presley Gerber, son of famous parents, shows him under the influence before his tragic death at a sober‑living facility. This short dives into the unsettling footage and the questions it raises about safety and oversight. #PresleyGerber #Ketamine #SoberLiving #HollywoodTragedy #Shorts\n\nWatch next: https://www.youtube.com/watch?v=25_wd47L1Mc\n\nSource: https://www.foxnews.com/entertainment/presley-gerber-boasted-last-hurrah-chilling-video-hours-before-suspected-overdose-death",
+      "tags": [
+        "shorts",
+        "PresleyGerber",
+        "Ketamine",
+        "SoberLiving",
+        "TragicDeath",
+        "Hollywood",
+        "VideoLeak",
+        "CelebrityTragedy",
+        "MentalHealth"
+      ],
+      "source_headline": "Presley Gerber reportedly high on ketamine before sober living check-in",
+      "source_url": "https://www.foxnews.com/entertainment/presley-gerber-boasted-last-hurrah-chilling-video-hours-before-suspected-overdose-death",
+      "voice": "en-US-GuyNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "presley gerber",
+        "ketamine",
+        "sober living",
+        "self‑recorded video"
+      ],
+      "duration_sec": 35.86,
+      "quality_score": 100,
+      "script_preview": "Did a self recorded video reveal a star s final moments? | Presley Gerber, the son of famous parents, recorded himself just hours before his tragic death at a Santa Monica sober living facility. | In the clip, he s visibly disoriented, speaking about hurrah and laughing, raising questions about the safety of these facilities.",
+      "published_at": "2026-12-10T03:29:03+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
     }
   ]
 }
