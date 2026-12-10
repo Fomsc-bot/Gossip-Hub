@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-10T05:55:15+00:00",
+  "last_updated_utc": "2026-12-10T08:07:24+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -4109,6 +4109,51 @@
       "quality_score": 0,
       "script_preview": "",
       "published_at": "2026-12-10T05:55:15+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "6tZWKa0vMf4",
+      "format": "short",
+      "title": "14-Year-Old Found Dead in D4vd's Car—What Happened? #Shorts",
+      "description": "A 14-year-old girl found dead inside a singer’s car has ignited a legal firestorm. The family insists they’re focusing solely on the criminal case, leaving fans and courts alike on edge. #murder #legal #drama #shorts\n\nWatch next: https://www.youtube.com/watch?v=25_wd47L1Mc\n\nSource: https://www.bbc.com/news/articles/cq0l32d8d664o",
+      "tags": [
+        "familydrama",
+        "unusual",
+        "singer",
+        "lawsuit",
+        "crime",
+        "gossip",
+        "viral",
+        "shorts"
+      ],
+      "source_headline": "Family of 14-year-old girl found dead in D4vd's car drop lawsuit against singer",
+      "source_url": "https://www.bbc.com/news/articles/cq0l32d8d664o",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "shock_reveal",
+      "topic_keywords": [
+        "family drama",
+        "unusual",
+        "singer",
+        "legal"
+      ],
+      "duration_sec": 25.55,
+      "quality_score": 100,
+      "script_preview": "D4vd's car drop just turned into a murder mystery here's what you need to know. | Celeste Rivas Hernandez, 14, was found dead inside the singer s vehicle, sparking a legal firestorm that has stunned the city. | The family insists they re focusing solely on the criminal case, but the lawsuit s twists keep piling up.",
+      "published_at": "2026-12-10T08:07:24+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
