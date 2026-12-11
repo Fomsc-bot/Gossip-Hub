@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-10T23:44:52+00:00",
+  "last_updated_utc": "2026-12-11T05:29:07+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -4410,6 +4410,51 @@
       "quality_score": 0,
       "script_preview": "",
       "published_at": "2026-12-10T23:44:52+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "rXhx3rkBR1E",
+      "format": "long",
+      "title": "How All's Fair Season 2 Became a Total Parody of Itself",
+      "description": "Hulu's hit drama about California female divorce lawyers just made a massive gamble in season two—and critics are calling it a complete parody. Find out why leaning into fan service broke the show.\n\nWatch next: https://www.youtube.com/watch?v=25_wd47L1Mc\n\nSource: http://www.hollywoodreporter.com/tv/tv-features/alls-fair-season-2-parody-review-1236773242/",
+      "tags": [
+        "Alls Fair",
+        "Hulu",
+        "season 2",
+        "television review",
+        "Hollywood Reporter",
+        "entertainment news",
+        "drama series",
+        "Gossip Hub"
+      ],
+      "source_headline": "For Better or for Worse, ‘All’s Fair’ Became a Parody of Itself in Season 2 - The Hollywood Reporter",
+      "source_url": "http://www.hollywoodreporter.com/tv/tv-features/alls-fair-season-2-parody-review-1236773242/",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "all's fair",
+        "hulu",
+        "season 2",
+        "divorce lawyers"
+      ],
+      "duration_sec": 0.0,
+      "quality_score": 100,
+      "script_preview": "Did Hulu's biggest guilty pleasure just completely ruin itself in season two? Right now, critics and fans are at war over a show that turned into a total parody of its former self. | According to The Hollywood Reporter, the divisive drama about California female divorce lawyers took a massive risk for its sophomore outing. | Instead of fixing what didn't work, the creators literally doubled down o",
+      "published_at": "2026-12-11T05:29:07+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
