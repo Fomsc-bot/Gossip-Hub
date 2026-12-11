@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-11T09:38:58+00:00",
+  "last_updated_utc": "2026-12-11T10:52:26+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -4628,6 +4628,51 @@
       "quality_score": 100,
       "script_preview": "Imagine your marriage on live TV and the drama that follows! | Ray J took to the livestream to discuss their split, but it got heated as Princess Love slammed him, and the couple's history of four divorce filings exploded in real-time. | When the camera turned on, secrets spilled out old arguments, new accusations, and a shocking revelation that might change the outcome of their saga.",
       "published_at": "2026-12-11T09:38:58+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "itfPp0Z-Gys",
+      "format": "long",
+      "title": "Thomas Markle Pleads Not Guilty: The Shocking Details Inside",
+      "description": "Federal authorities have taken shocking legal action involving Thomas Markle, Meghan's father, following a major arrest last month. Stay tuned as we break down the latest developments in this developing story. #ThomasMarkle #MeghanMarkle #GossipHub\n\nWatch next: https://www.youtube.com/watch?v=25_wd47L1Mc\n\nSource: https://www.theguardian.com/us-news/2026/dec/10/thomas-markle-meghan-plea",
+      "tags": [
+        "Thomas Markle",
+        "Meghan Markle",
+        "royal family",
+        "federal arrest",
+        "court case",
+        "breaking news",
+        "Gossip Hub",
+        "legal update"
+      ],
+      "source_headline": "Thomas Markle, Meghan’s father, pleads not guilty to child sexual abuse material charges",
+      "source_url": "https://www.theguardian.com/us-news/2026/dec/10/thomas-markle-meghan-plea",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "shock_reveal",
+      "topic_keywords": [
+        "thomas markle",
+        "meghan markle",
+        "federal authorities",
+        "child sexual abuse material"
+      ],
+      "duration_sec": 0.0,
+      "quality_score": 90,
+      "script_preview": "Everything we thought we knew about the royal family's darkest headlines just shifted, because Thomas Markle has officially entered a stunning plea in federal court. | Federal authorities arrested the elder Markle just last month after executing a seizure that uncovered a disturbing trove of illicit material. | Facing these severe federal charges, Thomas Markle stood before the court and delivered",
+      "published_at": "2026-12-11T10:52:26+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
