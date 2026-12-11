@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-11T07:47:36+00:00",
+  "last_updated_utc": "2026-12-11T09:38:58+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -4582,6 +4582,52 @@
       "quality_score": 0,
       "script_preview": "",
       "published_at": "2026-12-11T07:47:36+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "hUyHnRNGhT8",
+      "format": "short",
+      "title": "Ray J's Live Divorce Drama – Princess Love Explodes! #Shorts",
+      "description": "Ray J and Princess Love bring their messy marriage to the livestream stage, sparking a tense showdown that could change everything. Watch the drama unfold live as secrets spill and the couple's history of divorce filings comes to light. #RayJ #PrincessLove #LivestreamDrama #CelebritySplit\n\nWatch next: https://www.youtube.com/watch?v=25_wd47L1Mc\n\nSource: https://www.tmz.com/2026/12/09/ray-j-princess-love-discuss-divorce-on-video/",
+      "tags": [
+        "shorts",
+        "Ray J",
+        "Princess Love",
+        "Livestream",
+        "Divorce",
+        "Celebrity Drama",
+        "TV",
+        "Live TV",
+        "Gossip"
+      ],
+      "source_headline": "Princess Love Tells Ray J She Wants a Divorce on Live Stream - TMZ",
+      "source_url": "https://www.tmz.com/2026/12/09/ray-j-princess-love-discuss-divorce-on-video/",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "ray j",
+        "princess love",
+        "livestream",
+        "divorce drama"
+      ],
+      "duration_sec": 30.64,
+      "quality_score": 100,
+      "script_preview": "Imagine your marriage on live TV and the drama that follows! | Ray J took to the livestream to discuss their split, but it got heated as Princess Love slammed him, and the couple's history of four divorce filings exploded in real-time. | When the camera turned on, secrets spilled out old arguments, new accusations, and a shocking revelation that might change the outcome of their saga.",
+      "published_at": "2026-12-11T09:38:58+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
