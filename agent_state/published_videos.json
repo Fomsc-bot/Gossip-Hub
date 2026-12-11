@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-11T16:43:52+00:00",
+  "last_updated_utc": "2026-12-11T18:35:02+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -4805,6 +4805,42 @@
       "quality_score": 100,
       "script_preview": "Imagine the star of a classic Hollywood romance suddenly confessing a secret affair from 40 years ago. | Michael Douglas, the Oscar winner, revealed in his memoir that he had a clandestine romance with Kathleen Turner, a fellow star. | He says Turner reached out to him after the book hit the shelves, sparking rumors of a long hidden drama.",
       "published_at": "2026-12-11T16:43:52+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "6fiW9eVD13w",
+      "format": "short",
+      "title": "Celebrity Court Drama: Thomas Markle Faces Child Abuse Trial #Shorts #Shorts",
+      "description": "Thomas Markle, Meghan Markle’s estranged father, faces arraignment in Los Angeles on federal child abuse material charges, AP reports.\n\nThomas Markle Faces Los Angeles Arraignment on Child Abuse\n\nThomas Markle, Meghan Markle’s estranged father, faces arraignment in Los Angeles on federal child abuse material charges, AP reports.\n\nRead the full story: https://gossiphubofficial.blogspot.com/2026/12/thomas-markle-faces-los-angeles.html\n\n#GossipHub #EntertainmentNews #RoyalFamily #LegalNews #ChildAbuse #ThomasMarkle",
+      "tags": [
+        "shorts",
+        "gossiphub",
+        "entertainment",
+        "celebrity"
+      ],
+      "source_headline": "Celebrity Court Drama: Thomas Markle Faces Child Abuse Trial #Shorts",
+      "source_url": "",
+      "voice": "",
+      "hook_style": "",
+      "topic_keywords": [],
+      "duration_sec": 0.0,
+      "quality_score": 0,
+      "script_preview": "",
+      "published_at": "2026-12-11T18:35:02+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
