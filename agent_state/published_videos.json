@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-11T07:28:39+00:00",
+  "last_updated_utc": "2026-12-11T07:47:36+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -4546,6 +4546,42 @@
       "quality_score": 100,
       "script_preview": "Nicky Hilton's lobster salad joke just turned a podcast into a social media firestorm. | She told a 'funny' story about her former nanny, but listeners misread it as a cruel jab. | The clip sparked memes, hashtags, and a wave of outrage now the internet is debating whether she should apologize.",
       "published_at": "2026-12-11T07:28:39+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "beheTo-yZEU",
+      "format": "short",
+      "title": "Blake Roberson’s 10‑Week Streak Ends on 'Wheel of Fortune' #Shorts #Shorts",
+      "description": "USA Today details the end of Blake Roberson's record-breaking streak on 'Wheel of Fortune' and the prizes he won for himself and a secret Santa fan.\n\nBlake Roberson's Record Streak Ends on 'Wheel of Fortune'\n\nUSA Today details the end of Blake Roberson's record-breaking streak on 'Wheel of Fortune' and the prizes he won for himself and a secret Santa fan.\n\nRead the full story: https://gossiphubofficial.blogspot.com/2026/12/blake-robersons-record-streak-ends-on.html\n\n#GossipHub #EntertainmentNews #WheelOfFortune #Entertainment #RecordStreak #Blake",
+      "tags": [
+        "shorts",
+        "gossiphub",
+        "entertainment",
+        "celebrity"
+      ],
+      "source_headline": "Blake Roberson’s 10‑Week Streak Ends on 'Wheel of Fortune' #Shorts",
+      "source_url": "",
+      "voice": "",
+      "hook_style": "",
+      "topic_keywords": [],
+      "duration_sec": 0.0,
+      "quality_score": 0,
+      "script_preview": "",
+      "published_at": "2026-12-11T07:47:36+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
