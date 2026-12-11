@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-11T05:29:07+00:00",
+  "last_updated_utc": "2026-12-11T06:02:55+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -4455,6 +4455,52 @@
       "quality_score": 100,
       "script_preview": "Did Hulu's biggest guilty pleasure just completely ruin itself in season two? Right now, critics and fans are at war over a show that turned into a total parody of its former self. | According to The Hollywood Reporter, the divisive drama about California female divorce lawyers took a massive risk for its sophomore outing. | Instead of fixing what didn't work, the creators literally doubled down o",
       "published_at": "2026-12-11T05:29:07+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "vefqS0icNm8",
+      "format": "short",
+      "title": "Wheel of Fortune Champ's Record Streak Ends—What He Won! #Shorts",
+      "description": "Blake Roberson’s historic Wheel of Fortune streak finally ends, but he still walks away with a $1M jackpot and a secret Santa surprise for a lucky fan. Watch the full reveal and comment your thoughts! #WheelOfFortune #BlakeRoberson #SecretSanta #MillionDollar #Shorts\n\nWatch next: https://www.youtube.com/watch?v=25_wd47L1Mc\n\nSource: https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/09/wheel-of-fortune-winner-blake-roberson-record-ends/93168632007/",
+      "tags": [
+        "shorts",
+        "wheel of fortune",
+        "blake roberson",
+        "record streak",
+        "secret santa",
+        "million dollar",
+        "tv game shows",
+        "american game shows",
+        "2026"
+      ],
+      "source_headline": "Wheel of Fortune' winner's historic streak ends. How much did he win? - USA Today",
+      "source_url": "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/09/wheel-of-fortune-winner-blake-roberson-record-ends/93168632007/",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "wheel of fortune",
+        "record streak",
+        "secret santa",
+        "million dollar"
+      ],
+      "duration_sec": 26.61,
+      "quality_score": 100,
+      "script_preview": "He spun the wheel, broke records, and then | Blake Roberson, the 2026 Wheel of Fortune champ, just hit the jackpot $1 million before the wheel spun one last time and his streak finally ended. | And because he's a big fan, he gifted a secret Santa prize to a lucky viewer turns out you could have won too. But what if you had seen this coming?",
+      "published_at": "2026-12-11T06:02:55+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
