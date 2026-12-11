@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-11T06:02:55+00:00",
+  "last_updated_utc": "2026-12-11T07:28:39+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -4501,6 +4501,51 @@
       "quality_score": 100,
       "script_preview": "He spun the wheel, broke records, and then | Blake Roberson, the 2026 Wheel of Fortune champ, just hit the jackpot $1 million before the wheel spun one last time and his streak finally ended. | And because he's a big fan, he gifted a secret Santa prize to a lucky viewer turns out you could have won too. But what if you had seen this coming?",
       "published_at": "2026-12-11T06:02:55+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "aWuQaZ5mRaU",
+      "format": "short",
+      "title": "Nicky Hilton's Lobster Salad Joke Goes Viral #Shorts",
+      "description": "Nicky Hilton's lobster salad joke turns into a social media frenzy. Watch how a simple anecdote sparked memes, outrage, and a full-blown controversy. #NickyHilton #LobsterSalad #PodcastDrama #Shorts\n\nWatch next: https://www.youtube.com/watch?v=25_wd47L1Mc\n\nSource: https://www.washingtonpost.com/style/2026/12/09/nicky-hilton-lobster-salad-controversy-perfectly-sums-up-2026/",
+      "tags": [
+        "NickyHilton",
+        "lobstersalad",
+        "podcastcontroversy",
+        "socialmedia",
+        "gossip",
+        "viral",
+        "shorts",
+        "memes"
+      ],
+      "source_headline": "The Nicky Hilton lobster salad controversy perfectly sums up 2026 - The Washington Post",
+      "source_url": "https://www.washingtonpost.com/style/2026/12/09/nicky-hilton-lobster-salad-controversy-perfectly-sums-up-2026/",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "nicky hilton",
+        "lobster salad",
+        "podcast controversy",
+        "social media"
+      ],
+      "duration_sec": 25.84,
+      "quality_score": 100,
+      "script_preview": "Nicky Hilton's lobster salad joke just turned a podcast into a social media firestorm. | She told a 'funny' story about her former nanny, but listeners misread it as a cruel jab. | The clip sparked memes, hashtags, and a wave of outrage now the internet is debating whether she should apologize.",
+      "published_at": "2026-12-11T07:28:39+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
