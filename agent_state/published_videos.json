@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-11T15:05:08+00:00",
+  "last_updated_utc": "2026-12-11T16:43:52+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -4773,6 +4773,53 @@
       "actions_taken": [
         "2026-12-11T15:05:07+00:00: optimized metadata -> D4vd Loses Wrongful Death Lawsuit? Family Dismisses Claim, Court Ruling Explained"
       ]
+    },
+    {
+      "video_id": "PMkfVGaLgCg",
+      "format": "short",
+      "title": "Michael Douglas Confesses 40-Year Affair With Kathleen Turner #Shorts",
+      "description": "Michael Douglas reveals a hidden 40‑year affair with Kathleen Turner in his new memoir. Watch the shocking twist as Turner contacts him after the book hits the shelves. #MichaelDouglas #KathleenTurner #HollywoodAffair #Memoir #CelebritySecrets\n\nWatch next: https://www.youtube.com/watch?v=25_wd47L1Mc\n\nSource: https://www.the-independent.com/life-style/michael-douglas-kathleen-turner-affair-memoir-b3100057.html",
+      "tags": [
+        "shorts",
+        "MichaelDouglas",
+        "KathleenTurner",
+        "HollywoodAffair",
+        "Memoir",
+        "CelebritySecrets",
+        "OscarWinner",
+        "HollywoodDrama",
+        "SecretRelationship"
+      ],
+      "source_headline": "Michael Douglas says Kathleen Turner contacted him after he revealed their affair in his memoir - The Independent",
+      "source_url": "https://www.the-independent.com/life-style/michael-douglas-kathleen-turner-affair-memoir-b3100057.html",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "michael douglas",
+        "kathleen turner",
+        "hollywood affair",
+        "memoir",
+        "secret relationship"
+      ],
+      "duration_sec": 28.65,
+      "quality_score": 100,
+      "script_preview": "Imagine the star of a classic Hollywood romance suddenly confessing a secret affair from 40 years ago. | Michael Douglas, the Oscar winner, revealed in his memoir that he had a clandestine romance with Kathleen Turner, a fellow star. | He says Turner reached out to him after the book hit the shelves, sparking rumors of a long hidden drama.",
+      "published_at": "2026-12-11T16:43:52+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
     }
   ]
 }
