@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-12T05:14:55+00:00",
+  "last_updated_utc": "2026-12-12T06:03:47+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -4922,6 +4922,52 @@
       "quality_score": 100,
       "script_preview": "Imagine a star confessing that his entire love story was a one time wonder, and that the end was his own mistake. Nick Cannon just dropped that bomb, and it s shaking the Hollywood world. If you thought celebrity marriages were just drama, think again. | Cannon and Carey met on a music set, sparked a whirlwind romance, and became the talk of the tabloids. They celebrated a decade together, but beh",
       "published_at": "2026-12-12T05:14:55+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "Ben8tNirNHU",
+      "format": "short",
+      "title": "Sebastian Stan Reveals Why He Chases Controversy #Shorts",
+      "description": "Sebastian Stan spills the truth about why he loves controversial films, and Olivia Wilde shares her take. Watch the full conversation to uncover the surprising reasons behind his bold choices. #SebastianStan #OliviaWilde #ControversialMovies\n\nWatch next: https://www.youtube.com/watch?v=25_wd47L1Mc\n\nSource: https://www.yahoo.com/entertainment/celebrity/interviews/articles/sebastian-stan-explains-why-likes-174225911.html",
+      "tags": [
+        "shorts",
+        "Sebastian Stan",
+        "Olivia Wilde",
+        "Controversial Movies",
+        "Actor Interviews",
+        "Hollywood",
+        "Film Industry",
+        "Movie Talk",
+        "Celebrity Gossip"
+      ],
+      "source_headline": "Sebastian Stan Explains Why He Likes Starring in Controversial Movies, Olivia Wilde Weighs In",
+      "source_url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/sebastian-stan-explains-why-likes-174225911.html",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "sebastian stan",
+        "olivia wilde",
+        "controversial movies",
+        "actor interview"
+      ],
+      "duration_sec": 34.5,
+      "quality_score": 100,
+      "script_preview": "The secret reason why Sebastian Stan loves the most divisive roles will shock you. | When he was asked about his latest film, Stan said he thrives on the adrenaline of controversy. He believes that pushing boundaries keeps the craft alive, but he also admits the risk can be a double edged sword. | Olivia Wilde, who just finished filming a thriller, echoed his sentiment. She said that controversy s",
+      "published_at": "2026-12-12T06:03:47+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
