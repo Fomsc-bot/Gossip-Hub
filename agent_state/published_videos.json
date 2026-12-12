@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-12T11:08:02+00:00",
+  "last_updated_utc": "2026-12-12T15:45:50+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -5229,6 +5229,52 @@
       "quality_score": 100,
       "script_preview": "When a superstar mother has to juggle six moms for her ex's kids, the drama could rival any reality show. But here's the secret: Mariah Carey's playbook. | 15 year old twins Moroccan and Monroe, in a rare candid interview, spilled the tea on how their mom keeps the peace. They said her strategy blends celebrity grace with practical parenting, turning potential chaos into a coordinated family opera",
       "published_at": "2026-12-12T11:08:02+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "02n4TurrIJY",
+      "format": "short",
+      "title": "Did AOC & John Wayne Solve Princess Diana's $7.2M Secret? #Shorts",
+      "description": "NPR's newest quiz drops a jaw‑dropping $7.2M Princess Diana item that has AOC, John Wayne, a black sheep, and a press secretary scrambling. Can you guess what it is? #PrincessDiana #Quiz #NPR #AOC #JohnWayne\n\nWatch next: https://www.youtube.com/watch?v=25_wd47L1Mc\n\nSource: https://www.npr.org/2026/12/11/g-s1-158570/trump-nvidia-aoc-arch-news-quiz",
+      "tags": [
+        "shorts",
+        "Princess Diana",
+        "AOC",
+        "John Wayne",
+        "NPR quiz",
+        "bizarre auction",
+        "politics",
+        "Hollywood",
+        "curiosity"
+      ],
+      "source_headline": "Fill in the blank in the quiz: Princess Diana's ______ sold for $7.2 million?! - NPR",
+      "source_url": "https://www.npr.org/2026/12/11/g-s1-158570/trump-nvidia-aoc-arch-news-quiz",
+      "voice": "en-US-GuyNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "john wayne",
+        "aoc",
+        "princess diana",
+        "quiz"
+      ],
+      "duration_sec": 27.18,
+      "quality_score": 100,
+      "script_preview": "Did you know Princess Diana's quiz item sold for $7.2 million? The answer will blow your mind. | NPR's latest quiz throws in AOC, John Wayne, a black sheep, and a press secretary who could possibly be the mastermind? | The clues point to a hidden family secret, a Hollywood stunt, and a political scandal that nobody expected.",
+      "published_at": "2026-12-12T15:45:50+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
