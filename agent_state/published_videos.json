@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-12T06:03:47+00:00",
+  "last_updated_utc": "2026-12-12T07:24:32+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -4968,6 +4968,53 @@
       "quality_score": 100,
       "script_preview": "The secret reason why Sebastian Stan loves the most divisive roles will shock you. | When he was asked about his latest film, Stan said he thrives on the adrenaline of controversy. He believes that pushing boundaries keeps the craft alive, but he also admits the risk can be a double edged sword. | Olivia Wilde, who just finished filming a thriller, echoed his sentiment. She said that controversy s",
       "published_at": "2026-12-12T06:03:47+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "f0vpn-PjKo8",
+      "format": "short",
+      "title": "Secret Warhammer Level Drops on Prime Video—What Happens Next? #Shorts",
+      "description": "Warhammer’s new animated teaser drops this summer, revealing a hidden level that could spark a crossover with Prime Video. Get the inside scoop and stay ahead of the hype. #Warhammer #PrimeVideo #Season2\n\nWatch next: https://www.youtube.com/watch?v=25_wd47L1Mc\n\nSource: https://www.warhammer-community.com/articles/hju3op58/revealed-first-warhammer-secret-level-season-two-teaser-trailer",
+      "tags": [
+        "shorts",
+        "Warhammer",
+        "Prime Video",
+        "Season 2",
+        "Secret Level",
+        "Animation",
+        "Summer 2027",
+        "Teaser Trailer",
+        "Gaming"
+      ],
+      "source_headline": "Revealed! First Warhammer Secret Level Season Two Teaser Trailer - Warhammer Community",
+      "source_url": "https://www.warhammer-community.com/articles/hju3op58/revealed-first-warhammer-secret-level-season-two-teaser-trailer",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "shock_reveal",
+      "topic_keywords": [
+        "warhammer",
+        "prime video",
+        "season 2",
+        "animation",
+        "secret level"
+      ],
+      "duration_sec": 28.02,
+      "quality_score": 100,
+      "script_preview": "What if the next Warhammer season is secretly a portal to the Prime Video universe? | The new animated teaser drops this summer, revealing a hidden level that even the creators didn't expect. | Inside that level, a mysterious figure hints at a crossover that could change everything are we looking at a Warhammer Prime crossover?",
+      "published_at": "2026-12-12T07:24:32+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
