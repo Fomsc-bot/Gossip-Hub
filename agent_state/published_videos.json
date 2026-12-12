@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-12T00:06:17+00:00",
+  "last_updated_utc": "2026-12-12T05:14:55+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -4877,6 +4877,51 @@
       "quality_score": 0,
       "script_preview": "",
       "published_at": "2026-12-12T00:06:17+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "HGEU-uArN-w",
+      "format": "long",
+      "title": "Nick Cannon’s Shocking Confession About Mariah: Love or Failure?",
+      "description": "Nick Cannon opens up about his once‑in‑a‑lifetime love with Mariah Carey and why he calls their divorce a personal failure. Get the full story in our latest video. #NickCannon #MariahCarey #CelebrityLove #DivorceTruth\n\nWatch next: https://www.youtube.com/watch?v=25_wd47L1Mc\n\nSource: https://www.hola.com/us/celebrities/20261210940284/cannon-mariah-carey-one-of-a-kind-love-divorce/",
+      "tags": [
+        "Nick Cannon",
+        "Mariah Carey",
+        "Celebrity Divorce",
+        "Love Confession",
+        "Hollywood",
+        "Celebrity News",
+        "Relationship Drama",
+        "Entertainment"
+      ],
+      "source_headline": "Nick Cannon says he's never loved a woman or had a woman love him like Mariah Carey - Yahoo",
+      "source_url": "https://www.hola.com/us/celebrities/20261210940284/cannon-mariah-carey-one-of-a-kind-love-divorce/",
+      "voice": "en-US-BrianNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "nick cannon",
+        "mariah carey",
+        "celebrity love",
+        "divorce"
+      ],
+      "duration_sec": 0.0,
+      "quality_score": 100,
+      "script_preview": "Imagine a star confessing that his entire love story was a one time wonder, and that the end was his own mistake. Nick Cannon just dropped that bomb, and it s shaking the Hollywood world. If you thought celebrity marriages were just drama, think again. | Cannon and Carey met on a music set, sparked a whirlwind romance, and became the talk of the tabloids. They celebrated a decade together, but beh",
+      "published_at": "2026-12-12T05:14:55+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
