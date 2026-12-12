@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-12T10:03:26+00:00",
+  "last_updated_utc": "2026-12-12T11:08:02+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -5183,6 +5183,52 @@
       "quality_score": 100,
       "script_preview": "Seth Rollins just named his surprise SmackDown partner and you won't believe who it is! | The match lineup saw former champions step back into the ring, setting up a chaotic showdown at the RAC Arena. | But the real twist? The return of a legend who could flip the entire night.",
       "published_at": "2026-12-12T10:03:26+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "8TT33SBzNNE",
+      "format": "long",
+      "title": "How Mariah Carey Keeps Six Moms in Line—The Untold Story!",
+      "description": "Mariah Carey's approach to managing a 6‑mom household revealed by Nick Cannon's twins. Find out how the pop icon keeps the peace and what it means for her ex's family. #MariahCarey #NickCannon #CelebrityFamily\n\nWatch next: https://www.youtube.com/watch?v=25_wd47L1Mc\n\nSource: https://www.eonline.com/news/1438763/mariah-carey-nick-cannons-kids-share-her-reaction-to-his-other-kids-moms",
+      "tags": [
+        "MariahCarey",
+        "NickCannon",
+        "CelebrityFamily",
+        "Kids",
+        "Hollywood",
+        "E!News",
+        "FamilyDrama",
+        "BlendedFamily"
+      ],
+      "source_headline": "Nick Cannon's Kids Moroccan and Monroe Reveal Mom Mariah Carey's Approach to His Other Kids' Moms - E! News",
+      "source_url": "https://www.eonline.com/news/1438763/mariah-carey-nick-cannons-kids-share-her-reaction-to-his-other-kids-moms",
+      "voice": "en-US-JennyNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "mariah-carey",
+        "nick-cannon",
+        "celebrity-family",
+        "kids",
+        "interview"
+      ],
+      "duration_sec": 0.0,
+      "quality_score": 100,
+      "script_preview": "When a superstar mother has to juggle six moms for her ex's kids, the drama could rival any reality show. But here's the secret: Mariah Carey's playbook. | 15 year old twins Moroccan and Monroe, in a rare candid interview, spilled the tea on how their mom keeps the peace. They said her strategy blends celebrity grace with practical parenting, turning potential chaos into a coordinated family opera",
+      "published_at": "2026-12-12T11:08:02+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
