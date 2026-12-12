@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-12T15:45:50+00:00",
+  "last_updated_utc": "2026-12-12T17:13:21+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -5275,6 +5275,42 @@
       "quality_score": 100,
       "script_preview": "Did you know Princess Diana's quiz item sold for $7.2 million? The answer will blow your mind. | NPR's latest quiz throws in AOC, John Wayne, a black sheep, and a press secretary who could possibly be the mastermind? | The clues point to a hidden family secret, a Hollywood stunt, and a political scandal that nobody expected.",
       "published_at": "2026-12-12T15:45:50+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "elEp-RAdU88",
+      "format": "short",
+      "title": "Barbara Eden STEALS The Show at NBC’s 100th Birthday Bash #Shorts #Shorts",
+      "description": "Barbara Eden, 95, made a rare appearance at NBC’s 100th birthday event, celebrating a century of television with a star from the 1960s sitcom.\n\nBarbara Eden Shines at NBC’s 100th Birthday Celebration\n\nBarbara Eden, 95, made a rare appearance at NBC’s 100th birthday event, celebrating a century of television with a star from the 1960s sitcom.\n\nRead the full story: https://gossiphubofficial.blogspot.com/2026/12/barbara-eden-shines-at-nbcs-100th.html\n\n#GossipHub #EntertainmentNews #BarbaraEden #NBC #TelevisionHistory #IDreamOfJeannie",
+      "tags": [
+        "shorts",
+        "gossiphub",
+        "entertainment",
+        "celebrity"
+      ],
+      "source_headline": "Barbara Eden STEALS The Show at NBC’s 100th Birthday Bash #Shorts",
+      "source_url": "",
+      "voice": "",
+      "hook_style": "",
+      "topic_keywords": [],
+      "duration_sec": 0.0,
+      "quality_score": 0,
+      "script_preview": "",
+      "published_at": "2026-12-12T17:13:21+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
