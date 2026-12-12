@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-12T09:33:59+00:00",
+  "last_updated_utc": "2026-12-12T10:03:26+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -5152,6 +5152,52 @@
       "actions_taken": [
         "2026-12-12T09:33:56+00:00: optimized metadata -> Michael Douglas Reveals 40-Year-Old Affair with Kathleen Turner #Shorts"
       ]
+    },
+    {
+      "video_id": "Q4Kzbrzb49w",
+      "format": "short",
+      "title": "Seth Rollins' Shocking Partner Revealed! Former Champions Return #Shorts",
+      "description": "Seth Rollins announces a surprise partner for WWE SmackDown, while former champions make a stunning return. Catch the full breakdown of the night’s action and see who’s set to dominate the chaos. #WWE #SethRollins #SmackDown #Champions #Shorts\n\nWatch next: https://www.youtube.com/watch?v=25_wd47L1Mc\n\nSource: https://www.si.com/fannation/wrestling/wwe/wwe-smackdown-results-dec11",
+      "tags": [
+        "shorts",
+        "Seth Rollins",
+        "WWE SmackDown",
+        "WWE Champions",
+        "SmackDown 2023",
+        "WWE Highlights",
+        "WWE Shorts",
+        "WWE Storyline",
+        "WWE Return"
+      ],
+      "source_headline": "26): Seth Rollins' Shocking Wrestlepalooza Partner Revealed, Former Champions Return",
+      "source_url": "https://www.si.com/fannation/wrestling/wwe/wwe-smackdown-results-dec11",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "shock_reveal",
+      "topic_keywords": [
+        "seth rollins",
+        "wwe smackdown",
+        "champion",
+        "partner"
+      ],
+      "duration_sec": 23.01,
+      "quality_score": 100,
+      "script_preview": "Seth Rollins just named his surprise SmackDown partner and you won't believe who it is! | The match lineup saw former champions step back into the ring, setting up a chaotic showdown at the RAC Arena. | But the real twist? The return of a legend who could flip the entire night.",
+      "published_at": "2026-12-12T10:03:26+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
     }
   ]
 }
