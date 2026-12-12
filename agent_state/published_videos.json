@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-11T18:35:02+00:00",
+  "last_updated_utc": "2026-12-12T00:06:17+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -4841,6 +4841,42 @@
       "quality_score": 0,
       "script_preview": "",
       "published_at": "2026-12-11T18:35:02+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "2jf94kehWdE",
+      "format": "short",
+      "title": "Broadcast Networks Beat Streaming in Fall TV Ratings #Shorts #Shorts",
+      "description": "Nielsen ratings reveal that fall’s top TV hits are on broadcast networks, not on Netflix or YouTube, highlighting the continued relevance of traditional TV.\n\nBroadcast Networks Lead Fall TV Viewership, Not Streaming Platforms\n\nNielsen ratings reveal that fall’s top TV hits are on broadcast networks, not on Netflix or YouTube, highlighting the continued relevance of traditional TV.\n\nRead the full story: https://gossiphubofficial.blogspot.com/2026/12/broadcast-networks-lead-fall-tv.html\n\n#GossipHub #EntertainmentNews #BroadcastTV #NielsenRatings #Fall2024 #StreamingVsNetwork",
+      "tags": [
+        "shorts",
+        "gossiphub",
+        "entertainment",
+        "celebrity"
+      ],
+      "source_headline": "Broadcast Networks Beat Streaming in Fall TV Ratings #Shorts",
+      "source_url": "",
+      "voice": "",
+      "hook_style": "",
+      "topic_keywords": [],
+      "duration_sec": 0.0,
+      "quality_score": 0,
+      "script_preview": "",
+      "published_at": "2026-12-12T00:06:17+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
