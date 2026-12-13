@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-13T14:40:02+00:00",
+  "last_updated_utc": "2026-12-13T16:27:28+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -5773,6 +5773,42 @@
       "quality_score": 100,
       "script_preview": "Did a lobster salad make Nicky Hilton's name go viral for a restaurant? | When the celeb posted a photo of the dish, the chef promised to serve it for free to anyone who could prove they ate it. | The restaurant's sales shot up, and now every table is stocked with a lobster salad, but the catch? The chef only gives it away to those who can guess the secret ingredient.",
       "published_at": "2026-12-13T14:40:02+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "lTjNUw53bSU",
+      "format": "short",
+      "title": "Ron Howard's Secret to Hollywood's Future Revealed #Shorts #Shorts",
+      "description": "Ron Howard, Sean Astin, and Jeremy Renner testify in Congress to back U.S. film tax incentives, arguing shows like 'Andy Griffith' would film abroad without the\n\nRon Howard Advocates U.S. Tax Incentives for Film Production in Congress\n\nRon Howard, Sean Astin, and Jeremy Renner testify in Congress to back U.S. film tax incentives, arguing shows like 'Andy Griffith' would film abroad without the\n\nRead the full story: https://gossiphubofficial.blogspot.com/2026/12/ron-howard-advocates-us-tax-incentives.html\n\n#GossipHub #EntertainmentNews #Hollywood #TaxIncentives #Congress #FilmProduction",
+      "tags": [
+        "shorts",
+        "gossiphub",
+        "entertainment",
+        "celebrity"
+      ],
+      "source_headline": "Ron Howard's Secret to Hollywood's Future Revealed #Shorts",
+      "source_url": "",
+      "voice": "",
+      "hook_style": "",
+      "topic_keywords": [],
+      "duration_sec": 0.0,
+      "quality_score": 0,
+      "script_preview": "",
+      "published_at": "2026-12-13T16:27:28+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
