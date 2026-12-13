@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-13T04:51:29+00:00",
+  "last_updated_utc": "2026-12-13T05:50:18+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -5556,6 +5556,51 @@
       "quality_score": 0,
       "script_preview": "",
       "published_at": "2026-12-13T04:51:29+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "S2oaz0Ar40A",
+      "format": "short",
+      "title": "Denise Richards' Shocking 'Friends with Benefits' Confession #Shorts",
+      "description": "Denise Richards reveals her desire for a friends with benefits arrangement during her divorce on Charlie Sheen's podcast. Watch the full reveal and share your thoughts! #DeniseRichards #FriendsWithBenefits #Divorce #CelebrityNews\n\nWatch next: https://www.youtube.com/watch?v=25_wd47L1Mc\n\nSource: https://www.foxnews.com/entertainment/denise-richards-hunting-friends-benefits-amid-divorce-i-just-want-sleep-someone",
+      "tags": [
+        "Denise Richards",
+        "Charlie Sheen",
+        "Friends with Benefits",
+        "Divorce",
+        "Celebrity Gossip",
+        "Podcast",
+        "Shorts",
+        "Entertainment"
+      ],
+      "source_headline": "Denise Richards hunting for ‘friends with benefits’ amid divorce: ‘I just want to sleep with someone’ - Fox News",
+      "source_url": "https://www.foxnews.com/entertainment/denise-richards-hunting-friends-benefits-amid-divorce-i-just-want-sleep-someone",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "shock_reveal",
+      "topic_keywords": [
+        "denise richards",
+        "charlie sheen",
+        "friends with benefits",
+        "divorce"
+      ],
+      "duration_sec": 23.85,
+      "quality_score": 100,
+      "script_preview": "Denise Richards just told Charlie Sheen she's hunting for a 'friends with benefits' while she s still in divorce. | She admitted on his 'Mostly Sheenius' podcast that she wants no commitment, just a casual hookup. | The actress claims this is her way to cope with the split, but critics say it's a publicity stunt.",
+      "published_at": "2026-12-13T05:50:18+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
