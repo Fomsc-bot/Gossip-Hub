@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-13T04:25:44+00:00",
+  "last_updated_utc": "2026-12-13T04:48:09+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -5484,6 +5484,52 @@
         "checked_at": "2026-12-13T04:25:31+00:00"
       },
       "performance_tier": "STALLED_NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "VSmbu6hyTv8",
+      "format": "short",
+      "title": "Unbelievable! 38-Year-Old Arrested After Disturbing Strictly Live Show #Shorts",
+      "description": "A 38‑year‑old man caused chaos during Strictly Come Dancing live broadcast, making bizarre noises that forced a pause and led to his arrest. Watch how the show handled the unexpected interruption and learn what happened next. #StrictlyComeDancing #BBC #LiveShow #PoliceArrest #Disruption\n\nWatch next: https://www.youtube.com/watch?v=25_wd47L1Mc\n\nSource: https://www.itv.com/news/2026-12-12/man-38-arrested-after-disruption-during-strictly-come-dancing-live-show",
+      "tags": [
+        "shorts",
+        "Strictly Come Dancing",
+        "BBC Live",
+        "Police Arrest",
+        "Disruption",
+        "Live Show",
+        "Entertainment",
+        "TV Drama",
+        "Surprise"
+      ],
+      "source_headline": "Man, 38, arrested after ‘disruption’ during Strictly Come Dancing live show",
+      "source_url": "https://www.itv.com/news/2026-12-12/man-38-arrested-after-disruption-during-strictly-come-dancing-live-show",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "shock_reveal",
+      "topic_keywords": [
+        "strictly come dancing",
+        "bbc live",
+        "police arrest",
+        "disruption"
+      ],
+      "duration_sec": 23.94,
+      "quality_score": 100,
+      "script_preview": "You won't believe what happened on Strictly tonight. | A 38 year old man barged onto the set, making bizarre noises that rattled the judges during their live feedback. | The BBC had to cut the broadcast to a pause, and the police rushed in before the dancers could finish their routine.",
+      "published_at": "2026-12-13T04:48:09+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
       "metadata_revisions": 0,
       "last_optimized_at": "",
       "engagement_comment_posted": false,
