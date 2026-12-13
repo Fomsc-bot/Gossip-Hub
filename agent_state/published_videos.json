@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-13T09:16:49+00:00",
+  "last_updated_utc": "2026-12-13T14:40:02+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -5727,6 +5727,52 @@
       "quality_score": 100,
       "script_preview": "Imagine a world renowned cellist stepping onto a college campus, a cello in hand, and a whiteboard glowing. That's exactly what happened Friday night at the University of Michigan, where 71 year old maestro Yo Yo Ma pulled a surprise concert that left students and faculty buzzing. | Yo Yo Ma, a name synonymous with musical brilliance, has toured the globe, winning 18 Grammy Awards and redefining c",
       "published_at": "2026-12-13T09:16:49+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "kJSDdsMnIsI",
+      "format": "short",
+      "title": "The Secret Ingredient Behind Nicky Hilton's Free Lobster Salad Craze #Shorts",
+      "description": "Nicky Hilton's lobster salad scandal just turned a Hollywood restaurant into a free food frenzy! Find out how the viral buzz boosted sales and the mystery behind the secret ingredient. #NickyHilton #LobsterSalad #HollywoodRestaurant #ViralScandal\n\nWatch next: https://www.youtube.com/watch?v=25_wd47L1Mc\n\nSource: https://www.yahoo.com/entertainment/celebrity/articles/nicky-hilton-lobster-salad-scandal-020800387.html",
+      "tags": [
+        "shorts",
+        "NickyHilton",
+        "lobstersalad",
+        "Hollywoodrestaurant",
+        "viral",
+        "celebrity",
+        "freefood",
+        "gossip",
+        "restaurantmarketing"
+      ],
+      "source_headline": "Nicky Hilton lobster salad scandal leads Hollywood restaurant to dish it out for free",
+      "source_url": "https://www.yahoo.com/entertainment/celebrity/articles/nicky-hilton-lobster-salad-scandal-020800387.html",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "nickyhilton",
+        "lobstersalad",
+        "hollywoodrestaurant",
+        "viralscandal"
+      ],
+      "duration_sec": 31.22,
+      "quality_score": 100,
+      "script_preview": "Did a lobster salad make Nicky Hilton's name go viral for a restaurant? | When the celeb posted a photo of the dish, the chef promised to serve it for free to anyone who could prove they ate it. | The restaurant's sales shot up, and now every table is stocked with a lobster salad, but the catch? The chef only gives it away to those who can guess the secret ingredient.",
+      "published_at": "2026-12-13T14:40:02+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
