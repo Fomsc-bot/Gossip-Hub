@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-13T21:33:19+00:00",
+  "last_updated_utc": "2026-12-13T22:31:21+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -5920,6 +5920,42 @@
       "actions_taken": [
         "2026-12-13T21:33:16+00:00: optimized metadata -> Cameron Norrie’s Hidden Royal Wedding at Kensington Palace & Hollywood Twist"
       ]
+    },
+    {
+      "video_id": "Q0NB-94nyIA",
+      "format": "short",
+      "title": "Tarantino's Casting Revolution: No More Token Roles #Shorts #Shorts",
+      "description": "Tarantino criticizes modern Hollywood for lacking true, physically imposing male talent, citing the absence of icons like Jim Brown and Charles Bronson.\n\nTarantino’s Call for Authenticity in Casting\n\nTarantino criticizes modern Hollywood for lacking true, physically imposing male talent, citing the absence of icons like Jim Brown and Charles Bronson.\n\nRead the full story: https://gossiphubofficial.blogspot.com/2026/12/tarantinos-call-for-authenticity-in.html\n\n#GossipHub #EntertainmentNews #Tarantino #HollywoodCasting #FilmIndustry #S",
+      "tags": [
+        "shorts",
+        "gossiphub",
+        "entertainment",
+        "celebrity"
+      ],
+      "source_headline": "Tarantino's Casting Revolution: No More Token Roles #Shorts",
+      "source_url": "",
+      "voice": "",
+      "hook_style": "",
+      "topic_keywords": [],
+      "duration_sec": 0.0,
+      "quality_score": 0,
+      "script_preview": "",
+      "published_at": "2026-12-13T22:31:21+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
     }
   ]
 }
