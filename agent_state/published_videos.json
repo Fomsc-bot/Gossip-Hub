@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-12T22:55:18+00:00",
+  "last_updated_utc": "2026-12-13T04:14:34+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -5347,6 +5347,51 @@
       "quality_score": 0,
       "script_preview": "",
       "published_at": "2026-12-12T22:55:18+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "L5YVL1nnUXk",
+      "format": "long",
+      "title": "Royal Radio Reveal: Meghan, Archie, Harry, and Lilibet's Unexpected Show!",
+      "description": "Meghan Markle steps into the UK radio spotlight on Magic Radio, with Prince Archie spreading holiday cheer, Prince Harry waiting his turn, and five‑year‑old Lilibet taking the reins. Witness a rare Sussex family moment that left fans buzzing. #RoyalRadio #MeghanMarkle #SussexFamily\n\nWatch next: https://www.youtube.com/watch?v=25_wd47L1Mc\n\nSource: https://www.yahoo.com/entertainment/celebrity/royals/articles/meghan-markle-makes-her-uk-153915715.html",
+      "tags": [
+        "RoyalFamily",
+        "MeghanMarkle",
+        "MagicRadio",
+        "PrinceArchie",
+        "PrinceHarry",
+        "Lilibet",
+        "Sussex",
+        "RoyalNews"
+      ],
+      "source_headline": "Meghan Markle Makes Her UK Radio Debut on Magic Radio",
+      "source_url": "https://www.yahoo.com/entertainment/celebrity/royals/articles/meghan-markle-makes-her-uk-153915715.html",
+      "voice": "en-US-JennyNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "royals",
+        "meghan markle",
+        "magic radio",
+        "sussex"
+      ],
+      "duration_sec": 0.0,
+      "quality_score": 100,
+      "script_preview": "Imagine the Queen's cousin turning the mic into a family command center today, Meghan Markle does just that on Magic Radio. This isn t just a debut; it s a glimpse into the Sussex household's holiday spirit. | Meghan's first UK radio appearance comes after months of silence, and she s ready to share her new life in the UK, her love for the royal family, and her passion for media. Her voice fills t",
+      "published_at": "2026-12-13T04:14:34+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
