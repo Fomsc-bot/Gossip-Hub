@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated_utc": "2026-12-12T09:33:59+00:00",
+  "last_updated_utc": "2026-12-13T04:25:44+00:00",
   "preferred_voices": {
     "short": [
       "en-US-AndrewMultilingualNeural",
@@ -19,33 +19,33 @@
   },
   "voice_performance": {
     "en-US-AndrewMultilingualNeural": {
-      "samples": 40,
-      "avg_score": 69.1
+      "samples": 41,
+      "avg_score": 66.99
     },
     "en-US-JennyNeural": {
-      "samples": 1,
-      "avg_score": 71.59
+      "samples": 3,
+      "avg_score": 23.01
     },
     "en-US-BrianNeural": {
       "samples": 2,
-      "avg_score": 0.07
+      "avg_score": 0.23
     },
     "en-US-GuyNeural": {
-      "samples": 1,
-      "avg_score": 3.55
+      "samples": 2,
+      "avg_score": 2.62
     }
   },
   "winning_keywords": [
     "sean duffy",
-    "john wayne",
     "jordan peele",
     "universal",
     "summer 2027",
     "horror comedy",
     "airport",
-    "carey",
+    "john wayne",
     "hart",
     "unusual",
+    "carey",
     "pink divorce",
     "family drama",
     "pink",
@@ -71,153 +71,153 @@
   },
   "queued_followups": [
     {
-      "id": "28db83de",
-      "topic": "Amanda Seyfried Files 🔥🎬✨  #reels #hotnews #trendingnow #viralvideo",
-      "reason": "VIRAL_BREAKOUT (408 views)",
-      "source_video_id": "pLvzix5Wswk",
+      "id": "03f495fa",
+      "topic": "Matt Damon Daughter 🔥🎬✨  #buzz #mustwatch #viralpost #update",
+      "reason": "VIRAL_BREAKOUT (955 views)",
+      "source_video_id": "Q9y1-oIvYmk",
       "format": "long",
       "comments_hint": [],
-      "created_at": "2026-12-12T09:33:58+00:00",
+      "created_at": "2026-12-13T04:25:43+00:00",
       "consumed": false
     },
     {
-      "id": "f346c495",
-      "topic": "Alicia Keys Announced 🔥🎬✨  #ytshorts #breakingnews #explore #entertainment",
-      "reason": "VIRAL_BREAKOUT (946 views)",
-      "source_video_id": "B4icWzPrhkY",
+      "id": "c5d85444",
+      "topic": "Pink Carey Hart 🔥🎬✨  #buzz #mustwatch #viralpost #update",
+      "reason": "VIRAL_BREAKOUT (996 views)",
+      "source_video_id": "lYWP6TSJgME",
       "format": "long",
       "comments_hint": [],
-      "created_at": "2026-12-12T09:33:58+00:00",
+      "created_at": "2026-12-13T04:25:43+00:00",
       "consumed": false
     },
     {
-      "id": "ef34c9db",
-      "topic": "Rick Reveals Surprise 🔥🎬✨  #trending #viral #fyp #youtubeshorts",
-      "reason": "VIRAL_BREAKOUT (800 views)",
-      "source_video_id": "oumwfXs8M5Y",
-      "format": "long",
-      "comments_hint": [],
-      "created_at": "2026-12-12T09:33:58+00:00",
-      "consumed": false
-    },
-    {
-      "id": "8d1ec7f1",
-      "topic": "Nakoa-Wolf's Mom's Secret Dune Audition Hack!",
-      "reason": "VIRAL_BREAKOUT (930 views)",
-      "source_video_id": "-aHUSkYZo84",
-      "format": "long",
-      "comments_hint": [],
-      "created_at": "2026-12-12T09:33:58+00:00",
-      "consumed": false
-    },
-    {
-      "id": "ac03dba2",
-      "topic": "Al Jardine's Shocking Secret About Mike Love's Legacy",
-      "reason": "VIRAL_BREAKOUT (421 views)",
-      "source_video_id": "kp6vJY3OJqI",
-      "format": "long",
-      "comments_hint": [],
-      "created_at": "2026-12-12T09:33:58+00:00",
-      "consumed": false
-    },
-    {
-      "id": "01f2010e",
-      "topic": "Charlie Sheen's Secret Love Revealed After Sobriety",
-      "reason": "VIRAL_BREAKOUT (583 views)",
-      "source_video_id": "dK3yB3MASXU",
-      "format": "long",
-      "comments_hint": [],
-      "created_at": "2026-12-12T09:33:58+00:00",
-      "consumed": false
-    },
-    {
-      "id": "9ef4e8ae",
-      "topic": "The Odyssey's 19 Nods Break Record — Who Will Win?",
-      "reason": "VIRAL_BREAKOUT (329 views)",
-      "source_video_id": "mw_eUrShbLg",
-      "format": "long",
-      "comments_hint": [],
-      "created_at": "2026-12-12T09:33:58+00:00",
-      "consumed": false
-    },
-    {
-      "id": "e8b80cb2",
-      "topic": "New York or UK? The Sussexes' Next Move Revealed",
-      "reason": "VIRAL_BREAKOUT (956 views)",
-      "source_video_id": "rBQIQNoSK1k",
-      "format": "long",
-      "comments_hint": [],
-      "created_at": "2026-12-12T09:33:58+00:00",
-      "consumed": false
-    },
-    {
-      "id": "7cc62971",
-      "topic": "Chef Park's Shocking Pregnancy Reveal!",
-      "reason": "VIRAL_BREAKOUT (827 views)",
-      "source_video_id": "XNJNU0_ofsI",
-      "format": "long",
-      "comments_hint": [],
-      "created_at": "2026-12-12T09:33:58+00:00",
-      "consumed": false
-    },
-    {
-      "id": "9e7d5822",
-      "topic": "Did Taylor Swift’s Black Dress Signal an Oscar?",
-      "reason": "VIRAL_BREAKOUT (1002 views)",
-      "source_video_id": "BmgyP695ekU",
-      "format": "long",
-      "comments_hint": [],
-      "created_at": "2026-12-12T09:33:58+00:00",
-      "consumed": false
-    },
-    {
-      "id": "19d13970",
-      "topic": "Prince Harry And Meghan Kids' American Accents Revealed",
-      "reason": "VIRAL_BREAKOUT (1323 views)",
-      "source_video_id": "25_wd47L1Mc",
-      "format": "long",
-      "comments_hint": [],
-      "created_at": "2026-12-12T09:33:58+00:00",
-      "consumed": false
-    },
-    {
-      "id": "ef9f379a",
-      "topic": "LiAngelo Ball's Texts to Pregnant Wife Shocked the World",
+      "id": "1a2dff2c",
+      "topic": "Harry Meghan Denied 🔥🎬✨  #buzz #mustwatch #viralpost #update",
       "reason": "VIRAL_BREAKOUT (959 views)",
-      "source_video_id": "PBGrS6xsXUo",
+      "source_video_id": "OMklWesA1to",
       "format": "long",
       "comments_hint": [],
-      "created_at": "2026-12-12T09:33:58+00:00",
+      "created_at": "2026-12-13T04:25:43+00:00",
       "consumed": false
     },
     {
-      "id": "030fcdf6",
-      "topic": "Why Sara Ali Khan Is Talking About Her Brother’s Court Battle",
-      "reason": "VIRAL_BREAKOUT (428 views)",
-      "source_video_id": "vueaPuNrhIo",
+      "id": "4e0797a2",
+      "topic": "Mcbride Actor Known 📰🔥⚡ #News #Update  #buzz #mustwatch #viralpost #update",
+      "reason": "VIRAL_BREAKOUT (341 views)",
+      "source_video_id": "vE3umd6MlWU",
       "format": "long",
       "comments_hint": [],
-      "created_at": "2026-12-12T09:33:58+00:00",
+      "created_at": "2026-12-13T04:25:43+00:00",
       "consumed": false
     },
     {
-      "id": "63ca9bf8",
-      "topic": "Michael Douglas Confesses 40-Year Affair With Kathleen Turner",
-      "reason": "VIRAL_BREAKOUT (382 views)",
-      "source_video_id": "PMkfVGaLgCg",
+      "id": "df9894dd",
+      "topic": "When Art Meets TikTok: Natalie Portman's Satirical Film Revealed",
+      "reason": "VIRAL_BREAKOUT (942 views)",
+      "source_video_id": "IQ2JRo__uy0",
       "format": "long",
       "comments_hint": [],
-      "created_at": "2026-12-12T09:33:58+00:00",
+      "created_at": "2026-12-13T04:25:43+00:00",
       "consumed": false
     },
     {
-      "id": "d38582c4",
-      "topic": "Sebastian Stan Reveals Why He Chases Controversy",
-      "reason": "VIRAL_BREAKOUT (70 views)",
-      "source_video_id": "Ben8tNirNHU",
+      "id": "68674b9a",
+      "topic": "Mckenna Grace’s 2‑Year Chase for Daphne: The Untold Scooby‑Doo Drama",
+      "reason": "VIRAL_BREAKOUT (951 views)",
+      "source_video_id": "DTZUMwl_GVs",
       "format": "long",
       "comments_hint": [],
-      "created_at": "2026-12-12T09:33:58+00:00",
+      "created_at": "2026-12-13T04:25:43+00:00",
+      "consumed": false
+    },
+    {
+      "id": "97f536e9",
+      "topic": "Ricky Wilson Leaves the Jungle—Why?",
+      "reason": "VIRAL_BREAKOUT (636 views)",
+      "source_video_id": "VPg38oDvs1I",
+      "format": "long",
+      "comments_hint": [],
+      "created_at": "2026-12-13T04:25:43+00:00",
+      "consumed": false
+    },
+    {
+      "id": "9081db23",
+      "topic": "Harry vs. Charles: Royal Christmas Face-Off",
+      "reason": "VIRAL_BREAKOUT (980 views)",
+      "source_video_id": "LYTJZpu2mpc",
+      "format": "long",
+      "comments_hint": [],
+      "created_at": "2026-12-13T04:25:43+00:00",
+      "consumed": false
+    },
+    {
+      "id": "255db48a",
+      "topic": "Prime Video's 2026 King: Off Campus dethrones Reacher!",
+      "reason": "VIRAL_BREAKOUT (833 views)",
+      "source_video_id": "IwxS8H2slKc",
+      "format": "long",
+      "comments_hint": [],
+      "created_at": "2026-12-13T04:25:43+00:00",
+      "consumed": false
+    },
+    {
+      "id": "cbacede0",
+      "topic": "Did Banksy Just Honor Sir Michael Caine?",
+      "reason": "VIRAL_BREAKOUT (822 views)",
+      "source_video_id": "v5qcgbtXts0",
+      "format": "long",
+      "comments_hint": [],
+      "created_at": "2026-12-13T04:25:43+00:00",
+      "consumed": false
+    },
+    {
+      "id": "7f7b231a",
+      "topic": "Why Tom Cruise Finally Got a Golden Globe Nod",
+      "reason": "VIRAL_BREAKOUT (391 views)",
+      "source_video_id": "14g_vEco2Uk",
+      "format": "long",
+      "comments_hint": [],
+      "created_at": "2026-12-13T04:25:43+00:00",
+      "consumed": false
+    },
+    {
+      "id": "7a512ea0",
+      "topic": "Tony & Ziva's Shocking Finale Twist Revealed!",
+      "reason": "VIRAL_BREAKOUT (572 views)",
+      "source_video_id": "Hs_z-lKZD_o",
+      "format": "long",
+      "comments_hint": [],
+      "created_at": "2026-12-13T04:25:43+00:00",
+      "consumed": false
+    },
+    {
+      "id": "262b082d",
+      "topic": "Secret Note Shock: Michael Douglas & Kathleen Turner Drama",
+      "reason": "VIRAL_BREAKOUT (381 views)",
+      "source_video_id": "kfml6FHW9Cc",
+      "format": "long",
+      "comments_hint": [],
+      "created_at": "2026-12-13T04:25:43+00:00",
+      "consumed": false
+    },
+    {
+      "id": "ca60ddf7",
+      "topic": "Nicky Hilton's Lobster Salad Joke Goes Viral",
+      "reason": "VIRAL_BREAKOUT (908 views)",
+      "source_video_id": "aWuQaZ5mRaU",
+      "format": "long",
+      "comments_hint": [],
+      "created_at": "2026-12-13T04:25:43+00:00",
+      "consumed": false
+    },
+    {
+      "id": "b8d1bf9e",
+      "topic": "Secret Warhammer Level Drops on Prime Video—What Happens Next?",
+      "reason": "VIRAL_BREAKOUT (736 views)",
+      "source_video_id": "f0vpn-PjKo8",
+      "format": "long",
+      "comments_hint": [],
+      "created_at": "2026-12-13T04:25:43+00:00",
       "consumed": false
     }
   ],
@@ -227,11 +227,11 @@
     15,
     21
   ],
-  "last_bonus_dispatch_utc": "2026-12-12T09:33:59+00:00",
+  "last_bonus_dispatch_utc": "2026-12-13T04:25:44+00:00",
   "channel_summary": {
-    "total_tracked": 108,
-    "median_views": 36,
-    "median_views_per_hour": 0.47,
+    "total_tracked": 115,
+    "median_views": 38,
+    "median_views_per_hour": 0.53,
     "top_video_id": "25_wd47L1Mc",
     "top_video_title": "Prince Harry And Meghan Kids' American Accents Revealed #Shorts #Shorts"
   }
