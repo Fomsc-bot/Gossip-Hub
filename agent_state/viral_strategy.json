@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated_utc": "2026-12-13T04:25:44+00:00",
+  "last_updated_utc": "2026-12-13T21:33:19+00:00",
   "preferred_voices": {
     "short": [
       "en-US-AndrewMultilingualNeural",
@@ -19,38 +19,38 @@
   },
   "voice_performance": {
     "en-US-AndrewMultilingualNeural": {
-      "samples": 41,
-      "avg_score": 66.99
+      "samples": 46,
+      "avg_score": 52.75
     },
     "en-US-JennyNeural": {
       "samples": 3,
-      "avg_score": 23.01
+      "avg_score": 156.39
     },
     "en-US-BrianNeural": {
       "samples": 2,
-      "avg_score": 0.23
+      "avg_score": 0.24
     },
     "en-US-GuyNeural": {
       "samples": 2,
-      "avg_score": 2.62
+      "avg_score": 2.2
     }
   },
   "winning_keywords": [
     "sean duffy",
+    "royals",
+    "magic radio",
+    "airport",
+    "meghan markle",
+    "john wayne",
     "jordan peele",
     "universal",
     "summer 2027",
     "horror comedy",
-    "airport",
-    "john wayne",
     "hart",
     "unusual",
     "carey",
     "pink divorce",
-    "family drama",
-    "pink",
-    "family",
-    "gayle king"
+    "family drama"
   ],
   "avoid_keywords": [],
   "winning_hook_styles": [
@@ -71,153 +71,153 @@
   },
   "queued_followups": [
     {
-      "id": "03f495fa",
-      "topic": "Matt Damon Daughter 🔥🎬✨  #buzz #mustwatch #viralpost #update",
-      "reason": "VIRAL_BREAKOUT (955 views)",
-      "source_video_id": "Q9y1-oIvYmk",
+      "id": "4a7cd979",
+      "topic": "Nakoa-Wolf's Mom's Secret Dune Audition Hack!",
+      "reason": "VIRAL_BREAKOUT (931 views)",
+      "source_video_id": "-aHUSkYZo84",
       "format": "long",
       "comments_hint": [],
-      "created_at": "2026-12-13T04:25:43+00:00",
+      "created_at": "2026-12-13T21:33:18+00:00",
       "consumed": false
     },
     {
-      "id": "c5d85444",
-      "topic": "Pink Carey Hart 🔥🎬✨  #buzz #mustwatch #viralpost #update",
-      "reason": "VIRAL_BREAKOUT (996 views)",
-      "source_video_id": "lYWP6TSJgME",
+      "id": "7501a368",
+      "topic": "Al Jardine's Shocking Secret About Mike Love's Legacy",
+      "reason": "VIRAL_BREAKOUT (426 views)",
+      "source_video_id": "kp6vJY3OJqI",
       "format": "long",
       "comments_hint": [],
-      "created_at": "2026-12-13T04:25:43+00:00",
+      "created_at": "2026-12-13T21:33:18+00:00",
       "consumed": false
     },
     {
-      "id": "1a2dff2c",
-      "topic": "Harry Meghan Denied 🔥🎬✨  #buzz #mustwatch #viralpost #update",
-      "reason": "VIRAL_BREAKOUT (959 views)",
-      "source_video_id": "OMklWesA1to",
+      "id": "2431bc71",
+      "topic": "Charlie Sheen's Secret Love Revealed After Sobriety",
+      "reason": "VIRAL_BREAKOUT (583 views)",
+      "source_video_id": "dK3yB3MASXU",
       "format": "long",
       "comments_hint": [],
-      "created_at": "2026-12-13T04:25:43+00:00",
+      "created_at": "2026-12-13T21:33:18+00:00",
       "consumed": false
     },
     {
-      "id": "4e0797a2",
-      "topic": "Mcbride Actor Known 📰🔥⚡ #News #Update  #buzz #mustwatch #viralpost #update",
-      "reason": "VIRAL_BREAKOUT (341 views)",
-      "source_video_id": "vE3umd6MlWU",
+      "id": "360413ca",
+      "topic": "The Odyssey's 19 Nods Break Record — Who Will Win?",
+      "reason": "VIRAL_BREAKOUT (329 views)",
+      "source_video_id": "mw_eUrShbLg",
       "format": "long",
       "comments_hint": [],
-      "created_at": "2026-12-13T04:25:43+00:00",
+      "created_at": "2026-12-13T21:33:18+00:00",
       "consumed": false
     },
     {
-      "id": "df9894dd",
-      "topic": "When Art Meets TikTok: Natalie Portman's Satirical Film Revealed",
-      "reason": "VIRAL_BREAKOUT (942 views)",
-      "source_video_id": "IQ2JRo__uy0",
+      "id": "0c6665e2",
+      "topic": "New York or UK? The Sussexes' Next Move Revealed",
+      "reason": "VIRAL_BREAKOUT (958 views)",
+      "source_video_id": "rBQIQNoSK1k",
       "format": "long",
       "comments_hint": [],
-      "created_at": "2026-12-13T04:25:43+00:00",
+      "created_at": "2026-12-13T21:33:18+00:00",
       "consumed": false
     },
     {
-      "id": "68674b9a",
-      "topic": "Mckenna Grace’s 2‑Year Chase for Daphne: The Untold Scooby‑Doo Drama",
-      "reason": "VIRAL_BREAKOUT (951 views)",
-      "source_video_id": "DTZUMwl_GVs",
+      "id": "688917d7",
+      "topic": "Chef Park's Shocking Pregnancy Reveal!",
+      "reason": "VIRAL_BREAKOUT (827 views)",
+      "source_video_id": "XNJNU0_ofsI",
       "format": "long",
       "comments_hint": [],
-      "created_at": "2026-12-13T04:25:43+00:00",
+      "created_at": "2026-12-13T21:33:18+00:00",
       "consumed": false
     },
     {
-      "id": "97f536e9",
-      "topic": "Ricky Wilson Leaves the Jungle—Why?",
-      "reason": "VIRAL_BREAKOUT (636 views)",
-      "source_video_id": "VPg38oDvs1I",
+      "id": "e4a07986",
+      "topic": "Did Taylor Swift’s Black Dress Signal an Oscar?",
+      "reason": "VIRAL_BREAKOUT (1002 views)",
+      "source_video_id": "BmgyP695ekU",
       "format": "long",
       "comments_hint": [],
-      "created_at": "2026-12-13T04:25:43+00:00",
+      "created_at": "2026-12-13T21:33:18+00:00",
       "consumed": false
     },
     {
-      "id": "9081db23",
-      "topic": "Harry vs. Charles: Royal Christmas Face-Off",
-      "reason": "VIRAL_BREAKOUT (980 views)",
-      "source_video_id": "LYTJZpu2mpc",
+      "id": "2652d5c2",
+      "topic": "Prince Harry And Meghan Kids' American Accents Revealed",
+      "reason": "VIRAL_BREAKOUT (1325 views)",
+      "source_video_id": "25_wd47L1Mc",
       "format": "long",
       "comments_hint": [],
-      "created_at": "2026-12-13T04:25:43+00:00",
+      "created_at": "2026-12-13T21:33:18+00:00",
       "consumed": false
     },
     {
-      "id": "255db48a",
-      "topic": "Prime Video's 2026 King: Off Campus dethrones Reacher!",
-      "reason": "VIRAL_BREAKOUT (833 views)",
-      "source_video_id": "IwxS8H2slKc",
+      "id": "e31a34d6",
+      "topic": "LiAngelo Ball's Texts to Pregnant Wife Shocked the World",
+      "reason": "VIRAL_BREAKOUT (960 views)",
+      "source_video_id": "PBGrS6xsXUo",
       "format": "long",
       "comments_hint": [],
-      "created_at": "2026-12-13T04:25:43+00:00",
+      "created_at": "2026-12-13T21:33:18+00:00",
       "consumed": false
     },
     {
-      "id": "cbacede0",
-      "topic": "Did Banksy Just Honor Sir Michael Caine?",
-      "reason": "VIRAL_BREAKOUT (822 views)",
-      "source_video_id": "v5qcgbtXts0",
+      "id": "27a5bca1",
+      "topic": "Why Sara Ali Khan Is Talking About Her Brother’s Court Battle",
+      "reason": "VIRAL_BREAKOUT (492 views)",
+      "source_video_id": "vueaPuNrhIo",
       "format": "long",
       "comments_hint": [],
-      "created_at": "2026-12-13T04:25:43+00:00",
+      "created_at": "2026-12-13T21:33:18+00:00",
       "consumed": false
     },
     {
-      "id": "7f7b231a",
-      "topic": "Why Tom Cruise Finally Got a Golden Globe Nod",
-      "reason": "VIRAL_BREAKOUT (391 views)",
-      "source_video_id": "14g_vEco2Uk",
+      "id": "84a9b912",
+      "topic": "Michael Douglas Confesses 40-Year Affair With Kathleen Turner",
+      "reason": "VIRAL_BREAKOUT (593 views)",
+      "source_video_id": "PMkfVGaLgCg",
       "format": "long",
       "comments_hint": [],
-      "created_at": "2026-12-13T04:25:43+00:00",
+      "created_at": "2026-12-13T21:33:18+00:00",
       "consumed": false
     },
     {
-      "id": "7a512ea0",
-      "topic": "Tony & Ziva's Shocking Finale Twist Revealed!",
-      "reason": "VIRAL_BREAKOUT (572 views)",
-      "source_video_id": "Hs_z-lKZD_o",
+      "id": "8edcb3cb",
+      "topic": "Sebastian Stan Reveals Why He Chases Controversy",
+      "reason": "VIRAL_BREAKOUT (838 views)",
+      "source_video_id": "Ben8tNirNHU",
       "format": "long",
       "comments_hint": [],
-      "created_at": "2026-12-13T04:25:43+00:00",
+      "created_at": "2026-12-13T21:33:18+00:00",
       "consumed": false
     },
     {
-      "id": "262b082d",
-      "topic": "Secret Note Shock: Michael Douglas & Kathleen Turner Drama",
-      "reason": "VIRAL_BREAKOUT (381 views)",
-      "source_video_id": "kfml6FHW9Cc",
+      "id": "014d3307",
+      "topic": "Denise Richards' Shocking 'Friends with Benefits' Confession",
+      "reason": "VIRAL_BREAKOUT (535 views)",
+      "source_video_id": "S2oaz0Ar40A",
       "format": "long",
       "comments_hint": [],
-      "created_at": "2026-12-13T04:25:43+00:00",
+      "created_at": "2026-12-13T21:33:18+00:00",
       "consumed": false
     },
     {
-      "id": "ca60ddf7",
-      "topic": "Nicky Hilton's Lobster Salad Joke Goes Viral",
-      "reason": "VIRAL_BREAKOUT (908 views)",
-      "source_video_id": "aWuQaZ5mRaU",
+      "id": "5545a723",
+      "topic": "Justin's Doc Sparks Britney's Bold Memoir Reveal",
+      "reason": "VIRAL_BREAKOUT (914 views)",
+      "source_video_id": "iGrny9dkcuA",
       "format": "long",
       "comments_hint": [],
-      "created_at": "2026-12-13T04:25:43+00:00",
+      "created_at": "2026-12-13T21:33:18+00:00",
       "consumed": false
     },
     {
-      "id": "b8d1bf9e",
-      "topic": "Secret Warhammer Level Drops on Prime Video—What Happens Next?",
-      "reason": "VIRAL_BREAKOUT (736 views)",
-      "source_video_id": "f0vpn-PjKo8",
+      "id": "65d6e6b3",
+      "topic": "The Secret Ingredient Behind Nicky Hilton's Free Lobster Salad Craze",
+      "reason": "VIRAL_BREAKOUT (240 views)",
+      "source_video_id": "kJSDdsMnIsI",
       "format": "long",
       "comments_hint": [],
-      "created_at": "2026-12-13T04:25:43+00:00",
+      "created_at": "2026-12-13T21:33:18+00:00",
       "consumed": false
     }
   ],
@@ -227,11 +227,11 @@
     15,
     21
   ],
-  "last_bonus_dispatch_utc": "2026-12-13T04:25:44+00:00",
+  "last_bonus_dispatch_utc": "2026-12-13T21:33:19+00:00",
   "channel_summary": {
-    "total_tracked": 115,
-    "median_views": 38,
-    "median_views_per_hour": 0.53,
+    "total_tracked": 124,
+    "median_views": 53,
+    "median_views_per_hour": 0.55,
     "top_video_id": "25_wd47L1Mc",
     "top_video_title": "Prince Harry And Meghan Kids' American Accents Revealed #Shorts #Shorts"
   }
