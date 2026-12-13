@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-13T06:05:33+00:00",
+  "last_updated_utc": "2026-12-13T07:56:35+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -5637,6 +5637,51 @@
       "quality_score": 0,
       "script_preview": "",
       "published_at": "2026-12-13T06:05:33+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "iGrny9dkcuA",
+      "format": "short",
+      "title": "Justin's Doc Sparks Britney's Bold Memoir Reveal #Shorts",
+      "description": "Britney Spears drops a powerful memoir excerpt after Justin Timberlake's new docuseries revisits their breakup. Watch her reaction and find out what she says about being 'used' and her comeback plans. #BritneySpears #JustinTimberlake #Docuseries #Shorts\n\nWatch next: https://www.youtube.com/watch?v=25_wd47L1Mc\n\nSource: https://www.billboard.com/music/music-news/britney-spears-responds-justin-timberlake-documentary-1236404373/",
+      "tags": [
+        "Britney Spears",
+        "Justin Timberlake",
+        "Memoir",
+        "Docuseries",
+        "Breakup",
+        "Music",
+        "Celebrity",
+        "Shorts"
+      ],
+      "source_headline": "Britney Spears Seemingly Reacts to Justin Timberlake’s Documentary",
+      "source_url": "https://www.billboard.com/music/music-news/britney-spears-responds-justin-timberlake-documentary-1236404373/",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "britney spears",
+        "justin timberlake",
+        "memoir excerpt",
+        "docuseries"
+      ],
+      "duration_sec": 25.29,
+      "quality_score": 100,
+      "script_preview": "Britney just dropped a memoir snippet after Justin revisited their breakup watch her reaction. | In his new docuseries, Justin plays the role of the repentant ex, but Britney's page flips the script. | She quotes a raw line about feeling 'used' and hints she s writing a comeback will it change the narrative?",
+      "published_at": "2026-12-13T07:56:35+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
