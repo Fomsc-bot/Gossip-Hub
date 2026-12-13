@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-13T05:50:18+00:00",
+  "last_updated_utc": "2026-12-13T06:05:33+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -5601,6 +5601,42 @@
       "quality_score": 100,
       "script_preview": "Denise Richards just told Charlie Sheen she's hunting for a 'friends with benefits' while she s still in divorce. | She admitted on his 'Mostly Sheenius' podcast that she wants no commitment, just a casual hookup. | The actress claims this is her way to cope with the split, but critics say it's a publicity stunt.",
       "published_at": "2026-12-13T05:50:18+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "2QhXY7Z6BG0",
+      "format": "short",
+      "title": "Religious Drama Outsells Dystopian Epic: Box Office Showdown #Shorts #Shorts",
+      "description": "Angel Studios' 'Zero A.D.: Birth of Christ' and Lionsgate's 'The Hunger Games: Sunrise on the Reaping' clash for number one, highlighting shifts in U.S. cinema\n\nReligious Drama vs. Dystopian Epic: U.S. Box Office Showdown\n\nAngel Studios' 'Zero A.D.: Birth of Christ' and Lionsgate's 'The Hunger Games: Sunrise on the Reaping' clash for number one, highlighting shifts in U.S. cinema\n\nRead the full story: https://gossiphubofficial.blogspot.com/2026/12/religious-drama-vs-dystopian-epic-us.html\n\n#GossipHub #EntertainmentNews #BoxOffice #FilmIndustry #HungerGames #ReligiousCinema",
+      "tags": [
+        "shorts",
+        "gossiphub",
+        "entertainment",
+        "celebrity"
+      ],
+      "source_headline": "Religious Drama Outsells Dystopian Epic: Box Office Showdown #Shorts",
+      "source_url": "",
+      "voice": "",
+      "hook_style": "",
+      "topic_keywords": [],
+      "duration_sec": 0.0,
+      "quality_score": 0,
+      "script_preview": "",
+      "published_at": "2026-12-13T06:05:33+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
