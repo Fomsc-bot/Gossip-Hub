@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-13T07:56:35+00:00",
+  "last_updated_utc": "2026-12-13T09:16:49+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -5682,6 +5682,51 @@
       "quality_score": 100,
       "script_preview": "Britney just dropped a memoir snippet after Justin revisited their breakup watch her reaction. | In his new docuseries, Justin plays the role of the repentant ex, but Britney's page flips the script. | She quotes a raw line about feeling 'used' and hints she s writing a comeback will it change the narrative?",
       "published_at": "2026-12-13T07:56:35+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "N9tVVZI9dJA",
+      "format": "long",
+      "title": "What Happened When Yo‑Yo Ma Surprised a Michigan Campus? Cello + Whiteboard",
+      "description": "Yo‑Yo Ma turns a quiet Michigan campus into a live music lab! Watch his unexpected cello performance, spontaneous Q&A, and see why students can’t stop talking. #YoYoMa #ClassicalMusic #CampusSurprise\n\nWatch next: https://www.youtube.com/watch?v=25_wd47L1Mc\n\nSource: https://apnews.com/article/yoyo-ma-cello-concert-university-michigan-surprise-db5c12786a64e667e1b0a19e70d758e1",
+      "tags": [
+        "YoYoMa",
+        "UniversityOfMichigan",
+        "SurpriseConcert",
+        "WhiteboardQnA",
+        "ClassicalMusic",
+        "AskMeAnything",
+        "MusicEducation",
+        "CampusLife"
+      ],
+      "source_headline": "Yo-Yo Ma brings a cello and whiteboard to surprise concert in Michigan - AP News",
+      "source_url": "https://apnews.com/article/yoyo-ma-cello-concert-university-michigan-surprise-db5c12786a64e667e1b0a19e70d758e1",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "yo-yo ma",
+        "university of michigan",
+        "surprise concert",
+        "ask me anything"
+      ],
+      "duration_sec": 0.0,
+      "quality_score": 100,
+      "script_preview": "Imagine a world renowned cellist stepping onto a college campus, a cello in hand, and a whiteboard glowing. That's exactly what happened Friday night at the University of Michigan, where 71 year old maestro Yo Yo Ma pulled a surprise concert that left students and faculty buzzing. | Yo Yo Ma, a name synonymous with musical brilliance, has toured the globe, winning 18 Grammy Awards and redefining c",
+      "published_at": "2026-12-13T09:16:49+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
