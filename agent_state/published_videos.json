@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-14T03:22:42+00:00",
+  "last_updated_utc": "2026-12-14T03:56:20+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -5991,6 +5991,52 @@
       "quality_score": 90,
       "script_preview": "Nobody saw this celebrity twist coming. Today on Gossip Hub, we are breaking down why Katherine Jenkins sparkles in silver split dress dress for special performance. | Katherine Jenkins, 46, sparkled in silver for her national anthem performance at the Tyson Fury and Anthony Joshua fight in Cardiff see photos. | Fans across social media immediately started connecting the dots, pointing out how fas",
       "published_at": "2026-12-14T03:22:42+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "fUVf0WlncbI",
+      "format": "short",
+      "title": "WWE's Kayfabe Is Dead? Triple H Reveals the Shocking Truth #Shorts",
+      "description": "Triple H drops a bombshell: kayfabe is dead and kids already know the truth. Find out what this means for WWE’s future and the next big twist. #TripleH #kayfabe #WWE #wrestling\n\nWatch next: https://www.youtube.com/watch?v=25_wd47L1Mc\n\nSource: https://sports.yahoo.com/wrestling/articles/wwes-triple-h-talks-death-153000539.html",
+      "tags": [
+        "shorts",
+        "TripleH",
+        "WWE",
+        "kayfabe",
+        "wrestling",
+        "kayfabe-dead",
+        "WWE-news",
+        "sports",
+        "pro-wrestling"
+      ],
+      "source_headline": "WWE's Triple H Talks Death Of Kayfabe, Says Even Kids Know Wrestling Isn't Real",
+      "source_url": "https://sports.yahoo.com/wrestling/articles/wwes-triple-h-talks-death-153000539.html",
+      "voice": "en-US-GuyNeural",
+      "hook_style": "shock_reveal",
+      "topic_keywords": [
+        "tripleh",
+        "kayfabe",
+        "wwe",
+        "wrestling"
+      ],
+      "duration_sec": 29.38,
+      "quality_score": 100,
+      "script_preview": "Triple H just admitted that the biggest WWE secret is that even kids know it's fake. | He claims kayfabe is dead, the audience has caught on, and the industry must evolve. | Triple H hints at a new format that blurs reality, but he won't reveal details just yet.",
+      "published_at": "2026-12-14T03:56:20+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
