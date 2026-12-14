@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-14T05:27:56+00:00",
+  "last_updated_utc": "2026-12-14T08:32:26+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -6083,6 +6083,51 @@
       "quality_score": 100,
       "script_preview": "What if the one thing Marvel cut from Doomsday actually made the film better? | Channing Tatum just revealed that Gambit s signature comic-accurate move his electric, magnetic punch was left out of the script, and he says it would have changed the whole showdown. | He claims the missing detail could have turned Doomsday into a true comic book epic, but Marvel feared it would break the pacing.",
       "published_at": "2026-12-14T05:27:56+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "tJQc7ATUgkg",
+      "format": "short",
+      "title": "Nicky Hilton’s Lobster Salad Scandal: The Shocking Truth #Shorts",
+      "description": "Nicky Hilton spills the truth about her shocking lobster salad scandal. Find out what triggered her emotional breakdown and the secret ingredient that might have caused it. #NickyHilton #CelebrityScandal #LobsterSalad #Shorts\n\nWatch next: https://www.youtube.com/watch?v=25_wd47L1Mc\n\nSource: https://pagesix.com/2026/12/12/celebrity-news/nicky-hilton-feels-terrible-amid-lobster-salad-scandal/",
+      "tags": [
+        "NickyHilton",
+        "LobsterSalad",
+        "CelebrityScandal",
+        "EntertainmentNews",
+        "Shorts",
+        "Scandal",
+        "FoodScandal",
+        "HiltonFamily"
+      ],
+      "source_headline": "Exclusive | Nicky Hilton feels ‘terrible’ amid lobster salad scandal: Source - Page Six",
+      "source_url": "https://pagesix.com/2026/12/12/celebrity-news/nicky-hilton-feels-terrible-amid-lobster-salad-scandal/",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "nicky hilton",
+        "lobster salad",
+        "celebrity scandal",
+        "entertainment"
+      ],
+      "duration_sec": 26.06,
+      "quality_score": 100,
+      "script_preview": "Did you hear Nicky Hilton s stomach aching confession about a lobster salad? | When the paparazzi caught a clip of her clutching a plate, she broke down, saying she felt terrible over the scandal. | But the twist? A secret ingredient that might have triggered her reaction could it be the chef s mysterious spice mix?",
+      "published_at": "2026-12-14T08:32:26+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
