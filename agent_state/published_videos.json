@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-14T03:56:20+00:00",
+  "last_updated_utc": "2026-12-14T05:27:56+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -6037,6 +6037,52 @@
       "quality_score": 100,
       "script_preview": "Triple H just admitted that the biggest WWE secret is that even kids know it's fake. | He claims kayfabe is dead, the audience has caught on, and the industry must evolve. | Triple H hints at a new format that blurs reality, but he won't reveal details just yet.",
       "published_at": "2026-12-14T03:56:20+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "Ss489H25_JM",
+      "format": "short",
+      "title": "Marvel Cut? Channing Tatum Reveals Gambit’s Hidden Move #Shorts",
+      "description": "Channing Tatum spills the truth about Gambit's comic-accurate detail that Marvel cut from Doomsday. Fans are buzzing about the missing move that could have changed the film. #ChanningTatum #Gambit #MarvelDoDoomsday #ComicBook\n\nWatch next: https://www.youtube.com/watch?v=25_wd47L1Mc\n\nSource: https://comicbook.com/movies/news/channing-tatum-reveals-gambits-comic-accurate-detail-that-marvel-refused-to-include-in-doomsday-exclusive/",
+      "tags": [
+        "shorts",
+        "ChanningTatum",
+        "Gambit",
+        "MarvelDoomsday",
+        "ComicBook",
+        "MovieReveal",
+        "Exclusive",
+        "ComicAccurate",
+        "FilmBuzz"
+      ],
+      "source_headline": "Channing Tatum Reveals Gambit’s Comic-Accurate Detail That Marvel Refused to Include in Doomsday [EXCLUSIVE]",
+      "source_url": "https://comicbook.com/movies/news/channing-tatum-reveals-gambits-comic-accurate-detail-that-marvel-refused-to-include-in-doomsday-exclusive/",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "shock_reveal",
+      "topic_keywords": [
+        "channing tatum",
+        "gambit",
+        "marvel doomsday",
+        "comic accurate"
+      ],
+      "duration_sec": 29.68,
+      "quality_score": 100,
+      "script_preview": "What if the one thing Marvel cut from Doomsday actually made the film better? | Channing Tatum just revealed that Gambit s signature comic-accurate move his electric, magnetic punch was left out of the script, and he says it would have changed the whole showdown. | He claims the missing detail could have turned Doomsday into a true comic book epic, but Marvel feared it would break the pacing.",
+      "published_at": "2026-12-14T05:27:56+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
