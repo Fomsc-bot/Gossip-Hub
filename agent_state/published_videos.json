@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-14T15:58:59+00:00",
+  "last_updated_utc": "2026-12-14T17:52:32+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -6400,6 +6400,42 @@
       "quality_score": 100,
       "script_preview": "Did you know Smita Patil's last words were a secret that still haunts Raj Babbar? | On her 40th anniversary, Raj Babbar shared a rare, tearful memory of her sensitivity. | He recalled a quiet moment in a Mumbai hotel, where she whispered, 'You gave us so little time.'",
       "published_at": "2026-12-14T15:58:59+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "4EYVpIn6dxI",
+      "format": "short",
+      "title": "Will the Dunesday Weekend Break All Cinema Records? #Shorts #Shorts",
+      "description": "The Hollywood Reporter details how cinema chains are bracing for a potentially record‑setting Dunesday weekend, noting unprecedented crowd expectations and the\n\nCinema Chains Gear Up for Record‑Setting Dunesday Weekend\n\nThe Hollywood Reporter details how cinema chains are bracing for a potentially record‑setting Dunesday weekend, noting unprecedented crowd expectations and the\n\nRead the full story: https://gossiphubofficial.blogspot.com/2026/12/cinema-chains-gear-up-for-recordsetting.html\n\n#GossipHub #EntertainmentNews #BoxOffice #Cinema #FilmReleases #Theater",
+      "tags": [
+        "shorts",
+        "gossiphub",
+        "entertainment",
+        "celebrity"
+      ],
+      "source_headline": "Will the Dunesday Weekend Break All Cinema Records? #Shorts",
+      "source_url": "",
+      "voice": "",
+      "hook_style": "",
+      "topic_keywords": [],
+      "duration_sec": 0.0,
+      "quality_score": 0,
+      "script_preview": "",
+      "published_at": "2026-12-14T17:52:32+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
