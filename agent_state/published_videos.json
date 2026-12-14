@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-13T22:31:21+00:00",
+  "last_updated_utc": "2026-12-14T03:22:42+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -5941,6 +5941,56 @@
       "quality_score": 0,
       "script_preview": "",
       "published_at": "2026-12-13T22:31:21+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "3iSPMhWmSx8",
+      "format": "long",
+      "title": "Katherine Jenkins sparkles in silver split dress dress for specia — The Untold Story",
+      "description": "Katherine Jenkins sparkles in silver split dress dress for special performance\n\nKatherine Jenkins, 46, sparkled in silver for her national anthem performance at the Tyson Fury and Anthony Joshua fight in Cardiff – see photos.\nWatch our trending video: https://www.youtube.com/watch?v=25_wd47L1Mc\n\nSource: https://www.yahoo.com/entertainment/celebrity/fashion/articles/katherine-jenkins-sparkles-silver-split-150640945.html\n\n#GossipHub #CelebrityNews #EntertainmentNews #Hollywood",
+      "tags": [
+        "katherine",
+        "jenkins",
+        "sparkles",
+        "silver",
+        "split",
+        "dress",
+        "gossip hub",
+        "celebrity news",
+        "entertainment",
+        "viral",
+        "news update"
+      ],
+      "source_headline": "Katherine Jenkins sparkles in silver split dress dress for special performance",
+      "source_url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/katherine-jenkins-sparkles-silver-split-150640945.html",
+      "voice": "en-US-JennyNeural",
+      "hook_style": "contrarian_twist",
+      "topic_keywords": [
+        "Katherine",
+        "Jenkins",
+        "sparkles",
+        "silver",
+        "split",
+        "dress"
+      ],
+      "duration_sec": 0.0,
+      "quality_score": 90,
+      "script_preview": "Nobody saw this celebrity twist coming. Today on Gossip Hub, we are breaking down why Katherine Jenkins sparkles in silver split dress dress for special performance. | Katherine Jenkins, 46, sparkled in silver for her national anthem performance at the Tyson Fury and Anthony Joshua fight in Cardiff see photos. | Fans across social media immediately started connecting the dots, pointing out how fas",
+      "published_at": "2026-12-14T03:22:42+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
