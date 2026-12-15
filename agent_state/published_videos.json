@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-15T10:16:13+00:00",
+  "last_updated_utc": "2026-12-15T11:49:52+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -6562,6 +6562,51 @@
       "quality_score": 100,
       "script_preview": "Ever wondered how a pop legend turned a chart buster into a rock icon? | Dionne Warwick spilled the secret: Elvis actually helped her sell millions of records. | She says the King gave her a backstage pass that turned a quiet session into a sold out tour.",
       "published_at": "2026-12-15T10:16:13+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "eWaRGbXT38Y",
+      "format": "short",
+      "title": "DJ Khaled Loses 91 Pounds—What He Walks Every Day? #Shorts",
+      "description": "DJ Khaled reveals how he lost 91 pounds in a year—discover the 10,000-step secret that kept him on track! Watch now for the surprising reveal and see if you can keep up. #DJKhaled #WeightLoss #FitnessJourney\n\nWatch next: https://www.youtube.com/watch?v=25_wd47L1Mc\n\nSource: https://www.yahoo.com/entertainment/celebrity/articles/dj-khaled-reveals-91-pound-234107649.html",
+      "tags": [
+        "DJ Khaled",
+        "weight loss",
+        "10,000 steps",
+        "fitness",
+        "celebrity health",
+        "weight loss journey",
+        "musician fitness",
+        "shorts"
+      ],
+      "source_headline": "DJ Khaled Reveals 91-Pound Weight Loss Over the Past Year",
+      "source_url": "https://www.yahoo.com/entertainment/celebrity/articles/dj-khaled-reveals-91-pound-234107649.html",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "dj khaled",
+        "weight loss",
+        "10,000 steps",
+        "fitness"
+      ],
+      "duration_sec": 24.14,
+      "quality_score": 100,
+      "script_preview": "Did you know the chart topping DJ Khaled shed 91 pounds in a year? | He says he walks at least 10,000 steps every single day no gym, no fancy equipment, just sneakers. | But that s not the whole story there s a twist that could change how you see celebrity fitness.",
+      "published_at": "2026-12-15T11:49:52+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
