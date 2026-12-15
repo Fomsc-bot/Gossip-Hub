@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-15T03:05:58+00:00",
+  "last_updated_utc": "2026-12-15T09:40:41+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -6472,6 +6472,51 @@
       "quality_score": 0,
       "script_preview": "",
       "published_at": "2026-12-15T03:05:58+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "lh4Y94GcX0A",
+      "format": "long",
+      "title": "Why MPs Demand Prince Harry Get Top-Secret Security? Shocking Reason!",
+      "description": "MPs urge the Home Secretary to urgently review Prince Harry’s protection as threats grow. Find out why this matters now and how it could change royal security. #PrinceHarry #RoyalSecurity #UKPolitics\n\nWatch next: https://www.youtube.com/watch?v=25_wd47L1Mc\n\nSource: https://www.bbc.com/news/articles/cm1j645ed4z0o?xtor=AL-72-%5Bpartner%5D-%5Byahoo.north.america%5D-%5Bheadline%5D-%5Bnews%5D-%5Bbizdev%5D-%5Bisapi%5D",
+      "tags": [
+        "royals",
+        "PrinceHarry",
+        "security",
+        "MPs",
+        "UKPolitics",
+        "HomeSecretary",
+        "RoyalProtection",
+        "publicsafety"
+      ],
+      "source_headline": "MPs urge home secretary to 'urgently review' Prince Harry's family security - Yahoo",
+      "source_url": "https://www.bbc.com/news/articles/cm1j645ed4z0o?xtor=AL-72-%5Bpartner%5D-%5Byahoo.north.america%5D-%5Bheadline%5D-%5Bnews%5D-%5Bbizdev%5D-%5Bisapi%5D",
+      "voice": "en-US-JennyNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "royals",
+        "security",
+        "mps",
+        "prince harry"
+      ],
+      "duration_sec": 0.0,
+      "quality_score": 100,
+      "script_preview": "Imagine a world where the UK's top MPs are demanding the Home Secretary urgently review Prince Harry's security. Why does this matter now? | The Duke of Sussex, a global icon, faces rising threats as his high-profile life continues to attract attention from every corner of the world. | MPs argue that the protection he receives should match his public profile, citing recent incidents that could jeo",
+      "published_at": "2026-12-15T09:40:41+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
