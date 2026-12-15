@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-15T13:56:47+00:00",
+  "last_updated_utc": "2026-12-15T14:36:12+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -6787,6 +6787,52 @@
         "2026-12-15T13:56:36+00:00: optimized metadata -> Russell Brand’s Wife Denies Mouthpiece Claim—Truth Inside!",
         "2026-12-15T13:56:42+00:00: updated custom thumbnail"
       ]
+    },
+    {
+      "video_id": "EUZDaAPY8r0",
+      "format": "short",
+      "title": "Saif Ali Khan's Shocking Photo Reply to 'Absent Father' Rumors #Shorts",
+      "description": "Saif Ali Khan fires back at the 'absent father' label after Ibrahim Ali Khan's Koffee With Karan confession. Watch Sara Ali Khan defend him with heart‑warming childhood photos. #SaifAliKhan #IbrahimAliKhan #SaraAliKhan #KoffeeWithKaran\n\nWatch next: https://www.youtube.com/watch?v=25_wd47L1Mc\n\nSource: https://www.hindustantimes.com/entertainment/bollywood/saif-ali-khan-hits-back-at-absent-father-jibe-after-ibrahim-ali-khan-koffee-with-karan-confession-sara-ali-khan-comes-out-in-his-support-101797297052577.html",
+      "tags": [
+        "shorts",
+        "Saif Ali Khan",
+        "Ibrahim Ali Khan",
+        "Sara Ali Khan",
+        "Koffee With Karan",
+        "absent father",
+        "Bollywood drama",
+        "family photos",
+        "Indian cinema"
+      ],
+      "source_headline": "Saif Ali Khan hits back at absent father jibe after Ibrahim Ali Khan's Koffee With Karan confession, Sara Ali Khan defends him with childhood pics",
+      "source_url": "https://www.hindustantimes.com/entertainment/bollywood/saif-ali-khan-hits-back-at-absent-father-jibe-after-ibrahim-ali-khan-koffee-with-karan-confession-sara-ali-khan-comes-out-in-his-support-101797297052577.html",
+      "voice": "en-US-AriaNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "saif ali khan",
+        "ibrahim ali khan",
+        "sara ali khan",
+        "koffee with karan"
+      ],
+      "duration_sec": 26.15,
+      "quality_score": 100,
+      "script_preview": "Did Saif Ali Khan just shut down the absent father rumor with a jaw dropping family photo? | Ibrahim Ali Khan s Koffee With Karan confession sparked the backlash, but Saif s response turned the tide. | Sara Ali Khan posted childhood snaps of all three, proving the love is real and unfiltered.",
+      "published_at": "2026-12-15T14:36:12+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
     }
   ]
 }
