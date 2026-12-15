@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-15T20:33:30+00:00",
+  "last_updated_utc": "2026-12-15T22:01:40+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -6914,6 +6914,42 @@
       "quality_score": 100,
       "script_preview": "Did Kathy Hilton just spill the lobster truth about her daughter s scandal? | After the nanny ordered a pricey lobster salad for Nicky, Kathy slammed the headlines and said the family is 'focusing on love, not luxury'. | But she hinted that the salad cost was just the tip of the iceberg, and a bigger family secret might be simmering.",
       "published_at": "2026-12-15T20:33:30+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "t7IIsssVIFE",
+      "format": "short",
+      "title": "Netflix Drops Emily in Paris Final Season – Fashion Show Shocker #Shorts #Shorts",
+      "description": "Netflix celebrated the final season of Emily in Paris with a live fashion show in Paris, featuring on‑screen characters and real‑world designers.\n\nNetflix Unveils Emily in Paris Final Season with Fashion Show\n\nNetflix celebrated the final season of Emily in Paris with a live fashion show in Paris, featuring on‑screen characters and real‑world designers.\n\nRead the full story: https://gossiphubofficial.blogspot.com/2026/12/netflix-unveils-emily-in-paris-final.html\n\n#GossipHub #EntertainmentNews #EmilyInParis #Fashion #Netflix #TVPremiere",
+      "tags": [
+        "shorts",
+        "gossiphub",
+        "entertainment",
+        "celebrity"
+      ],
+      "source_headline": "Netflix Drops Emily in Paris Final Season – Fashion Show Shocker #Shorts",
+      "source_url": "",
+      "voice": "",
+      "hook_style": "",
+      "topic_keywords": [],
+      "duration_sec": 0.0,
+      "quality_score": 0,
+      "script_preview": "",
+      "published_at": "2026-12-15T22:01:40+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
