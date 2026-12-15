@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-15T14:36:12+00:00",
+  "last_updated_utc": "2026-12-15T15:22:18+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -6818,6 +6818,56 @@
       "quality_score": 100,
       "script_preview": "Did Saif Ali Khan just shut down the absent father rumor with a jaw dropping family photo? | Ibrahim Ali Khan s Koffee With Karan confession sparked the backlash, but Saif s response turned the tide. | Sara Ali Khan posted childhood snaps of all three, proving the love is real and unfiltered.",
       "published_at": "2026-12-15T14:36:12+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "fNmJOtSad5o",
+      "format": "long",
+      "title": "‘The Voice’ Reveals Celebrity Edition Contestants: Rumer Willis — The Untold Story",
+      "description": "‘The Voice’ Reveals Celebrity Edition Contestants: Rumer Willis, Terrell Owens, Taye Diggs and More\n\nThe Voice' has revealed its celebrity edition contestants, including Rumer Willis, Terrell Owens, Taye Diggs, Bella Poarch, Joey Lawrence and More\nWatch our trending video: https://www.youtube.com/watch?v=25_wd47L1Mc\n\nSource: https://variety.com/2026/tv/news/the-voice-celebrity-edition-contestants-rumer-willis-1236973650/\n\n#GossipHub #CelebrityNews #EntertainmentNews #Hollywood",
+      "tags": [
+        "voice",
+        "reveals",
+        "celebrity",
+        "edition",
+        "contestants",
+        "rumer",
+        "gossip hub",
+        "celebrity news",
+        "entertainment",
+        "viral",
+        "news update"
+      ],
+      "source_headline": "‘The Voice’ Reveals Celebrity Edition Contestants: Rumer Willis, Terrell Owens, Taye Diggs and More - Variety",
+      "source_url": "https://variety.com/2026/tv/news/the-voice-celebrity-edition-contestants-rumer-willis-1236973650/",
+      "voice": "en-US-JennyNeural",
+      "hook_style": "breaking_insider",
+      "topic_keywords": [
+        "Voice",
+        "Reveals",
+        "Celebrity",
+        "Edition",
+        "Contestants",
+        "Rumer"
+      ],
+      "duration_sec": 0.0,
+      "quality_score": 90,
+      "script_preview": "Everyone is talking about this right now, and for good reason. Today on Gossip Hub, we are breaking down why The Voice Reveals Celebrity Edition Contestants: Rumer Willis, Terrell Owens, Taye Diggs and More. | The Voice' has revealed its celebrity edition contestants, including Rumer Willis, Terrell Owens, Taye Diggs, Bella Poarch, Joey Lawrence and More | Fans across social media immediately star",
+      "published_at": "2026-12-15T15:22:18+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
