@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-15T15:22:18+00:00",
+  "last_updated_utc": "2026-12-15T20:33:30+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -6868,6 +6868,52 @@
       "quality_score": 90,
       "script_preview": "Everyone is talking about this right now, and for good reason. Today on Gossip Hub, we are breaking down why The Voice Reveals Celebrity Edition Contestants: Rumer Willis, Terrell Owens, Taye Diggs and More. | The Voice' has revealed its celebrity edition contestants, including Rumer Willis, Terrell Owens, Taye Diggs, Bella Poarch, Joey Lawrence and More | Fans across social media immediately star",
       "published_at": "2026-12-15T15:22:18+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "xT25H6weTxA",
+      "format": "short",
+      "title": "Nicky’s Lobster Salad Scandal: Kathy’s Shocking Response #Shorts",
+      "description": "Kathy Hilton finally speaks out on the viral lobster salad scandal involving her daughter Nicky. Find out what she really thinks about the pricey dish and the hidden family drama. #KathyHilton #LobsterSalad #CelebrityScandal #RHOBH\n\nWatch next: https://www.youtube.com/watch?v=25_wd47L1Mc\n\nSource: https://pagesix.com/2026/12/14/celebrity-news/kathy-hilton-breaks-silence-on-daughter-nickys-viral-lobster-salad-scandal/",
+      "tags": [
+        "Kathy Hilton",
+        "Lobster Salad",
+        "Celebrity Scandal",
+        "RHOBH",
+        "Nicky Hilton",
+        "Family Drama",
+        "Hot Gossip",
+        "Shorts"
+      ],
+      "source_headline": "Kathy Hilton breaks silence on daughter Nicky’s viral lobster salad scandal - Page Six",
+      "source_url": "https://pagesix.com/2026/12/14/celebrity-news/kathy-hilton-breaks-silence-on-daughter-nickys-viral-lobster-salad-scandal/",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "kathy hilton",
+        "lobster salad scandal",
+        "nicky hilton",
+        "real housewives",
+        "celebrity scandal"
+      ],
+      "duration_sec": 26.68,
+      "quality_score": 100,
+      "script_preview": "Did Kathy Hilton just spill the lobster truth about her daughter s scandal? | After the nanny ordered a pricey lobster salad for Nicky, Kathy slammed the headlines and said the family is 'focusing on love, not luxury'. | But she hinted that the salad cost was just the tip of the iceberg, and a bigger family secret might be simmering.",
+      "published_at": "2026-12-15T20:33:30+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
