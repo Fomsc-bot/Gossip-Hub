@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-15T09:40:41+00:00",
+  "last_updated_utc": "2026-12-15T10:16:13+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -6517,6 +6517,51 @@
       "quality_score": 100,
       "script_preview": "Imagine a world where the UK's top MPs are demanding the Home Secretary urgently review Prince Harry's security. Why does this matter now? | The Duke of Sussex, a global icon, faces rising threats as his high-profile life continues to attract attention from every corner of the world. | MPs argue that the protection he receives should match his public profile, citing recent incidents that could jeo",
       "published_at": "2026-12-15T09:40:41+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "PVX0_L4f2Uk",
+      "format": "short",
+      "title": "Dionne Warwick's Secret Elvis Deal That Changed Music #Shorts",
+      "description": "Dionne Warwick reveals the surprising role Elvis Presley played in her record sales—and how she turned the tables. Dive into the behind‑the‑scenes story that even the King would envy. #DionneWarwick #ElvisPresley #MusicHistory #Memoir #Shorts\n\nWatch next: https://www.youtube.com/watch?v=25_wd47L1Mc\n\nSource: https://www.complex.com/pop-culture/a/bernadette-giacomazzo/dionne-warwick-elvis-presley-revelations",
+      "tags": [
+        "DionneWarwick",
+        "ElvisPresley",
+        "MusicHistory",
+        "PopMusic",
+        "RockAndRoll",
+        "Memoir",
+        "MusicLegends",
+        "Shorts"
+      ],
+      "source_headline": "Dionne Warwick Reveals How Elvis Presley Helped Her Sell Records-and How She Returned the Favor",
+      "source_url": "https://www.complex.com/pop-culture/a/bernadette-giacomazzo/dionne-warwick-elvis-presley-revelations",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "dionne warwick",
+        "elvis presley",
+        "record sales",
+        "memoir"
+      ],
+      "duration_sec": 27.77,
+      "quality_score": 100,
+      "script_preview": "Ever wondered how a pop legend turned a chart buster into a rock icon? | Dionne Warwick spilled the secret: Elvis actually helped her sell millions of records. | She says the King gave her a backstage pass that turned a quiet session into a sold out tour.",
+      "published_at": "2026-12-15T10:16:13+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
