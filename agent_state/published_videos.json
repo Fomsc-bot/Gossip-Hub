@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-14T17:52:32+00:00",
+  "last_updated_utc": "2026-12-15T03:05:58+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -6436,6 +6436,42 @@
       "quality_score": 0,
       "script_preview": "",
       "published_at": "2026-12-14T17:52:32+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "nIqBfs7jwek",
+      "format": "short",
+      "title": "Jake Reiner's Wedding Shock: Secret Twin Revealed #Shorts #Shorts",
+      "description": "Jake Reiner opens up about his wedding and the aftermath of his parents' deaths, noting the shock of his brother’s murder charges. The story explores the emotio\n\nJake Reiner Shares Intimate Wedding Details Amid Family Tragedy\n\nJake Reiner opens up about his wedding and the aftermath of his parents' deaths, noting the shock of his brother’s murder charges. The story explores the emotio\n\nRead the full story: https://gossiphubofficial.blogspot.com/2026/12/jake-reiner-shares-intimate-wedding.html\n\n#GossipHub #EntertainmentNews #Entertainment #CelebrityNews #FamilyTragedy #LegalDrama",
+      "tags": [
+        "shorts",
+        "gossiphub",
+        "entertainment",
+        "celebrity"
+      ],
+      "source_headline": "Jake Reiner's Wedding Shock: Secret Twin Revealed #Shorts",
+      "source_url": "",
+      "voice": "",
+      "hook_style": "",
+      "topic_keywords": [],
+      "duration_sec": 0.0,
+      "quality_score": 0,
+      "script_preview": "",
+      "published_at": "2026-12-15T03:05:58+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
