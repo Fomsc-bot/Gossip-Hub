@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated_utc": "2026-12-16T08:32:57+00:00",
+  "last_updated_utc": "2026-12-16T21:04:04+00:00",
   "preferred_voices": {
     "short": [
       "en-US-AndrewMultilingualNeural",
@@ -19,42 +19,42 @@
   },
   "voice_performance": {
     "en-US-AndrewMultilingualNeural": {
-      "samples": 54,
-      "avg_score": 43.84
+      "samples": 55,
+      "avg_score": 69.84
     },
     "en-US-JennyNeural": {
-      "samples": 8,
-      "avg_score": 53.07
+      "samples": 9,
+      "avg_score": 47.5
     },
     "en-US-BrianNeural": {
       "samples": 2,
-      "avg_score": 0.14
+      "avg_score": 0.12
     },
     "en-US-GuyNeural": {
       "samples": 3,
-      "avg_score": 8.63
+      "avg_score": 7.41
     },
     "en-US-AriaNeural": {
-      "samples": 1,
-      "avg_score": 57.03
+      "samples": 3,
+      "avg_score": 19.66
     }
   },
   "winning_keywords": [
+    "warner bros",
+    "michael crichton",
+    "california supreme court",
+    "ip lawsuit",
     "sean duffy",
-    "airport",
     "magic radio",
     "john wayne",
+    "airport",
     "jordan peele",
     "universal",
     "summer 2027",
     "horror comedy",
     "meghan markle",
     "sussex",
-    "royals",
-    "hart",
-    "unusual",
-    "carey",
-    "pink divorce"
+    "royals"
   ],
   "avoid_keywords": [],
   "winning_hook_styles": [
@@ -75,153 +75,153 @@
   },
   "queued_followups": [
     {
-      "id": "0a52f3b0",
-      "topic": "Why Tom Cruise Finally Got a Golden Globe Nod",
-      "reason": "VIRAL_BREAKOUT (391 views)",
-      "source_video_id": "14g_vEco2Uk",
+      "id": "575d3588",
+      "topic": "Prime Video's 2026 King: Off Campus dethrones Reacher!",
+      "reason": "VIRAL_BREAKOUT (834 views)",
+      "source_video_id": "IwxS8H2slKc",
       "format": "long",
       "comments_hint": [],
-      "created_at": "2026-12-16T08:32:56+00:00",
+      "created_at": "2026-12-16T21:04:02+00:00",
       "consumed": false
     },
     {
-      "id": "f41b7966",
-      "topic": "Tony & Ziva's Shocking Finale Twist Revealed!",
-      "reason": "VIRAL_BREAKOUT (636 views)",
-      "source_video_id": "Hs_z-lKZD_o",
+      "id": "9e61d96e",
+      "topic": "Chef Park's Shocking Pregnancy Reveal!",
+      "reason": "VIRAL_BREAKOUT (828 views)",
+      "source_video_id": "XNJNU0_ofsI",
       "format": "long",
       "comments_hint": [],
-      "created_at": "2026-12-16T08:32:56+00:00",
+      "created_at": "2026-12-16T21:04:02+00:00",
       "consumed": false
     },
     {
-      "id": "23b5ec3f",
-      "topic": "Secret Note Shock: Michael Douglas & Kathleen Turner Drama",
-      "reason": "VIRAL_BREAKOUT (385 views)",
-      "source_video_id": "kfml6FHW9Cc",
+      "id": "e630bf37",
+      "topic": "Did Taylor Swift’s Black Dress Signal an Oscar?",
+      "reason": "VIRAL_BREAKOUT (1002 views)",
+      "source_video_id": "BmgyP695ekU",
       "format": "long",
       "comments_hint": [],
-      "created_at": "2026-12-16T08:32:56+00:00",
+      "created_at": "2026-12-16T21:04:02+00:00",
       "consumed": false
     },
     {
-      "id": "14373e15",
-      "topic": "Nicky Hilton's Lobster Salad Joke Goes Viral",
-      "reason": "VIRAL_BREAKOUT (925 views)",
-      "source_video_id": "aWuQaZ5mRaU",
+      "id": "13362dd2",
+      "topic": "Prince Harry And Meghan Kids' American Accents Revealed",
+      "reason": "VIRAL_BREAKOUT (1330 views)",
+      "source_video_id": "25_wd47L1Mc",
       "format": "long",
       "comments_hint": [],
-      "created_at": "2026-12-16T08:32:56+00:00",
+      "created_at": "2026-12-16T21:04:02+00:00",
       "consumed": false
     },
     {
-      "id": "2a89839e",
-      "topic": "Secret Warhammer Level Drops on Prime Video—What Happens Next?",
-      "reason": "VIRAL_BREAKOUT (977 views)",
-      "source_video_id": "f0vpn-PjKo8",
+      "id": "a967fda0",
+      "topic": "Did Banksy Just Honor Sir Michael Caine?",
+      "reason": "VIRAL_BREAKOUT (822 views)",
+      "source_video_id": "v5qcgbtXts0",
       "format": "long",
       "comments_hint": [],
-      "created_at": "2026-12-16T08:32:56+00:00",
+      "created_at": "2026-12-16T21:04:02+00:00",
       "consumed": false
     },
     {
-      "id": "86d12218",
-      "topic": "Meredith Baxter Misses Family Ties Reunion—Why?",
-      "reason": "VIRAL_BREAKOUT (593 views)",
-      "source_video_id": "rC2klmnALhA",
+      "id": "aa50e2b6",
+      "topic": "LiAngelo Ball's Texts to Pregnant Wife Shocked the World",
+      "reason": "VIRAL_BREAKOUT (962 views)",
+      "source_video_id": "PBGrS6xsXUo",
       "format": "long",
       "comments_hint": [],
-      "created_at": "2026-12-16T08:32:56+00:00",
+      "created_at": "2026-12-16T21:04:02+00:00",
       "consumed": false
     },
     {
-      "id": "fc36dd61",
-      "topic": "Tarantino's Casting Revolution: No More Token Roles",
-      "reason": "VIRAL_BREAKOUT (980 views)",
-      "source_video_id": "Q0NB-94nyIA",
+      "id": "a70ff08e",
+      "topic": "Why Sara Ali Khan Is Talking About Her Brother’s Court Battle",
+      "reason": "VIRAL_BREAKOUT (494 views)",
+      "source_video_id": "vueaPuNrhIo",
       "format": "long",
       "comments_hint": [],
-      "created_at": "2026-12-16T08:32:56+00:00",
+      "created_at": "2026-12-16T21:04:02+00:00",
       "consumed": false
     },
     {
-      "id": "44dd3e15",
-      "topic": "WWE's Kayfabe Is Dead? Triple H Reveals the Shocking Truth",
-      "reason": "VIRAL_BREAKOUT (946 views)",
-      "source_video_id": "fUVf0WlncbI",
+      "id": "211116fe",
+      "topic": "Michael Douglas Confesses 40-Year Affair With Kathleen Turner",
+      "reason": "VIRAL_BREAKOUT (595 views)",
+      "source_video_id": "PMkfVGaLgCg",
       "format": "long",
       "comments_hint": [],
-      "created_at": "2026-12-16T08:32:56+00:00",
+      "created_at": "2026-12-16T21:04:02+00:00",
       "consumed": false
     },
     {
-      "id": "682a53c0",
-      "topic": "Marvel Cut? Channing Tatum Reveals Gambit’s Hidden Move",
-      "reason": "VIRAL_BREAKOUT (969 views)",
-      "source_video_id": "Ss489H25_JM",
+      "id": "c3b0f55e",
+      "topic": "Sebastian Stan Reveals Why He Chases Controversy",
+      "reason": "VIRAL_BREAKOUT (918 views)",
+      "source_video_id": "Ben8tNirNHU",
       "format": "long",
       "comments_hint": [],
-      "created_at": "2026-12-16T08:32:56+00:00",
+      "created_at": "2026-12-16T21:04:02+00:00",
       "consumed": false
     },
     {
-      "id": "a502f050",
-      "topic": "Nicky Hilton’s Lobster Salad Scandal: The Shocking Truth",
-      "reason": "VIRAL_BREAKOUT (738 views)",
-      "source_video_id": "tJQc7ATUgkg",
+      "id": "539755d9",
+      "topic": "Denise Richards' Shocking 'Friends with Benefits' Confession",
+      "reason": "VIRAL_BREAKOUT (933 views)",
+      "source_video_id": "S2oaz0Ar40A",
       "format": "long",
       "comments_hint": [],
-      "created_at": "2026-12-16T08:32:56+00:00",
+      "created_at": "2026-12-16T21:04:02+00:00",
       "consumed": false
     },
     {
-      "id": "fcb375c5",
-      "topic": "Zendaya's Most Insane Look Yet?",
-      "reason": "VIRAL_BREAKOUT (944 views)",
-      "source_video_id": "Xpyq_Xwq88w",
+      "id": "7e827746",
+      "topic": "Justin's Doc Sparks Britney's Bold Memoir Reveal",
+      "reason": "VIRAL_BREAKOUT (940 views)",
+      "source_video_id": "iGrny9dkcuA",
       "format": "long",
       "comments_hint": [],
-      "created_at": "2026-12-16T08:32:56+00:00",
+      "created_at": "2026-12-16T21:04:02+00:00",
       "consumed": false
     },
     {
-      "id": "78a704a3",
-      "topic": "Dionne Warwick's Secret Elvis Deal That Changed Music",
-      "reason": "VIRAL_BREAKOUT (361 views)",
-      "source_video_id": "PVX0_L4f2Uk",
+      "id": "c7b7fc58",
+      "topic": "The Secret Ingredient Behind Nicky Hilton's Free Lobster Salad Craze",
+      "reason": "VIRAL_BREAKOUT (565 views)",
+      "source_video_id": "kJSDdsMnIsI",
       "format": "long",
       "comments_hint": [],
-      "created_at": "2026-12-16T08:32:56+00:00",
+      "created_at": "2026-12-16T21:04:02+00:00",
       "consumed": false
     },
     {
-      "id": "3a8936c9",
-      "topic": "Viral Kicked Boy Breaks Silence After Footage Surfaces",
-      "reason": "VIRAL_BREAKOUT (823 views)",
-      "source_video_id": "K9UK8VRQnCI",
+      "id": "027e28b1",
+      "topic": "Jake Reiner's Wedding Shock: Secret Twin Revealed",
+      "reason": "VIRAL_BREAKOUT (325 views)",
+      "source_video_id": "nIqBfs7jwek",
       "format": "long",
       "comments_hint": [],
-      "created_at": "2026-12-16T08:32:56+00:00",
+      "created_at": "2026-12-16T21:04:02+00:00",
       "consumed": false
     },
     {
-      "id": "4f0f519f",
-      "topic": "Saif Ali Khan's Shocking Photo Reply to 'Absent Father' Rumors",
-      "reason": "VIRAL_BREAKOUT (1005 views)",
-      "source_video_id": "EUZDaAPY8r0",
+      "id": "4580cf9c",
+      "topic": "Marvel Honors Patrick Stewart—And A Surprise in Avengers: Doomsday",
+      "reason": "VIRAL_BREAKOUT (170 views)",
+      "source_video_id": "y_qMksE2WzQ",
       "format": "long",
       "comments_hint": [],
-      "created_at": "2026-12-16T08:32:56+00:00",
+      "created_at": "2026-12-16T21:04:02+00:00",
       "consumed": false
     },
     {
-      "id": "c935537a",
-      "topic": "Nicky’s Lobster Salad Scandal: Kathy’s Shocking Response",
-      "reason": "VIRAL_BREAKOUT (471 views)",
-      "source_video_id": "xT25H6weTxA",
+      "id": "cc4be4db",
+      "topic": "Stylist Gone Wrong? Korean Idol's Outfit Sparks Outrage",
+      "reason": "VIRAL_BREAKOUT (173 views)",
+      "source_video_id": "ijNnebI2bG8",
       "format": "long",
       "comments_hint": [],
-      "created_at": "2026-12-16T08:32:56+00:00",
+      "created_at": "2026-12-16T21:04:02+00:00",
       "consumed": false
     }
   ],
@@ -231,11 +231,11 @@
     15,
     21
   ],
-  "last_bonus_dispatch_utc": "2026-12-16T08:32:57+00:00",
+  "last_bonus_dispatch_utc": "2026-12-16T21:04:04+00:00",
   "channel_summary": {
-    "total_tracked": 152,
-    "median_views": 52,
-    "median_views_per_hour": 0.52,
+    "total_tracked": 159,
+    "median_views": 55,
+    "median_views_per_hour": 0.56,
     "top_video_id": "25_wd47L1Mc",
     "top_video_title": "Prince Harry And Meghan Kids' American Accents Revealed #Shorts #Shorts"
   }
