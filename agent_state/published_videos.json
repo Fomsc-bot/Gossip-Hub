@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-16T07:18:18+00:00",
+  "last_updated_utc": "2026-12-16T07:29:42+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -7123,6 +7123,42 @@
       "quality_score": 100,
       "script_preview": "What if a Hollywood giant tried to rewrite a court case about a legendary sci fi writer? | Warner Bros. Television is asking the California Supreme Court to reverse a ruling that upheld a lawsuit from Michael Crichton's widow, who says the studio stole her late husband's IP. | If the court sides with WB, it could mean future adaptations of Crichton's work are locked behind corporate gates could we",
       "published_at": "2026-12-16T07:18:18+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "rZ6fre6Au1M",
+      "format": "short",
+      "title": "Kathy Hilton's Shocking Lobster Salad Secret Revealed #Shorts #Shorts",
+      "description": "E! News covers Kathy Hilton’s reaction to her daughter’s former nanny ordering a pricey lobster salad during a family meal at The Ivy.\n\nKathy Hilton Shares Her Take on Nanny’s Lobster Salad Order\n\nE! News covers Kathy Hilton’s reaction to her daughter’s former nanny ordering a pricey lobster salad during a family meal at The Ivy.\n\nRead the full story: https://gossiphubofficial.blogspot.com/2026/12/kathy-hilton-shares-her-take-on-nannys.html\n\n#GossipHub #EntertainmentNews #HiltonFamily #ENews #DiningEtiquette #CelebrityNews",
+      "tags": [
+        "shorts",
+        "gossiphub",
+        "entertainment",
+        "celebrity"
+      ],
+      "source_headline": "Kathy Hilton's Shocking Lobster Salad Secret Revealed #Shorts",
+      "source_url": "",
+      "voice": "",
+      "hook_style": "",
+      "topic_keywords": [],
+      "duration_sec": 0.0,
+      "quality_score": 0,
+      "script_preview": "",
+      "published_at": "2026-12-16T07:29:42+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
