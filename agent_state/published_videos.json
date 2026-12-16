@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-16T05:46:10+00:00",
+  "last_updated_utc": "2026-12-16T06:04:43+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -7031,6 +7031,52 @@
       "quality_score": 100,
       "script_preview": "Remember the 2004 Super Bowl? The 'wardrobe malfunction' still sparks debate. Today, Justin Timberlake opens up about that night why it matters now, and what it says about fame, regret, and the media circus. This isn t just nostalgia; it s a mirror on how we judge celebrity mistakes. | Back in February 2004, Janet Jackson s live broadcast was cut short when a stray piece of fabric tore from Timber",
       "published_at": "2026-12-16T05:46:10+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "GvjdraQ9Z8o",
+      "format": "short",
+      "title": "Furnace Town: The Shocking Truth Behind Port Talbot’s New Drama #Shorts",
+      "description": "Discover the gripping new BBC drama 'Furnace Town' starring Tom Cullen. Set in Port Talbot, this series dives into family secrets, community ties, and chilling twists. Watch the latest episode and get the inside scoop! #FurnaceTown #TomCullen #BBCDrama #PortTalbot\n\nWatch next: https://www.youtube.com/watch?v=25_wd47L1Mc\n\nSource: https://www.bbc.com/news/articles/cqzr5d3zdl06o",
+      "tags": [
+        "shorts",
+        "TomCullen",
+        "FurnaceTown",
+        "BBCDrama",
+        "PortTalbot",
+        "CrimeDrama",
+        "NewSeries",
+        "Mystery",
+        "TVShows"
+      ],
+      "source_headline": "Tom Cullen to star in Port Talbot crime drama Furnace Town",
+      "source_url": "https://www.bbc.com/news/articles/cqzr5d3zdl06o",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "tom cullen",
+        "port talbot",
+        "furnace town",
+        "bbc drama"
+      ],
+      "duration_sec": 30.31,
+      "quality_score": 100,
+      "script_preview": "What secrets are hidden in Port Talbot s new drama starring Tom Cullen? | Set in the gritty docks, the series follows a tight-knit family whose past is more tangled than the river. | When a mysterious disappearance rocks the town, every ally becomes suspect, and the truth might cost them everything.",
+      "published_at": "2026-12-16T06:04:43+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
