@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-16T13:42:50+00:00",
+  "last_updated_utc": "2026-12-16T17:44:43+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -7421,6 +7421,42 @@
       "quality_score": 0,
       "script_preview": "",
       "published_at": "2026-12-16T13:42:50+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "vOvgwFn_5zQ",
+      "format": "short",
+      "title": "Drummer Deen Castronovo Dead: What Triggered the Sudden Heart Attack? #Shorts #Shorts",
+      "description": "Journey drummer Deen Castronovo died at 62 after a sudden cardiac arrest during a private Arizona event, his sister said he was feeling well just before.\n\nJourney Drummer Deen Castronovo Dies at 62 After Cardiac Arrest\n\nJourney drummer Deen Castronovo died at 62 after a sudden cardiac arrest during a private Arizona event, his sister said he was feeling well just before.\n\nRead the full story: https://gossiphubofficial.blogspot.com/2026/12/journey-drummer-deen-castronovo-dies-at.html\n\n#GossipHub #EntertainmentNews #Journey #Music #SuddenDeath #Health",
+      "tags": [
+        "shorts",
+        "gossiphub",
+        "entertainment",
+        "celebrity"
+      ],
+      "source_headline": "Drummer Deen Castronovo Dead: What Triggered the Sudden Heart Attack? #Shorts",
+      "source_url": "",
+      "voice": "",
+      "hook_style": "",
+      "topic_keywords": [],
+      "duration_sec": 0.0,
+      "quality_score": 0,
+      "script_preview": "",
+      "published_at": "2026-12-16T17:44:43+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
