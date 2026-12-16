@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-16T17:44:43+00:00",
+  "last_updated_utc": "2026-12-16T20:55:44+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -7457,6 +7457,51 @@
       "quality_score": 0,
       "script_preview": "",
       "published_at": "2026-12-16T17:44:43+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "SvLIwJrdxa8",
+      "format": "long",
+      "title": "Untouchable Comedy Calls Out Nneoma Ukpabi: The Wedding Shock Revealed!",
+      "description": "Dive into the explosive clash between Untouchable Comedy and actress Nneoma Ukpabi after a viral wedding video sparks outrage. Watch how the comedian responds, the public splits, and why this story is trending worldwide. #Comedy #ViralVideo #WeddingDrama #NneomaUkpabi\n\nWatch next: https://www.youtube.com/watch?v=25_wd47L1Mc\n\nSource: https://www.legit.ng/entertainment/celebrities/1746983-untouchable-comedy-breaks-silence-viral-video-actress-nneoma-ukpabi-wedding/",
+      "tags": [
+        "UntouchableComedy",
+        "NneomaUkpabi",
+        "WeddingViral",
+        "CelebrityDrama",
+        "ComedyResponse",
+        "ViralVideo",
+        "SocialMediaBuzz",
+        "EntertainmentNews"
+      ],
+      "source_headline": "Untouchable Comedy Breaks Silence Over Viral Video of Actress Nneoma Ukpabi at His Wedding",
+      "source_url": "https://www.legit.ng/entertainment/celebrities/1746983-untouchable-comedy-breaks-silence-viral-video-actress-nneoma-ukpabi-wedding/",
+      "voice": "en-US-JennyNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "comedy",
+        "viral video",
+        "wedding drama",
+        "nneoma ukpabi"
+      ],
+      "duration_sec": 0.0,
+      "quality_score": 100,
+      "script_preview": "Just when you thought wedding videos were all smiles, a viral clip of actress Nneoma Ukpabi at Untouchable Comedy's own wedding turned the internet upside down. This isn't just a celebrity cameo it's a full-blown social media firestorm that everyone is talking about. Why is it suddenly the hottest topic? Let's find out. | The clip shows Nneoma laughing, then abruptly pointing at the groom and his ",
+      "published_at": "2026-12-16T20:55:44+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
