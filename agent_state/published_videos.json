@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-16T08:55:50+00:00",
+  "last_updated_utc": "2026-12-16T09:33:09+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -7294,6 +7294,51 @@
       "quality_score": 100,
       "script_preview": "The winner of The Voice 2026 just walked out of the airport no one saw it coming. | It was a dramatic finale where the coach s last minute decision flipped the whole show, leaving fans in shock. | The champion, a rising star with a voice that could melt steel, surprised everyone by choosing a duet that broke every chart record.",
       "published_at": "2026-12-16T08:55:50+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "su6Wt8JaOF0",
+      "format": "long",
+      "title": "Why Kathy Hilton Wasn't Upset When Nanny Ordered a $54 Lobster Salad!",
+      "description": "When a $54 lobster salad sparks a family drama at The Ivy, Kathy Hilton keeps her cool. Find out why this moment is the latest headline in Hollywood gossip. #Hollywood #CelebrityNews #GossipHub\n\nWatch next: https://www.youtube.com/watch?v=25_wd47L1Mc\n\nSource: https://www.eonline.com/news/1438826/nicky-hiltons-mom-kathy-hilton-not-upset-at-nanny-ordering-lobster-salad",
+      "tags": [
+        "KathyHilton",
+        "NickyHilton",
+        "TheIvy",
+        "LobsterSalad",
+        "HollywoodDrama",
+        "FamilySecrets",
+        "CelebrityNews",
+        "E!News"
+      ],
+      "source_headline": "Kathy Hilton Reveals What Really Happened After Nicky Hilton’s Ex-Nanny Ordered Lobster Salad - E! News",
+      "source_url": "https://www.eonline.com/news/1438826/nicky-hiltons-mom-kathy-hilton-not-upset-at-nanny-ordering-lobster-salad",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "kathy hilton",
+        "nicky hilton",
+        "the ivy",
+        "lobster salad"
+      ],
+      "duration_sec": 0.0,
+      "quality_score": 100,
+      "script_preview": "When a $54 lobster salad turns into a family scandal, you ll never believe who was behind the order. | The Ivy, LA s upscale hotspot, hosted the Hilton clan for a brunch that turned into a headline. A former nanny, once trusted by the family, placed the order. | Kathy Hilton, known for her no-nonsense style, surprised everyone by saying she wasn t upset. She even laughed, saying the nanny s taste ",
+      "published_at": "2026-12-16T09:33:09+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
