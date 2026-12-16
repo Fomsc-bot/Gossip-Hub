@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-16T22:32:25+00:00",
+  "last_updated_utc": "2026-12-16T22:48:09+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -7681,6 +7681,42 @@
       "quality_score": 100,
       "script_preview": "Kelly Clarkson just revealed a secret way she keeps her kids from drowning in grief after their dad's death. | She says the key is turning the pain into a shared ritual, singing their dad's favorite songs and writing letters he would have loved. | The two boys, River and Remington, now keep a candle lit every night, a tiny tribute that turns mourning into memory.",
       "published_at": "2026-12-16T22:32:25+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "f07G_7w5et8",
+      "format": "short",
+      "title": "Carey Hart’s $250M Divorce Shock: What’s Really at Stake? #Shorts #Shorts",
+      "description": "Pink files for an uncontested divorce from Carey Hart, Page Six reports. The move raises questions over a $250 million fortune and future asset division.\n\nCarey Hart Files Uncontested Divorce Amid $250M Fortune Stakes\n\nPink files for an uncontested divorce from Carey Hart, Page Six reports. The move raises questions over a $250 million fortune and future asset division.\n\nRead the full story: https://gossiphubofficial.blogspot.com/2026/12/carey-hart-files-uncontested-divorce.html\n\n#GossipHub #EntertainmentNews #Divorce #Celebrity #Pink #CareyHart",
+      "tags": [
+        "shorts",
+        "gossiphub",
+        "entertainment",
+        "celebrity"
+      ],
+      "source_headline": "Carey Hart’s $250M Divorce Shock: What’s Really at Stake? #Shorts",
+      "source_url": "",
+      "voice": "",
+      "hook_style": "",
+      "topic_keywords": [],
+      "duration_sec": 0.0,
+      "quality_score": 0,
+      "script_preview": "",
+      "published_at": "2026-12-16T22:48:09+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
