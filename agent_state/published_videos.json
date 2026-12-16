@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-16T12:39:19+00:00",
+  "last_updated_utc": "2026-12-16T13:42:50+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -7385,6 +7385,42 @@
       "quality_score": 100,
       "script_preview": "Marvel just dropped a tribute video to Patrick Stewart before the Avengers: Doomsday premiere. | The clip features Stewart's iconic lines from 'Star Trek' and a heartfelt montage of his career, reminding fans of his impact on sci fi. | And just when you think the tribute is all heart, Marvel drops a secret hint that Doomsday might feature a surprise cameo.",
       "published_at": "2026-12-16T12:39:19+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "ijNnebI2bG8",
+      "format": "short",
+      "title": "Stylist Gone Wrong? Korean Idol's Outfit Sparks Outrage #Shorts #Shorts",
+      "description": "A Big 4 idol’s controversial outfit has prompted criticism of her agency’s stylist, prompting discussions on creative control and public perception in K‑pop.\n\nKorean Idol’s Styling Sparks Criticism of Group’s Stylist\n\nA Big 4 idol’s controversial outfit has prompted criticism of her agency’s stylist, prompting discussions on creative control and public perception in K‑pop.\n\nRead the full story: https://gossiphubofficial.blogspot.com/2026/12/korean-idols-styling-sparks-criticism.html\n\n#GossipHub #EntertainmentNews #KPop #Idol #StylingControversy #BIG4",
+      "tags": [
+        "shorts",
+        "gossiphub",
+        "entertainment",
+        "celebrity"
+      ],
+      "source_headline": "Stylist Gone Wrong? Korean Idol's Outfit Sparks Outrage #Shorts",
+      "source_url": "",
+      "voice": "",
+      "hook_style": "",
+      "topic_keywords": [],
+      "duration_sec": 0.0,
+      "quality_score": 0,
+      "script_preview": "",
+      "published_at": "2026-12-16T13:42:50+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
