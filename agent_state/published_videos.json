@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-16T02:48:09+00:00",
+  "last_updated_utc": "2026-12-16T05:46:10+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -6986,6 +6986,51 @@
       "quality_score": 0,
       "script_preview": "",
       "published_at": "2026-12-16T02:48:09+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "og4Ud11TYrM",
+      "format": "long",
+      "title": "The 2004 Super Bowl Leak: Justin Timberlake’s Shocking New Take",
+      "description": "Justin Timberlake reveals how he’d handle the 2004 Super Bowl mishap differently, sharing fresh insights on Keke Palmer’s podcast. Watch as the pop‑culture legend reflects on a moment that reshaped live TV and his own legacy. #JustinTimberlake #JanetJackson #SuperBowl2004\n\nWatch next: https://www.youtube.com/watch?v=25_wd47L1Mc\n\nSource: https://www.usatoday.com/story/entertainment/music/2026/12/15/justin-timberlake-janet-jackson-super-bowl-controversy-keke-palmer-podcast/93244344007/",
+      "tags": [
+        "JustinTimberlake",
+        "JanetJackson",
+        "SuperBowl2004",
+        "KekePalmerPodcast",
+        "CelebrityControversy",
+        "MediaCensorship",
+        "PopCulture",
+        "Redemption"
+      ],
+      "source_headline": "Justin Timberlake reflects on Janet Jackson Super Bowl controversy",
+      "source_url": "https://www.usatoday.com/story/entertainment/music/2026/12/15/justin-timberlake-janet-jackson-super-bowl-controversy-keke-palmer-podcast/93244344007/",
+      "voice": "en-US-JennyNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "justin timberlake",
+        "janet jackson",
+        "super bowl",
+        "keke palmer"
+      ],
+      "duration_sec": 0.0,
+      "quality_score": 100,
+      "script_preview": "Remember the 2004 Super Bowl? The 'wardrobe malfunction' still sparks debate. Today, Justin Timberlake opens up about that night why it matters now, and what it says about fame, regret, and the media circus. This isn t just nostalgia; it s a mirror on how we judge celebrity mistakes. | Back in February 2004, Janet Jackson s live broadcast was cut short when a stray piece of fabric tore from Timber",
+      "published_at": "2026-12-16T05:46:10+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
