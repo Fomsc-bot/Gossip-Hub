@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-15T22:01:40+00:00",
+  "last_updated_utc": "2026-12-16T02:48:09+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -6950,6 +6950,42 @@
       "quality_score": 0,
       "script_preview": "",
       "published_at": "2026-12-15T22:01:40+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "1hn9U8qMf3o",
+      "format": "short",
+      "title": "Azealia Banks Show Canceled After Shock Chef Rant #Shorts #Shorts",
+      "description": "Azealia Banks’ remarks about a murdered chef triggered widespread criticism, prompting her show’s cancellation and city officials urging action.\n\nAzealia Banks Show Canceled Over Racist Remarks About Chef\n\nAzealia Banks’ remarks about a murdered chef triggered widespread criticism, prompting her show’s cancellation and city officials urging action.\n\nRead the full story: https://gossiphubofficial.blogspot.com/2026/12/azealia-banks-show-canceled-over-racist.html\n\n#GossipHub #EntertainmentNews #Entertainment #Racism #PublicAccountability #MusicIndustry",
+      "tags": [
+        "shorts",
+        "gossiphub",
+        "entertainment",
+        "celebrity"
+      ],
+      "source_headline": "Azealia Banks Show Canceled After Shock Chef Rant #Shorts",
+      "source_url": "",
+      "voice": "",
+      "hook_style": "",
+      "topic_keywords": [],
+      "duration_sec": 0.0,
+      "quality_score": 0,
+      "script_preview": "",
+      "published_at": "2026-12-16T02:48:09+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
