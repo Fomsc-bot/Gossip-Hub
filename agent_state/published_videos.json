@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-16T08:32:57+00:00",
+  "last_updated_utc": "2026-12-16T08:55:50+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -7259,6 +7259,51 @@
         "checked_at": "2026-12-16T08:32:44+00:00"
       },
       "performance_tier": "STEADY",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "m-mFP0f77D4",
+      "format": "short",
+      "title": "Who Took Home the Voice 2026 Crown? Shocking Reveal #Shorts",
+      "description": "Find out who won The Voice 2026 in this explosive reveal! The unexpected finale left fans stunned. #TheVoice2026 #WinnerSpoiler #MusicReality #Shorts\n\nWatch next: https://www.youtube.com/watch?v=25_wd47L1Mc\n\nSource: https://www.imdb.com/news/ni66154698/",
+      "tags": [
+        "The Voice",
+        "The Voice 2026",
+        "Winner",
+        "Reality TV",
+        "Surprise",
+        "Music",
+        "Shorts",
+        "Spoiler"
+      ],
+      "source_headline": "Who Won ‘The Voice’ 2026? Season 30 Winner Spoilers Revealed for NBC Show! - IMDb",
+      "source_url": "https://www.imdb.com/news/ni66154698/",
+      "voice": "en-US-AriaNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "the voice",
+        "winner",
+        "airport",
+        "surprise"
+      ],
+      "duration_sec": 27.62,
+      "quality_score": 100,
+      "script_preview": "The winner of The Voice 2026 just walked out of the airport no one saw it coming. | It was a dramatic finale where the coach s last minute decision flipped the whole show, leaving fans in shock. | The champion, a rising star with a voice that could melt steel, surprised everyone by choosing a duet that broke every chart record.",
+      "published_at": "2026-12-16T08:55:50+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
       "metadata_revisions": 0,
       "last_optimized_at": "",
       "engagement_comment_posted": false,
