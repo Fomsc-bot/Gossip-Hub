@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-16T09:33:09+00:00",
+  "last_updated_utc": "2026-12-16T12:39:19+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -7339,6 +7339,52 @@
       "quality_score": 100,
       "script_preview": "When a $54 lobster salad turns into a family scandal, you ll never believe who was behind the order. | The Ivy, LA s upscale hotspot, hosted the Hilton clan for a brunch that turned into a headline. A former nanny, once trusted by the family, placed the order. | Kathy Hilton, known for her no-nonsense style, surprised everyone by saying she wasn t upset. She even laughed, saying the nanny s taste ",
       "published_at": "2026-12-16T09:33:09+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "y_qMksE2WzQ",
+      "format": "short",
+      "title": "Marvel Honors Patrick Stewart—And A Surprise in Avengers: Doomsday #Shorts",
+      "description": "Marvel pays heartfelt tribute to the late Patrick Stewart ahead of the highly anticipated Avengers: Doomsday release. Watch the emotional montage and uncover the surprise hint that could change the film's fate. #PatrickStewart #Marvel #AvengersDoomsday #Tribute #Shorts\n\nWatch next: https://www.youtube.com/watch?v=25_wd47L1Mc\n\nSource: http://deadline.com/2026/12/marvel-tribute-patrick-stewart-avengers-doomsday-movie-release-1237250439/",
+      "tags": [
+        "Patrick Stewart",
+        "Marvel",
+        "Avengers Doomsday",
+        "tribute",
+        "Star Trek",
+        "movie release",
+        "shorts",
+        "celebrity tribute"
+      ],
+      "source_headline": "Marvel Pays Tribute To Patrick Stewart Ahead Of ‘Avengers: Doomsday’ Movie Release - Deadline",
+      "source_url": "http://deadline.com/2026/12/marvel-tribute-patrick-stewart-avengers-doomsday-movie-release-1237250439/",
+      "voice": "en-US-AriaNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "patrick stewart",
+        "marvel",
+        "avengers doomsday",
+        "tribute",
+        "star trek"
+      ],
+      "duration_sec": 29.42,
+      "quality_score": 100,
+      "script_preview": "Marvel just dropped a tribute video to Patrick Stewart before the Avengers: Doomsday premiere. | The clip features Stewart's iconic lines from 'Star Trek' and a heartfelt montage of his career, reminding fans of his impact on sci fi. | And just when you think the tribute is all heart, Marvel drops a secret hint that Doomsday might feature a surprise cameo.",
+      "published_at": "2026-12-16T12:39:19+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
