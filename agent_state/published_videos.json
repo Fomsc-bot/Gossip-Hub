@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-16T21:20:51+00:00",
+  "last_updated_utc": "2026-12-16T22:32:25+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -7636,6 +7636,51 @@
       "quality_score": 100,
       "script_preview": "What if Prince Harry is still dreaming of a throne while Meghan Markle plans to ditch the palace? | Insiders say the Duke of Sussex is quietly working to rebuild ties with King Charles, hoping to carve out a new role for himself within the monarchy. | Meanwhile, Meghan is pushing their focus toward independent projects and reaching a broader audience, signaling a potential split from royal expecta",
       "published_at": "2026-12-16T21:20:51+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "MjsQaLFXSqg",
+      "format": "short",
+      "title": "Kelly Clarkson's Shocking Grief Hack for Her Kids #Shorts",
+      "description": "Kelly Clarkson shares the heart‑wrenching secret she uses to help her kids River and Remington cope after their dad Brandon Blackstock's passing. Learn how turning grief into ritual can heal even the toughest wounds. #KellyClarkson #GriefSupport #CelebrityNews\n\nWatch next: https://www.youtube.com/watch?v=25_wd47L1Mc\n\nSource: https://www.eonline.com/news/1438845/kelly-clarkson-details-her-kids-grief-after-brandon-blackstocks-death",
+      "tags": [
+        "KellyClarkson",
+        "GriefSupport",
+        "Parenting",
+        "CelebrityKids",
+        "HeartWrenching",
+        "FamilyHealing",
+        "E!News",
+        "Shorts"
+      ],
+      "source_headline": "How Kelly Clarkson Helped Her Kids Navigate \"Powerful\" Grief After Brandon Blackstock's Death - E! News",
+      "source_url": "https://www.eonline.com/news/1438845/kelly-clarkson-details-her-kids-grief-after-brandon-blackstocks-death",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "shock_reveal",
+      "topic_keywords": [
+        "kelly clarkson",
+        "brandon blackstock",
+        "grief",
+        "parenting"
+      ],
+      "duration_sec": 36.17,
+      "quality_score": 100,
+      "script_preview": "Kelly Clarkson just revealed a secret way she keeps her kids from drowning in grief after their dad's death. | She says the key is turning the pain into a shared ritual, singing their dad's favorite songs and writing letters he would have loved. | The two boys, River and Remington, now keep a candle lit every night, a tiny tribute that turns mourning into memory.",
+      "published_at": "2026-12-16T22:32:25+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
