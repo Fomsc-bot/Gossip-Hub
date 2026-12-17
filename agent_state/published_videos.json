@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-17T22:03:59+00:00",
+  "last_updated_utc": "2026-12-17T22:43:15+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -8363,6 +8363,52 @@
         "2026-12-17T22:03:55+00:00: optimized metadata -> Lobster Salad Gone Viral: Babysitter Wins $10,000 Holiday Bonus",
         "2026-12-17T22:03:57+00:00: updated custom thumbnail"
       ]
+    },
+    {
+      "video_id": "Td_6acDxdBE",
+      "format": "short",
+      "title": "Meghan Markle’s Secret TV Mentors? #Shorts",
+      "description": "Meghan Markle is allegedly being mentored by TV legends Ellen DeGeneres and Oprah Winfrey as she eyes a bigger hosting role, potentially reshaping her future and the entertainment landscape. #MeghanMarkle #EllenDeGeneres #OprahWinfrey #CelebrityNews #TVHosting\n\nWatch next: https://www.youtube.com/watch?v=25_wd47L1Mc\n\nSource: https://www.yahoo.com/entertainment/celebrity/articles/meghan-markle-very-privileged-position-103714285.html",
+      "tags": [
+        "shorts",
+        "MeghanMarkle",
+        "EllenDeGeneres",
+        "OprahWinfrey",
+        "CelebrityNews",
+        "TVHosting",
+        "RoyalFamily",
+        "Entertainment",
+        "BehindTheScenes"
+      ],
+      "source_headline": "Meghan Markle in ‘Very Privileged Position’ Thanks to 2 Stars - Source",
+      "source_url": "https://www.yahoo.com/entertainment/celebrity/articles/meghan-markle-very-privileged-position-103714285.html",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "meghan markle",
+        "ellen degeneres",
+        "oprah winfrey",
+        "tv hosting"
+      ],
+      "duration_sec": 23.61,
+      "quality_score": 100,
+      "script_preview": "Did Meghan Markle just get a secret power up from two TV giants? | Rumor has it Ellen DeGeneres and Oprah Winfrey are her mentors, offering insider tips for a bigger hosting gig. | If she lands a prime time slot, it could redefine her post royal career and shake up the network lineup.",
+      "published_at": "2026-12-17T22:43:15+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
     }
   ]
 }
