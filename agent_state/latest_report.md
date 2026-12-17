@@ -1,16 +1,16 @@
 # Gossip Hub Autonomous Performance & Growth Report
-- **Run UTC**: `2026-12-17T13:02:02+00:00`
+- **Run UTC**: `2026-12-17T22:03:59+00:00`
 - **Dry Run**: `False`
-- **Tracked Videos**: `167` | **Median Views**: `59` | **Median Views/hr**: `0.62`
+- **Tracked Videos**: `174` | **Median Views**: `57` | **Median Views/hr**: `0.54`
 - **Top Video**: `25_wd47L1Mc` — Prince Harry And Meghan Kids' American Accents Revealed #Shorts #Shorts
 
 ## Actions Taken
-- `post_engagement_comment` (`tR-O0TAzPkI`): completed
-- `post_engagement_comment` (`VQnfikUhCRk`): completed
-- `optimize_video_metadata` (`hXgmb8TvEj0`): Prince Harry's Christmas Card Reveals Archie & Lilibet—Royal Surprise
-- `generate_and_set_thumbnail` (`hXgmb8TvEj0`): completed
-- `optimize_video_metadata` (`KMkzHvN-klU`): Will Supreme Court Seal Crichton's Legacy for Warner Bros? #Shorts
-- `optimize_video_metadata` (`GvjdraQ9Z8o`): Furnace Town Exposed: Port Talbot's Hidden Drama #Shorts
+- `post_engagement_comment` (`VRMNfzTPlXw`): completed
+- `post_engagement_comment` (`k20WAzB5Qj4`): completed
+- `optimize_video_metadata` (`nAKA-xJp0FY`): Nicky Hilton’s Lobster Salad & the Babysitter Bonus Surprise #Shorts
+- `optimize_video_metadata` (`WOZ1Gk2XgDc`): Lobster Salad Gone Viral: Babysitter Wins $10,000 Holiday Bonus
+- `generate_and_set_thumbnail` (`WOZ1Gk2XgDc`): completed
+- `optimize_video_metadata` (`tR-O0TAzPkI`): Christina Applegate’s Daily Pain: Medical Mystery Revealed #Shorts
 - `update_viral_strategy` (`CHANNEL`): Updated voice performance across 5 voice(s)
 - `update_viral_strategy` (`CHANNEL`): Top keywords updated: warner bros, michael crichton, california supreme court, ip lawsuit, sean duffy
 - `update_viral_strategy` (`CHANNEL`): Queued follow-up for viral breakout oqFVgLPDeGE
@@ -35,31 +35,32 @@
 - `update_viral_strategy` (`CHANNEL`): Queued follow-up for viral breakout XNJNU0_ofsI
 - `update_viral_strategy` (`CHANNEL`): Queued follow-up for viral breakout BmgyP695ekU
 - `update_viral_strategy` (`CHANNEL`): Queued follow-up for viral breakout 25_wd47L1Mc
-- `update_viral_strategy` (`CHANNEL`): Queued follow-up for viral breakout v5qcgbtXts0
-- `update_viral_strategy` (`CHANNEL`): Queued follow-up for viral breakout 14g_vEco2Uk
-- `update_viral_strategy` (`CHANNEL`): Queued follow-up for viral breakout PBGrS6xsXUo
-- `update_viral_strategy` (`CHANNEL`): Queued follow-up for viral breakout Hs_z-lKZD_o
-- `update_viral_strategy` (`CHANNEL`): Queued follow-up for viral breakout kfml6FHW9Cc
-- `update_viral_strategy` (`CHANNEL`): Queued follow-up for viral breakout vueaPuNrhIo
-- `update_viral_strategy` (`CHANNEL`): Queued follow-up for viral breakout PMkfVGaLgCg
-- `update_viral_strategy` (`CHANNEL`): Queued follow-up for viral breakout Ben8tNirNHU
-- `update_viral_strategy` (`CHANNEL`): Queued follow-up for viral breakout S2oaz0Ar40A
-- `update_viral_strategy` (`CHANNEL`): Queued follow-up for viral breakout iGrny9dkcuA
-- `update_viral_strategy` (`CHANNEL`): Queued follow-up for viral breakout kJSDdsMnIsI
-- `update_viral_strategy` (`CHANNEL`): Queued follow-up for viral breakout nIqBfs7jwek
-- `update_viral_strategy` (`CHANNEL`): Queued follow-up for viral breakout y_qMksE2WzQ
-- `update_viral_strategy` (`CHANNEL`): Queued follow-up for viral breakout ijNnebI2bG8
-- `update_viral_strategy` (`CHANNEL`): Queued follow-up for viral breakout VQnfikUhCRk
-- `trigger_growth_workflow` (`v5qcgbtXts0`): Dispatched run_long.yml on main
+- `update_viral_strategy` (`CHANNEL`): Queued follow-up for viral breakout aWuQaZ5mRaU
+- `update_viral_strategy` (`CHANNEL`): Queued follow-up for viral breakout f0vpn-PjKo8
+- `update_viral_strategy` (`CHANNEL`): Queued follow-up for viral breakout rC2klmnALhA
+- `update_viral_strategy` (`CHANNEL`): Queued follow-up for viral breakout Q0NB-94nyIA
+- `update_viral_strategy` (`CHANNEL`): Queued follow-up for viral breakout fUVf0WlncbI
+- `update_viral_strategy` (`CHANNEL`): Queued follow-up for viral breakout Ss489H25_JM
+- `update_viral_strategy` (`CHANNEL`): Queued follow-up for viral breakout tJQc7ATUgkg
+- `update_viral_strategy` (`CHANNEL`): Queued follow-up for viral breakout Xpyq_Xwq88w
+- `update_viral_strategy` (`CHANNEL`): Queued follow-up for viral breakout PVX0_L4f2Uk
+- `update_viral_strategy` (`CHANNEL`): Queued follow-up for viral breakout K9UK8VRQnCI
+- `update_viral_strategy` (`CHANNEL`): Queued follow-up for viral breakout EUZDaAPY8r0
+- `update_viral_strategy` (`CHANNEL`): Queued follow-up for viral breakout xT25H6weTxA
+- `update_viral_strategy` (`CHANNEL`): Queued follow-up for viral breakout YnUXAkSZEKs
+- `update_viral_strategy` (`CHANNEL`): Queued follow-up for viral breakout MjsQaLFXSqg
+- `update_viral_strategy` (`CHANNEL`): Queued follow-up for viral breakout 4fuh75ySGAo
+- `update_viral_strategy` (`CHANNEL`): Queued follow-up for viral breakout k20WAzB5Qj4
+- `update_viral_strategy` (`CHANNEL`): Queued follow-up for viral breakout XOkBT0P_PjI
 
 ## Recent Video Snapshots
-- `tR-O0TAzPkI` [STEADY] **Why Christina Applegate’s Daily Pain is a Medical Mystery #Shorts #Sho** — 0 views, 0 likes, 0 comments (0.0 v/h)
-- `VQnfikUhCRk` [VIRAL_BREAKOUT] **Royal Christmas Surprise: Meghan & Harry’s Cozy Holiday Card #Shorts** — 86 views, 1 likes, 0 comments (15.65 v/h)
-- `hXgmb8TvEj0` [STALLED_NEW] **Prince Harry's Christmas Card Reveals Archie & Lilibet—Royal Surprise** — 10 views, 1 likes, 1 comments (0.9 v/h)
-- `4fuh75ySGAo` [VIRAL_BREAKOUT] **Sussexes Hit: 'Box‑Office Poison' Label Sparks Memoir Fallout #Shorts** — 344 views, 6 likes, 1 comments (28.13 v/h)
-- `f07G_7w5et8` [STALLED_NEW] **Carey Hart's $250M Divorce: Who Wins the Fortune? #Shorts** — 5 views, 0 likes, 0 comments (0.35 v/h)
-- `MjsQaLFXSqg` [VIRAL_BREAKOUT] **Kelly Clarkson's Shocking Grief Hack for Her Kids #Shorts** — 562 views, 4 likes, 0 comments (38.8 v/h)
-- `YnUXAkSZEKs` [VIRAL_BREAKOUT] **Is Harry Clinging to the Crown? Meghan Wants a New Path #Shorts** — 514 views, 5 likes, 1 comments (32.79 v/h)
-- `-TSSJIeIAdI` [STALLED_NEW] **Everly’s Secret Persuasion: How She Got Channing Tatum to Join Avenger** — 1 views, 0 likes, 0 comments (0.06 v/h)
-- `SvLIwJrdxa8` [STALLED_NEW] **Untouchable Comedy vs Nneoma Ukpabi: Wedding Video Fallout Explained** — 14 views, 0 likes, 1 comments (0.87 v/h)
-- `vOvgwFn_5zQ` [OUTPERFORMING] **Drummer Deen Castronovo Dead: What Triggered the Sudden Heart Attack? ** — 154 views, 1 likes, 1 comments (7.99 v/h)
+- `VRMNfzTPlXw` [STEADY] **Original South Park Title Back! Season 30 Announced #Shorts #Shorts** — 0 views, 0 likes, 0 comments (0.0 v/h)
+- `k20WAzB5Qj4` [VIRAL_BREAKOUT] **Sussexes Excluded: King Charles' Secret Christmas Lunch #Shorts** — 123 views, 2 likes, 0 comments (48.89 v/h)
+- `XOkBT0P_PjI` [VIRAL_BREAKOUT] **Did Taylor Swift Just Redefine Celebrity Style? #Shorts #Shorts** — 77 views, 1 likes, 0 comments (19.4 v/h)
+- `k8ldhLqanPk` [STEADY] **Royal Christmas Showdown? William & Kate Refuse to Attend #Shorts** — 17 views, 1 likes, 0 comments (4.22 v/h)
+- `yADNbGegLiM` [STEADY] **Prince William, Kate Middleton lead royals attending King Charles — Th** — 8 views, 0 likes, 0 comments (1.85 v/h)
+- `nAKA-xJp0FY` [STALLED_NEW] **Nicky Hilton’s Lobster Salad & the Babysitter Bonus Surprise #Shorts** — 0 views, 0 likes, 0 comments (0.0 v/h)
+- `WOZ1Gk2XgDc` [STALLED_NEW] **Lobster Salad Gone Viral: Babysitter Wins $10,000 Holiday Bonus** — 1 views, 0 likes, 0 comments (0.11 v/h)
+- `tR-O0TAzPkI` [STALLED_NEW] **Christina Applegate’s Daily Pain: Medical Mystery Revealed #Shorts** — 0 views, 0 likes, 1 comments (0.0 v/h)
+- `VQnfikUhCRk` [VIRAL_BREAKOUT] **Royal Christmas Surprise: Meghan & Harry’s Cozy Holiday Card #Shorts** — 266 views, 4 likes, 1 comments (18.31 v/h)
+- `hXgmb8TvEj0` [STALLED_NEW] **Prince Harry's Christmas Card Reveals Archie & Lilibet—Royal Surprise** — 15 views, 1 likes, 1 comments (0.74 v/h)
