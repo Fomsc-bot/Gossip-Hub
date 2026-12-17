@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-17T00:47:37+00:00",
+  "last_updated_utc": "2026-12-17T01:52:52+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -7763,6 +7763,51 @@
       "quality_score": 100,
       "script_preview": "You won't believe why the Sussexes are now being called 'box office poison'. | A top U.S. royal analyst slammed the couple, calling them desperate after their latest memoir in a recent interview. | He warned the book could fracture the royal family and leave fans disillusioned before the book's release.",
       "published_at": "2026-12-17T00:47:37+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "hXgmb8TvEj0",
+      "format": "long",
+      "title": "Prince Harry's Christmas Card Reveals Archie & Lilibet—A Royal Surprise",
+      "description": "Prince Harry and Meghan unveil a rare family Christmas card that pulls back the curtain on the future of the Sussex line. See the adorable Archie's first public photo and Lilibet's bright smile. #RoyalFamily #Sussex #PrinceArchie #PrincessLilibet\n\nWatch next: https://www.youtube.com/watch?v=25_wd47L1Mc\n\nSource: https://www.usatoday.com/story/entertainment/royals/2026/12/15/prince-harry-meghan-family-christmas-card-prince-archie-princess-lilibet/93245011007/",
+      "tags": [
+        "royal family",
+        "sussex card",
+        "archie",
+        "lilibet",
+        "royalty",
+        "family secrets",
+        "holidays",
+        "british monarchy"
+      ],
+      "source_headline": "Prince Harry and Meghan's Christmas card gives rare glimpse of Prince Archie, Princess Lilibet - USA Today",
+      "source_url": "https://www.usatoday.com/story/entertainment/royals/2026/12/15/prince-harry-meghan-family-christmas-card-prince-archie-princess-lilibet/93245011007/",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "royals",
+        "sussex",
+        "archie",
+        "lilibet"
+      ],
+      "duration_sec": 0.0,
+      "quality_score": 100,
+      "script_preview": "Imagine a secret family snapshot that could rewrite the royal narrative today, Prince Harry and Meghan released a Christmas card that does just that, putting their young heirs front and center. The world watches as the Sussex family steps into the spotlight. | The card, shared on the royal family's official channels, shows a warm, snowy backdrop and the two little princes smiling with joy. It s th",
+      "published_at": "2026-12-17T01:52:52+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
