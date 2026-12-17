@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-16T22:48:09+00:00",
+  "last_updated_utc": "2026-12-17T00:47:37+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -7717,6 +7717,52 @@
       "quality_score": 0,
       "script_preview": "",
       "published_at": "2026-12-16T22:48:09+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "4fuh75ySGAo",
+      "format": "short",
+      "title": "Sussexes Hit: 'Box‑Office Poison' Label Sparks Memoir Fallout #Shorts",
+      "description": "The Sussexes face a new label of 'box‑office poison' as a top U.S. royal analyst slams their latest memoir. Will the book backfire and split the royal family? Watch now to find out and share your thoughts! #RoyalDrama #MeghanMarkle #PrinceHarry\n\nWatch next: https://www.youtube.com/watch?v=25_wd47L1Mc\n\nSource: https://www.yahoo.com/entertainment/celebrity/royals/articles/meghan-markle-prince-harry-branded-123548085.html",
+      "tags": [
+        "shorts",
+        "MeghanMarkle",
+        "PrinceHarry",
+        "RoyalDrama",
+        "BoxOfficePoison",
+        "Memoir",
+        "RoyalFamily",
+        "CelebrityNews",
+        "RoyalRumors"
+      ],
+      "source_headline": "Meghan Markle & Prince Harry Branded ‘Box-Office Poison’ Amid Memoir Drama - Report",
+      "source_url": "https://www.yahoo.com/entertainment/celebrity/royals/articles/meghan-markle-prince-harry-branded-123548085.html",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "shock_reveal",
+      "topic_keywords": [
+        "royal",
+        "memoir",
+        "box-office",
+        "sussexes"
+      ],
+      "duration_sec": 24.06,
+      "quality_score": 100,
+      "script_preview": "You won't believe why the Sussexes are now being called 'box office poison'. | A top U.S. royal analyst slammed the couple, calling them desperate after their latest memoir in a recent interview. | He warned the book could fracture the royal family and leave fans disillusioned before the book's release.",
+      "published_at": "2026-12-17T00:47:37+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
