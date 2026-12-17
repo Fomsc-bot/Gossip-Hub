@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-17T18:01:54+00:00",
+  "last_updated_utc": "2026-12-17T19:32:23+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -8137,6 +8137,52 @@
       "quality_score": 100,
       "script_preview": "Imagine the royal family turning into a battlefield over a Christmas invite. | Sources say Prince William and Kate would refuse to attend Sandringham if King Charles invites Harry and Meghan. Even Princess Anne might skip it. | If the Sussexes were invited, the palace could face a historic showdown. Will the King risk a family feud to keep the throne united?",
       "published_at": "2026-12-17T18:01:54+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "k20WAzB5Qj4",
+      "format": "short",
+      "title": "Sussexes Excluded: King Charles' Secret Christmas Lunch #Shorts",
+      "description": "The King’s Christmas lunch just turned into a royal drama—who was left out, and why? Rumors swirl that Meghan and Harry were snubbed at the Buckingham Palace table. Meanwhile, the Sussexes are heading to California to celebrate the holidays with Doria Ragland. #RoyalFamily #MeghanMarkle #PrinceHarry #BuckinghamPalace #ChristmasLunch #Shorts\n\nWatch next: https://www.youtube.com/watch?v=25_wd47L1Mc\n\nSource: https://www.yahoo.com/entertainment/celebrity/royals/articles/meghan-markle-prince-harry-shut-072856587.html",
+      "tags": [
+        "shorts",
+        "royal family",
+        "Meghan Markle",
+        "Prince Harry",
+        "Buckingham Palace",
+        "Christmas",
+        "Sussexes",
+        "California",
+        "royal news"
+      ],
+      "source_headline": "Meghan Markle & Prince Harry Shut Out of King Charles’ Christmas Lunch - Report",
+      "source_url": "https://www.yahoo.com/entertainment/celebrity/royals/articles/meghan-markle-prince-harry-shut-072856587.html",
+      "voice": "en-US-AriaNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "royal family",
+        "sussexes",
+        "buckingham palace",
+        "christmas lunch"
+      ],
+      "duration_sec": 30.4,
+      "quality_score": 100,
+      "script_preview": "The King s Christmas lunch just turned into a royal drama who was left out, and why? | Rumors swirl that Meghan and Harry were snubbed at the Buckingham Palace table, sparking a wave of speculation among fans. | Meanwhile, the palace buzzed with whispers of a quiet retreat, as the Sussexes are heading to California to celebrate the holidays with Doria Ragland.",
+      "published_at": "2026-12-17T19:32:23+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
