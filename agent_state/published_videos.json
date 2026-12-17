@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-17T17:43:52+00:00",
+  "last_updated_utc": "2026-12-17T18:01:54+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -8091,6 +8091,52 @@
       "quality_score": 90,
       "script_preview": "Everyone is talking about this right now, and for good reason. Today on Gossip Hub, we are breaking down why Prince William, Kate Middleton lead royals attending King Charles pre-Christmas lunch. | According to photos obtained by Page Six, the Prince and Princess of Wales were seen arriving at Buckingham Palace for the gathering on Wednesday. | Fans across social media immediately started connecti",
       "published_at": "2026-12-17T17:43:52+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "k8ldhLqanPk",
+      "format": "short",
+      "title": "Royal Christmas Showdown? William & Kate Refuse to Attend #Shorts",
+      "description": "Prince William and Kate Middleton might walk away from a royal Christmas dinner if the Sussexes are invited. This could spark a family feud in the palace. #RoyalDrama #PrinceWilliam #KateMiddleton #Sussexes #RoyalFamily\n\nWatch next: https://www.youtube.com/watch?v=25_wd47L1Mc\n\nSource: https://www.yahoo.com/entertainment/celebrity/royals/articles/prince-william-kate-middleton-boycott-055939372.html",
+      "tags": [
+        "shorts",
+        "royal family",
+        "Prince William",
+        "Kate Middleton",
+        "Prince Harry",
+        "Meghan Markle",
+        "Sandringham",
+        "Christmas",
+        "family feud"
+      ],
+      "source_headline": "Prince William & Kate Middleton Would Boycott Royal Christmas Over Sussexes Invite - Source",
+      "source_url": "https://www.yahoo.com/entertainment/celebrity/royals/articles/prince-william-kate-middleton-boycott-055939372.html",
+      "voice": "en-US-AriaNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "prince william",
+        "kate middleton",
+        "royal christmas",
+        "sussexes"
+      ],
+      "duration_sec": 30.57,
+      "quality_score": 100,
+      "script_preview": "Imagine the royal family turning into a battlefield over a Christmas invite. | Sources say Prince William and Kate would refuse to attend Sandringham if King Charles invites Harry and Meghan. Even Princess Anne might skip it. | If the Sussexes were invited, the palace could face a historic showdown. Will the King risk a family feud to keep the throne united?",
+      "published_at": "2026-12-17T18:01:54+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
