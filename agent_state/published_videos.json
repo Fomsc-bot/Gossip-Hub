@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-17T13:02:02+00:00",
+  "last_updated_utc": "2026-12-17T13:59:00+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -8020,6 +8020,42 @@
       "actions_taken": [
         "2026-12-17T13:01:48+00:00: posted engagement comment"
       ]
+    },
+    {
+      "video_id": "nAKA-xJp0FY",
+      "format": "short",
+      "title": "Nicky Hilton Lobster Salad Sparks Babysitters Bonus Boom #Shorts #Shorts",
+      "description": "Page Six reports a babysitter’s holiday bonus following the Nicky Hilton lobster salad saga, but the story offers no evidence of a direct connection.\n\nBabysitters Earn Bonuses Amid Nicky Hilton Lobster Salad Buzz\n\nPage Six reports a babysitter’s holiday bonus following the Nicky Hilton lobster salad saga, but the story offers no evidence of a direct connection.\n\nRead the full story: https://gossiphubofficial.blogspot.com/2026/12/babysitters-earn-bonuses-amid-nicky.html\n\n#GossipHub #EntertainmentNews #Entertainment #Celebrity #Babysitting #Holiday",
+      "tags": [
+        "shorts",
+        "gossiphub",
+        "entertainment",
+        "celebrity"
+      ],
+      "source_headline": "Nicky Hilton Lobster Salad Sparks Babysitters Bonus Boom #Shorts",
+      "source_url": "",
+      "voice": "",
+      "hook_style": "",
+      "topic_keywords": [],
+      "duration_sec": 0.0,
+      "quality_score": 0,
+      "script_preview": "",
+      "published_at": "2026-12-17T13:59:00+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
     }
   ]
 }
