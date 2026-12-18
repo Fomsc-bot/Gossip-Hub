@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-17T22:43:15+00:00",
+  "last_updated_utc": "2026-12-18T00:17:38+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -8394,6 +8394,51 @@
       "quality_score": 100,
       "script_preview": "Did Meghan Markle just get a secret power up from two TV giants? | Rumor has it Ellen DeGeneres and Oprah Winfrey are her mentors, offering insider tips for a bigger hosting gig. | If she lands a prime time slot, it could redefine her post royal career and shake up the network lineup.",
       "published_at": "2026-12-17T22:43:15+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "7x0mtNUbrPg",
+      "format": "long",
+      "title": "Joe Henley Reveals How He Beat Adam Levine – The Voice's Hidden Tactics",
+      "description": "Joe Henley admits his shock at winning The Voice and how coach Riley Green's secret strategy outmaneuvered Adam Levine. Find out the mind game behind the victory! #TheVoice #JoeHenley #RileyGreen #AdamLevine\n\nWatch next: https://www.youtube.com/watch?v=25_wd47L1Mc\n\nSource: https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/15/the-voice-winner-joe-henley-riley-green-interview/93252893007/",
+      "tags": [
+        "The Voice",
+        "Joe Henley",
+        "Riley Green",
+        "Adam Levine",
+        "Reality TV",
+        "Music Competition",
+        "Behind the Scenes",
+        "Winning Strategy"
+      ],
+      "source_headline": "The Voice' winner Joe Henley, Riley Green reveal secret to victory - USA Today",
+      "source_url": "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/15/the-voice-winner-joe-henley-riley-green-interview/93252893007/",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "the voice",
+        "joe henley",
+        "riley green",
+        "adam levine"
+      ],
+      "duration_sec": 0.0,
+      "quality_score": 100,
+      "script_preview": "What if the secret to winning The Voice was a hidden strategy that even the judges didn't know? Joe Henley's win and Riley Green's triumph over Adam Levine just blew the internet. | Joe Henley, a rookie with a raw voice, stunned the finale. He admits the finale left him still reeling he didn't expect the pressure to hit that hard, especially with Riley Green calling out Adam Levine in a post-show ",
+      "published_at": "2026-12-18T00:17:38+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
