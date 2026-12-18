@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-18T05:21:25+00:00",
+  "last_updated_utc": "2026-12-18T06:53:26+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -8473,6 +8473,54 @@
       "actions_taken": [
         "2026-12-18T05:21:15+00:00: posted engagement comment"
       ]
+    },
+    {
+      "video_id": "Bko9XijQ_iU",
+      "format": "short",
+      "title": "Sussexes Visit Royal Wedding Site, Skip King Charles #Shorts",
+      "description": "Meghan Markle and Prince Harry take their kids on a royal tour, but King Charles was nowhere to be seen. Find out why the king missed the action and what it could mean for the future of the monarchy. #royalnews #Sussexes #KingCharles\n\nWatch next: https://www.youtube.com/watch?v=25_wd47L1Mc\n\nSource: https://www.yahoo.com/entertainment/celebrity/royals/articles/meghan-markle-prince-harry-kids-184844754.html",
+      "tags": [
+        "shorts",
+        "royalfamily",
+        "princeharry",
+        "meghanmarkle",
+        "kingcharles",
+        "royaltour",
+        "sussexes",
+        "queenelizabeth",
+        "royalwedding"
+      ],
+      "source_headline": "Meghan Markle and Prince Harry Take Their Kids to Royal Wedding Venue and Queen Elizabeth’s Tomb but Don’t See King Charles",
+      "source_url": "https://www.yahoo.com/entertainment/celebrity/royals/articles/meghan-markle-prince-harry-kids-184844754.html",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "warner bros",
+        "michael crichton",
+        "california supreme court",
+        "ip lawsuit",
+        "sean duffy",
+        "magic radio"
+      ],
+      "duration_sec": 27.16,
+      "quality_score": 100,
+      "script_preview": "Imagine the Sussexes strolling through Westminster Abbey, but the King? He's nowhere to be seen. | Meghan and Harry brought their little ones to the royal wedding venue and even to Queen Elizabeth s tomb, but King Charles was busy at Windsor. | Why did Charles skip the whole scene? Rumors swirl was it a political move, a family rift, or just a scheduling clash?",
+      "published_at": "2026-12-18T06:53:26+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
     }
   ]
 }
