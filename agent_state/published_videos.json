@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-18T06:53:26+00:00",
+  "last_updated_utc": "2026-12-18T08:39:00+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -8506,6 +8506,42 @@
       "quality_score": 100,
       "script_preview": "Imagine the Sussexes strolling through Westminster Abbey, but the King? He's nowhere to be seen. | Meghan and Harry brought their little ones to the royal wedding venue and even to Queen Elizabeth s tomb, but King Charles was busy at Windsor. | Why did Charles skip the whole scene? Rumors swirl was it a political move, a family rift, or just a scheduling clash?",
       "published_at": "2026-12-18T06:53:26+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "2l4jJqOO73A",
+      "format": "short",
+      "title": "Jimmy Kimmel Live! Gets 5-Year Extension? #Shorts #Shorts",
+      "description": "ABC renews Jimmy Kimmel Live! through 2028, per MS Now. The move follows reported clashes with Trump, but details remain unclear.\n\nABC Extends Jimmy Kimmel Live! Through 2028, Says MS Now\n\nABC renews Jimmy Kimmel Live! through 2028, per MS Now. The move follows reported clashes with Trump, but details remain unclear.\n\nRead the full story: https://gossiphubofficial.blogspot.com/2026/12/abc-extends-jimmy-kimmel-live-through.html\n\n#GossipHub #EntertainmentNews #JimmyKimmel #LateNight #ABC #TVRenewal",
+      "tags": [
+        "shorts",
+        "gossiphub",
+        "entertainment",
+        "celebrity"
+      ],
+      "source_headline": "Jimmy Kimmel Live! Gets 5-Year Extension? #Shorts",
+      "source_url": "",
+      "voice": "",
+      "hook_style": "",
+      "topic_keywords": [],
+      "duration_sec": 0.0,
+      "quality_score": 0,
+      "script_preview": "",
+      "published_at": "2026-12-18T08:39:00+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
