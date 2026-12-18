@@ -1,18 +1,18 @@
 # Gossip Hub Autonomous Performance & Growth Report
-- **Run UTC**: `2026-12-18T12:44:02+00:00`
+- **Run UTC**: `2026-12-18T21:59:08+00:00`
 - **Dry Run**: `False`
-- **Tracked Videos**: `179` | **Median Views**: `56` | **Median Views/hr**: `0.52`
+- **Tracked Videos**: `185` | **Median Views**: `56` | **Median Views/hr**: `0.49`
 - **Top Video**: `25_wd47L1Mc` — Prince Harry And Meghan Kids' American Accents Revealed #Shorts #Shorts
 
 ## Actions Taken
-- `post_engagement_comment` (`2l4jJqOO73A`): completed
-- `post_engagement_comment` (`Bko9XijQ_iU`): completed
-- `optimize_video_metadata` (`7aiOdgeXkDw`): Doechii’s 'Anxiety' Sparks $10M Sample Lawsuit—Capitol vs. Top Dawg?
-- `generate_and_set_thumbnail` (`7aiOdgeXkDw`): completed
-- `optimize_video_metadata` (`7x0mtNUbrPg`): Joe Henley’s Secret Play That Beat Adam Levine on The Voice
-- `optimize_video_metadata` (`f07G_7w5et8`): Carey Hart's $250M Divorce: How the Money Will Be Split #Shorts
+- `post_engagement_comment` (`sR4zWLi8eRg`): completed
+- `post_engagement_comment` (`g9i83nKsmpY`): completed
+- `optimize_video_metadata` (`qnONOV6F1qs`): Harry Potter Premiere Blocked by Protesters in London! #Shorts
+- `generate_and_set_thumbnail` (`7x0mtNUbrPg`): completed
+- `optimize_video_metadata` (`hXgmb8TvEj0`): Inside Prince Harry & Meghan’s Christmas Card: First Look at Archie & Lilibet
+- `optimize_video_metadata` (`-TSSJIeIAdI`): Everly Persuades Channing Tatum to Join Avengers: Doomsday (Behind‑the‑Scenes)
 - `update_viral_strategy` (`CHANNEL`): Updated voice performance across 5 voice(s)
-- `update_viral_strategy` (`CHANNEL`): Top keywords updated: warner bros, michael crichton, california supreme court, ip lawsuit, sean duffy
+- `update_viral_strategy` (`CHANNEL`): Top keywords updated: michael crichton, california supreme court, ip lawsuit, warner bros, sean duffy
 - `update_viral_strategy` (`CHANNEL`): Queued follow-up for viral breakout oqFVgLPDeGE
 - `update_viral_strategy` (`CHANNEL`): Queued follow-up for viral breakout 9DVkVxN6OgA
 - `update_viral_strategy` (`CHANNEL`): Queued follow-up for viral breakout Q9y1-oIvYmk
@@ -38,31 +38,34 @@
 - `update_viral_strategy` (`CHANNEL`): Queued follow-up for viral breakout v5qcgbtXts0
 - `update_viral_strategy` (`CHANNEL`): Queued follow-up for viral breakout 14g_vEco2Uk
 - `update_viral_strategy` (`CHANNEL`): Queued follow-up for viral breakout PBGrS6xsXUo
+- `update_viral_strategy` (`CHANNEL`): Queued follow-up for viral breakout Hs_z-lKZD_o
+- `update_viral_strategy` (`CHANNEL`): Queued follow-up for viral breakout kfml6FHW9Cc
+- `update_viral_strategy` (`CHANNEL`): Queued follow-up for viral breakout vueaPuNrhIo
+- `update_viral_strategy` (`CHANNEL`): Queued follow-up for viral breakout aWuQaZ5mRaU
+- `update_viral_strategy` (`CHANNEL`): Queued follow-up for viral breakout PMkfVGaLgCg
+- `update_viral_strategy` (`CHANNEL`): Queued follow-up for viral breakout Ben8tNirNHU
+- `update_viral_strategy` (`CHANNEL`): Queued follow-up for viral breakout f0vpn-PjKo8
 - `update_viral_strategy` (`CHANNEL`): Queued follow-up for viral breakout rC2klmnALhA
-- `update_viral_strategy` (`CHANNEL`): Queued follow-up for viral breakout Q0NB-94nyIA
-- `update_viral_strategy` (`CHANNEL`): Queued follow-up for viral breakout fUVf0WlncbI
-- `update_viral_strategy` (`CHANNEL`): Queued follow-up for viral breakout Ss489H25_JM
-- `update_viral_strategy` (`CHANNEL`): Queued follow-up for viral breakout tJQc7ATUgkg
-- `update_viral_strategy` (`CHANNEL`): Queued follow-up for viral breakout Xpyq_Xwq88w
-- `update_viral_strategy` (`CHANNEL`): Queued follow-up for viral breakout PVX0_L4f2Uk
-- `update_viral_strategy` (`CHANNEL`): Queued follow-up for viral breakout K9UK8VRQnCI
-- `update_viral_strategy` (`CHANNEL`): Queued follow-up for viral breakout EUZDaAPY8r0
-- `update_viral_strategy` (`CHANNEL`): Queued follow-up for viral breakout xT25H6weTxA
-- `update_viral_strategy` (`CHANNEL`): Queued follow-up for viral breakout YnUXAkSZEKs
-- `update_viral_strategy` (`CHANNEL`): Queued follow-up for viral breakout MjsQaLFXSqg
-- `update_viral_strategy` (`CHANNEL`): Queued follow-up for viral breakout 4fuh75ySGAo
-- `update_viral_strategy` (`CHANNEL`): Queued follow-up for viral breakout k20WAzB5Qj4
-- `update_viral_strategy` (`CHANNEL`): Queued follow-up for viral breakout XOkBT0P_PjI
-- `update_viral_strategy` (`CHANNEL`): Queued follow-up for viral breakout Bko9XijQ_iU
+- `update_viral_strategy` (`CHANNEL`): Queued follow-up for viral breakout S2oaz0Ar40A
+- `update_viral_strategy` (`CHANNEL`): Queued follow-up for viral breakout iGrny9dkcuA
+- `update_viral_strategy` (`CHANNEL`): Queued follow-up for viral breakout kJSDdsMnIsI
+- `update_viral_strategy` (`CHANNEL`): Queued follow-up for viral breakout nIqBfs7jwek
+- `update_viral_strategy` (`CHANNEL`): Queued follow-up for viral breakout y_qMksE2WzQ
+- `update_viral_strategy` (`CHANNEL`): Queued follow-up for viral breakout ijNnebI2bG8
+- `update_viral_strategy` (`CHANNEL`): Queued follow-up for viral breakout VQnfikUhCRk
+- `update_viral_strategy` (`CHANNEL`): Queued follow-up for viral breakout Td_6acDxdBE
+- `update_viral_strategy` (`CHANNEL`): Queued follow-up for viral breakout g9i83nKsmpY
+- `update_viral_strategy` (`CHANNEL`): Queued follow-up for viral breakout 9VOT8LoBwzQ
+- `trigger_growth_workflow` (`aWuQaZ5mRaU`): Dispatched run_long.yml on main
 
 ## Recent Video Snapshots
-- `2l4jJqOO73A` [STEADY] **Jimmy Kimmel Live! Gets 5-Year Extension? #Shorts #Shorts** — 4 views, 1 likes, 0 comments (0.98 v/h)
-- `Bko9XijQ_iU` [VIRAL_BREAKOUT] **Sussexes Visit Royal Wedding Site, Skip King Charles #Shorts** — 240 views, 5 likes, 0 comments (41.14 v/h)
-- `7aiOdgeXkDw` [STALLED_NEW] **Doechii’s 'Anxiety' Sparks $10M Sample Lawsuit—Capitol vs. Top Dawg?** — 2 views, 0 likes, 0 comments (0.28 v/h)
-- `7x0mtNUbrPg` [STALLED_NEW] **Joe Henley’s Secret Play That Beat Adam Levine on The Voice** — 13 views, 0 likes, 1 comments (1.05 v/h)
-- `Td_6acDxdBE` [VIRAL_BREAKOUT] **Meghan Markle’s Secret TV Mentors? #Shorts** — 499 views, 3 likes, 2 comments (35.64 v/h)
-- `VRMNfzTPlXw` [STALLED_NEW] **South Park Returns: Original Title & Season 30 Reveal #Shorts** — 27 views, 0 likes, 1 comments (1.61 v/h)
-- `k20WAzB5Qj4` [VIRAL_BREAKOUT] **Sussexes Excluded: King Charles' Secret Christmas Lunch #Shorts** — 587 views, 6 likes, 1 comments (34.16 v/h)
-- `XOkBT0P_PjI` [VIRAL_BREAKOUT] **Did Taylor Swift Just Redefine Celebrity Style? #Shorts #Shorts** — 393 views, 4 likes, 0 comments (21.09 v/h)
-- `k8ldhLqanPk` [STEADY] **William & Kate Skip Christmas Dinner? #Shorts** — 43 views, 2 likes, 0 comments (2.3 v/h)
-- `yADNbGegLiM` [STALLED_NEW] **Prince William & Kate Middleton at King Charles' Pre‑Christmas Lunch** — 24 views, 0 likes, 0 comments (1.26 v/h)
+- `sR4zWLi8eRg` [STEADY] **Speed vs Sound: Lucas Tse's Career Dilemma #Shorts #Shorts** — 0 views, 0 likes, 0 comments (0.0 v/h)
+- `g9i83nKsmpY` [VIRAL_BREAKOUT] **BOYNEXTDOOR's Viral Clip: Is It Hype or Disaster? #Shorts** — 152 views, 5 likes, 0 comments (60.97 v/h)
+- `9VOT8LoBwzQ` [VIRAL_BREAKOUT] **Sussexes Denied a UK Home—What Happens Next? #Shorts #Shorts** — 184 views, 6 likes, 0 comments (44.81 v/h)
+- `KH2UZITW02g` [STEADY] **Avengers & Dune: Could This Weekend Break Box Office Records? #Shorts** — 11 views, 0 likes, 0 comments (2.65 v/h)
+- `WuIrZ2j5rSo` [STEADY] **How a 1970s BBC Video Uncovered a Schoolgirl’s Secret Life in NZ** — 7 views, 0 likes, 1 comments (1.57 v/h)
+- `qnONOV6F1qs` [STALLED_NEW] **Harry Potter Premiere Blocked by Protesters in London! #Shorts** — 0 views, 0 likes, 0 comments (0.0 v/h)
+- `2l4jJqOO73A` [STEADY] **Jimmy Kimmel Live! Gets 5-Year Extension? #Shorts #Shorts** — 42 views, 1 likes, 1 comments (3.15 v/h)
+- `Bko9XijQ_iU` [VIRAL_BREAKOUT] **Sussexes Visit Royal Wedding Site, Skip King Charles #Shorts** — 700 views, 14 likes, 1 comments (46.4 v/h)
+- `7aiOdgeXkDw` [STALLED_NEW] **Doechii’s 'Anxiety' Sparks $10M Sample Lawsuit—Capitol vs. Top Dawg?** — 7 views, 0 likes, 0 comments (0.43 v/h)
+- `7x0mtNUbrPg` [STALLED_NEW] **Joe Henley’s Secret Play That Beat Adam Levine on The Voice** — 26 views, 0 likes, 1 comments (1.2 v/h)
