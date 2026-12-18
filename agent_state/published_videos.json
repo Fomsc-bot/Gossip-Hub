@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-18T13:34:52+00:00",
+  "last_updated_utc": "2026-12-18T17:31:44+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -8659,6 +8659,51 @@
       "quality_score": 0,
       "script_preview": "",
       "published_at": "2026-12-18T13:34:52+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "WuIrZ2j5rSo",
+      "format": "long",
+      "title": "How a 1970s BBC Video Uncovered a Schoolgirl’s Secret Life in NZ",
+      "description": "Discover how a forgotten 1970s BBC clip finally uncovers the life of Vivienne Cole, the rebellious schoolgirl who vanished and resurfaced in New Zealand. Dive into her story of defiance, adventure, and gender rebellion. #BBC #VivienneCole #History #NewZealand\n\nWatch next: https://www.youtube.com/watch?v=25_wd47L1Mc\n\nSource: https://www.nzherald.co.nz/entertainment/vivienne-cole-revealed-as-uk-school-girl-in-viral-ill-show-you-bbc-clip-spent-time-in-nz/LUO37JBQFRDQZKUVGIFG7EIOJU/",
+      "tags": [
+        "Vivienne Cole",
+        "BBC",
+        "1970s",
+        "gender stereotypes",
+        "New Zealand",
+        "hospitality",
+        "viral clip",
+        "history"
+      ],
+      "source_headline": "Vivienne Cole revealed as schoolgirl in viral ‘I’ll show you’ BBC clip, spent time in NZ",
+      "source_url": "https://www.nzherald.co.nz/entertainment/vivienne-cole-revealed-as-uk-school-girl-in-viral-ill-show-you-bbc-clip-spent-time-in-nz/LUO37JBQFRDQZKUVGIFG7EIOJU/",
+      "voice": "en-US-BrianNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "bbc",
+        "gender",
+        "history",
+        "new zealand"
+      ],
+      "duration_sec": 0.0,
+      "quality_score": 100,
+      "script_preview": "Remember that 1970s BBC clip that made everyone gasp? It wasn't just a quirky moment it's a missing piece of history that finally cracks open. Two rebellious schoolgirls challenged gender norms, and now the world is discovering their true story. | Vivienne Cole, the girl whose eyes still sparkle in that clip, spent her life breaking barriers. After the BBC aired her fearless challenge, she slipped",
+      "published_at": "2026-12-18T17:31:44+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
