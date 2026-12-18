@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-18T19:28:53+00:00",
+  "last_updated_utc": "2026-12-18T19:58:56+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -8795,6 +8795,42 @@
       "quality_score": 100,
       "script_preview": "Did you just see the clip that got every K-pop fan talking? | BOYNEXTDOOR s Myung Jaehyun was caught on camera dancing wildly during the biggest awards show, and the clip exploded across socials in minutes. | Fans say the clip is too cringy for a professional event, but insiders claim it s a planned stunt to boost streaming numbers.",
       "published_at": "2026-12-18T19:28:53+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "sR4zWLi8eRg",
+      "format": "short",
+      "title": "Speed vs Sound: Lucas Tse's Career Dilemma #Shorts #Shorts",
+      "description": "Lucas Tse, 19, son of Nicholas Tse and Cecilia Cheung, is reportedly entering motorsport racing while studying music in Australia, according to AsiaOne.\n\nLucas Tse Eyes Racing Career While Pursuing Music\n\nLucas Tse, 19, son of Nicholas Tse and Cecilia Cheung, is reportedly entering motorsport racing while studying music in Australia, according to AsiaOne.\n\nRead the full story: https://gossiphubofficial.blogspot.com/2026/12/lucas-tse-eyes-racing-career-while.html\n\n#GossipHub #EntertainmentNews #LucasTse #Motorsport #CelebrityNews #Music",
+      "tags": [
+        "shorts",
+        "gossiphub",
+        "entertainment",
+        "celebrity"
+      ],
+      "source_headline": "Speed vs Sound: Lucas Tse's Career Dilemma #Shorts",
+      "source_url": "",
+      "voice": "",
+      "hook_style": "",
+      "topic_keywords": [],
+      "duration_sec": 0.0,
+      "quality_score": 0,
+      "script_preview": "",
+      "published_at": "2026-12-18T19:58:56+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
