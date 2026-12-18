@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-18T17:31:44+00:00",
+  "last_updated_utc": "2026-12-18T17:49:14+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -8704,6 +8704,52 @@
       "quality_score": 100,
       "script_preview": "Remember that 1970s BBC clip that made everyone gasp? It wasn't just a quirky moment it's a missing piece of history that finally cracks open. Two rebellious schoolgirls challenged gender norms, and now the world is discovering their true story. | Vivienne Cole, the girl whose eyes still sparkle in that clip, spent her life breaking barriers. After the BBC aired her fearless challenge, she slipped",
       "published_at": "2026-12-18T17:31:44+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "KH2UZITW02g",
+      "format": "short",
+      "title": "Avengers & Dune: Could This Weekend Break Box Office Records? #Shorts",
+      "description": "New Avengers and Dune releases could make this weekend the biggest box office in history! Find out the numbers, buzz, and why fans are buzzing. #Avengers #Dune #BoxOffice #MovieNews #Hollywood\n\nWatch next: https://www.youtube.com/watch?v=25_wd47L1Mc\n\nSource: https://www.wyff4.com/article/dunesday-box-office-records-weekend/74709422",
+      "tags": [
+        "shorts",
+        "Avengers",
+        "Dune",
+        "Box Office",
+        "Warner Bros",
+        "Movie News",
+        "Hollywood",
+        "Weekend",
+        "Record"
+      ],
+      "source_headline": "Avengers: Doomsday' could drive a record box office weekend - WYFF",
+      "source_url": "https://www.wyff4.com/article/dunesday-box-office-records-weekend/74709422",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "shock_reveal",
+      "topic_keywords": [
+        "avengers",
+        "dune",
+        "box office",
+        "warner bros"
+      ],
+      "duration_sec": 21.19,
+      "quality_score": 100,
+      "script_preview": "What if the next weekend tops every box office record ever? | The new Avengers and Dune releases could make it the biggest weekend in history. | With 350 million in the first two days, the buzz is louder than any blockbuster.",
+      "published_at": "2026-12-18T17:49:14+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
