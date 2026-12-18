@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-18T17:49:14+00:00",
+  "last_updated_utc": "2026-12-18T19:28:53+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -8750,6 +8750,51 @@
       "quality_score": 100,
       "script_preview": "What if the next weekend tops every box office record ever? | The new Avengers and Dune releases could make it the biggest weekend in history. | With 350 million in the first two days, the buzz is louder than any blockbuster.",
       "published_at": "2026-12-18T17:49:14+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "g9i83nKsmpY",
+      "format": "short",
+      "title": "BOYNEXTDOOR's Viral Clip: Is It Hype or Disaster? #Shorts",
+      "description": "BOYNEXTDOOR's Myung Jaehyun sparks controversy with a viral clip from the awards show. Fans split over whether it's clever hype or a PR disaster. Watch the full story and share your thoughts! #Kpop #BOYNEXTDOOR #ViralClip #Shorts\n\nWatch next: https://www.youtube.com/watch?v=25_wd47L1Mc\n\nSource: https://www.koreaboo.com/news/boynextdoor-myung-jaehyun-video-clip-goes-viral-triggers-backlash/",
+      "tags": [
+        "BOYNEXTDOOR",
+        "Myung Jaehyun",
+        "Kpop",
+        "viral clip",
+        "award show",
+        "controversy",
+        "hype",
+        "shorts"
+      ],
+      "source_headline": "HYBE Idol’s “Cringy” Video Clip Goes Viral, Triggers Backlash",
+      "source_url": "https://www.koreaboo.com/news/boynextdoor-myung-jaehyun-video-clip-goes-viral-triggers-backlash/",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "boynextdoor",
+        "myung jaehyun",
+        "k-pop",
+        "viral clip"
+      ],
+      "duration_sec": 34.39,
+      "quality_score": 100,
+      "script_preview": "Did you just see the clip that got every K-pop fan talking? | BOYNEXTDOOR s Myung Jaehyun was caught on camera dancing wildly during the biggest awards show, and the clip exploded across socials in minutes. | Fans say the clip is too cringy for a professional event, but insiders claim it s a planned stunt to boost streaming numbers.",
+      "published_at": "2026-12-18T19:28:53+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
