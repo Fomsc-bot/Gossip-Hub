@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-18T12:44:02+00:00",
+  "last_updated_utc": "2026-12-18T13:34:52+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -8638,6 +8638,42 @@
         "2026-12-18T12:43:51+00:00: optimized metadata -> Doechii’s 'Anxiety' Sparks $10M Sample Lawsuit—Capitol vs. Top Dawg?",
         "2026-12-18T12:43:57+00:00: updated custom thumbnail"
       ]
+    },
+    {
+      "video_id": "qnONOV6F1qs",
+      "format": "short",
+      "title": "Protestors Block Harry Potter Premiere in London?! #Shorts #Shorts",
+      "description": "At the Leicester Square premiere of the Harry Potter film, protestors gathered outside despite J.K. Rowling's absence, raising questions about franchise recepti\n\nProtestors Block Harry Potter Premiere in London\n\nAt the Leicester Square premiere of the Harry Potter film, protestors gathered outside despite J.K. Rowling's absence, raising questions about franchise recepti\n\nRead the full story: https://gossiphubofficial.blogspot.com/2026/12/protestors-block-harry-potter-premiere.html\n\n#GossipHub #EntertainmentNews #HarryPotter #FilmPremiere #Protest #Entertainment",
+      "tags": [
+        "shorts",
+        "gossiphub",
+        "entertainment",
+        "celebrity"
+      ],
+      "source_headline": "Protestors Block Harry Potter Premiere in London?! #Shorts",
+      "source_url": "",
+      "voice": "",
+      "hook_style": "",
+      "topic_keywords": [],
+      "duration_sec": 0.0,
+      "quality_score": 0,
+      "script_preview": "",
+      "published_at": "2026-12-18T13:34:52+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
     }
   ]
 }
