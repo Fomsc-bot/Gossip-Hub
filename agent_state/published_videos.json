@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-18T21:59:08+00:00",
+  "last_updated_utc": "2026-12-18T22:42:27+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -8911,6 +8911,52 @@
         "checked_at": "2026-12-18T21:58:53+00:00"
       },
       "performance_tier": "VIRAL_BREAKOUT",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "bC99m4uvDKY",
+      "format": "short",
+      "title": "Did the Russo Brothers Leak the Next Marvel Secret? #Shorts",
+      "description": "The Russo Brothers just dropped a hint about 'Secret Wars' in a new Instagram post. Find out what they really mean and why fans are buzzing. #Avengers #SecretWars #Marvel #RussoBrothers #Shorts\n\nWatch next: https://www.youtube.com/watch?v=25_wd47L1Mc\n\nSource: https://gizmodo.com/the-russo-brothers-defend-avengers-doomsday-by-plugging-secret-wars-2000853842",
+      "tags": [
+        "shorts",
+        "Avengers",
+        "SecretWars",
+        "RussoBrothers",
+        "Marvel",
+        "Doomsday",
+        "Instagram",
+        "Film",
+        "ComicBook"
+      ],
+      "source_headline": "The Russo Brothers Defend ‘Avengers: Doomsday’ by Plugging ‘Secret Wars’ - Gizmodo",
+      "source_url": "https://gizmodo.com/the-russo-brothers-defend-avengers-doomsday-by-plugging-secret-wars-2000853842",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "avengers",
+        "secret wars",
+        "russo brothers",
+        "marvel"
+      ],
+      "duration_sec": 25.56,
+      "quality_score": 100,
+      "script_preview": "Did the Russo Brothers just drop a secret spoiler for the next Marvel epic? | They posted on Instagram, saying 'Doomsday' is just a teaser for the upcoming 'Secret Wars' saga. | But the directors warn fans not to jump to conclusions let the story unfold.",
+      "published_at": "2026-12-18T22:42:27+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
       "metadata_revisions": 0,
       "last_optimized_at": "",
       "engagement_comment_posted": false,
