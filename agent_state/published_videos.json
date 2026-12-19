@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-19T21:16:53+00:00",
+  "last_updated_utc": "2026-12-19T21:56:36+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -9524,6 +9524,53 @@
         "checked_at": "2026-12-19T21:16:44+00:00"
       },
       "performance_tier": "STEADY",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "BelUkYlhSNY",
+      "format": "short",
+      "title": "Florence Aquino's Sudden Death: What We Know #Shorts",
+      "description": "The beloved Filipino TikTok star and model Florence Aquino has tragically passed away. Star Magic confirmed her death, but the cause remains undisclosed. Fans worldwide are mourning her loss. #FlorenceAquino #StarMagic #TikTokStar #EntertainmentNews #Shorts\n\nWatch next: https://www.youtube.com/watch?v=25_wd47L1Mc\n\nSource: https://www.gmanetwork.com/entertainment/photos/content-creator-florence-aquino-passes-away/28682/",
+      "tags": [
+        "shorts",
+        "Florence Aquino",
+        "Star Magic",
+        "TikTok star",
+        "digital creator",
+        "entertainment news",
+        "YouTube Shorts",
+        "celebrity mourning",
+        "social media reaction"
+      ],
+      "source_headline": "Content creator Florence Aquino passes away",
+      "source_url": "https://www.gmanetwork.com/entertainment/photos/content-creator-florence-aquino-passes-away/28682/",
+      "voice": "en-US-GuyNeural",
+      "hook_style": "shock_reveal",
+      "topic_keywords": [
+        "florence aquino",
+        "star magic",
+        "digital creator",
+        "tiktok star",
+        "entertainment industry"
+      ],
+      "duration_sec": 28.17,
+      "quality_score": 100,
+      "script_preview": "Did you hear the shocking news that Filipino TikTok star Florence Aquino has died? | Star Magic, the agency behind many Philippine stars, confirmed the heartbreaking loss of this vibrant digital creator and model. | Fans flooded social media with condolences, calling her an angel and a silent viewer, while the cause of death remains unknown.",
+      "published_at": "2026-12-19T21:56:36+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
       "metadata_revisions": 0,
       "last_optimized_at": "",
       "engagement_comment_posted": false,
