@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-19T21:56:36+00:00",
+  "last_updated_utc": "2026-12-19T23:46:21+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -9561,6 +9561,56 @@
       "quality_score": 100,
       "script_preview": "Did you hear the shocking news that Filipino TikTok star Florence Aquino has died? | Star Magic, the agency behind many Philippine stars, confirmed the heartbreaking loss of this vibrant digital creator and model. | Fans flooded social media with condolences, calling her an angel and a silent viewer, while the cause of death remains unknown.",
       "published_at": "2026-12-19T21:56:36+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "oKshZDcqOQU",
+      "format": "long",
+      "title": "Haylie Duff Settles Secret Custody Battle With Ex Matthew Rosenbe — The Untold Story",
+      "description": "Haylie Duff Settles Secret Custody Battle With Ex Matthew Rosenberg\n\nHaylie Duff and her ex, Matt Rosenberg, have reached a custody settlement months after their split, TMZ has learned.\nWatch our trending video: https://www.youtube.com/watch?v=25_wd47L1Mc\n\nSource: https://www.tmz.com/2026/12/18/haylie-duff-matthew-rosenberg-settle-custody-battle/\n\n#GossipHub #CelebrityNews #EntertainmentNews #Hollywood",
+      "tags": [
+        "haylie",
+        "duff",
+        "settles",
+        "secret",
+        "custody",
+        "battle",
+        "gossip hub",
+        "celebrity news",
+        "entertainment",
+        "viral",
+        "news update"
+      ],
+      "source_headline": "Haylie Duff Settles Secret Custody Battle With Ex Matthew Rosenberg - TMZ",
+      "source_url": "https://www.tmz.com/2026/12/18/haylie-duff-matthew-rosenberg-settle-custody-battle/",
+      "voice": "en-US-BrianNeural",
+      "hook_style": "shock_reveal",
+      "topic_keywords": [
+        "Haylie",
+        "Duff",
+        "Settles",
+        "Secret",
+        "Custody",
+        "Battle"
+      ],
+      "duration_sec": 0.0,
+      "quality_score": 90,
+      "script_preview": "Wait until you hear what just leaked about this story. Today on Gossip Hub, we are breaking down why Haylie Duff Settles Secret Custody Battle With Ex Matthew Rosenberg. | Haylie Duff and her ex, Matt Rosenberg, have reached a custody settlement months after their split, TMZ has learned. | Fans across social media immediately started connecting the dots, pointing out how fast this situation escala",
+      "published_at": "2026-12-19T23:46:21+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
