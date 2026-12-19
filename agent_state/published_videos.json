@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-19T05:10:52+00:00",
+  "last_updated_utc": "2026-12-19T06:37:36+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -9091,6 +9091,52 @@
         "2026-12-19T05:10:40+00:00: optimized metadata -> GK Barry Goes Missing After Ella Rutherford's Arrest: What Happens Next?",
         "2026-12-19T05:10:46+00:00: updated custom thumbnail"
       ]
+    },
+    {
+      "video_id": "9qGEOdpLTU8",
+      "format": "short",
+      "title": "Archewell's $5M Deficit: Royal Charity in Crisis #Shorts",
+      "description": "Find out why Prince Harry and Meghan Markle's Archewell Foundation is facing a $5 million deficit. The latest report reveals shocking spending gaps and raises questions about the charity's transparency. #RoyalScandal #Archewell #HarryMeghan #CharityNews\n\nWatch next: https://www.youtube.com/watch?v=25_wd47L1Mc\n\nSource: https://www.yahoo.com/entertainment/celebrity/royals/articles/meghan-markle-prince-harry-charity-182700834.html",
+      "tags": [
+        "shorts",
+        "Archewell",
+        "Harry and Meghan",
+        "Royal Charity",
+        "Deficit",
+        "Charity Scandal",
+        "Royal Family",
+        "Royal News",
+        "Charity Spending"
+      ],
+      "source_headline": "Meghan Markle & Prince Harry’s Charity Spending Exposed as Deficit Tops $5M - Report",
+      "source_url": "https://www.yahoo.com/entertainment/celebrity/royals/articles/meghan-markle-prince-harry-charity-182700834.html",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "archewell",
+        "royal charity",
+        "deficit",
+        "harry and meghan"
+      ],
+      "duration_sec": 30.07,
+      "quality_score": 100,
+      "script_preview": "What if the royal couple s charity was actually bleeding money? | Archewell, founded after Harry and Meghan stepped back, promised to champion social causes, but recent audits show a staggering $5 million deficit. | The report says the foundation spent more on glossy events than on the charities it claims to support, leaving donors in the dark.",
+      "published_at": "2026-12-19T06:37:36+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
     }
   ]
 }
