@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-19T12:04:01+00:00",
+  "last_updated_utc": "2026-12-19T12:56:44+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -9190,6 +9190,42 @@
       "actions_taken": [
         "2026-12-19T12:03:51+00:00: posted engagement comment"
       ]
+    },
+    {
+      "video_id": "_EhCN7qZX8A",
+      "format": "short",
+      "title": "Justin Timberlake's Shocking Toddler Abuse Confession #Shorts #Shorts",
+      "description": "Justin Timberlake reveals a childhood abuse incident in a new Apple TV docuseries, describing its impact on his family. NBC News reports the details.\n\nJustin Timberlake Opens Up About Toddler Abuse in New Docuseries\n\nJustin Timberlake reveals a childhood abuse incident in a new Apple TV docuseries, describing its impact on his family. NBC News reports the details.\n\nRead the full story: https://gossiphubofficial.blogspot.com/2026/12/justin-timberlake-opens-up-about.html\n\n#GossipHub #EntertainmentNews #JustinTimberlake #ChildAbuse #Docuseries #AppleTV",
+      "tags": [
+        "shorts",
+        "gossiphub",
+        "entertainment",
+        "celebrity"
+      ],
+      "source_headline": "Justin Timberlake's Shocking Toddler Abuse Confession #Shorts",
+      "source_url": "",
+      "voice": "",
+      "hook_style": "",
+      "topic_keywords": [],
+      "duration_sec": 0.0,
+      "quality_score": 0,
+      "script_preview": "",
+      "published_at": "2026-12-19T12:56:44+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
     }
   ]
 }
