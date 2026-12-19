@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-19T17:15:25+00:00",
+  "last_updated_utc": "2026-12-19T19:02:17+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -9364,6 +9364,52 @@
       "quality_score": 100,
       "script_preview": "Nick Cannon just spilled the secret that ended his marriage to Mariah Carey. | He says the 'sense of failure' after filing for divorce was a turning point that shocked both fans and insiders. | Cannon hints that a hidden argument over creative control and personal freedom might have sealed the deal.",
       "published_at": "2026-12-19T17:15:25+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "gq8ZIecvwXE",
+      "format": "short",
+      "title": "Royal Family's Dubai Escape: What They’re Really After? #Shorts",
+      "description": "Princess Eugenie and Jack Brooksbank are reportedly moving to Dubai to escape the spotlight amid family scandals. Find out why the royal couple might be choosing a desert oasis over Buckingham Palace. #RoyalFamily #DubaiMove #PrincessEugenie #Scandal #Shorts\n\nWatch next: https://www.youtube.com/watch?v=25_wd47L1Mc\n\nSource: https://www.standard.co.uk/news/royals/princess-eugenie-move-dubai-jack-brooksbank-b1309617.html",
+      "tags": [
+        "RoyalFamily",
+        "PrincessEugenie",
+        "Dubai",
+        "Scandal",
+        "JackBrooksbank",
+        "BritishRoyalty",
+        "Move",
+        "Shorts"
+      ],
+      "source_headline": "Princess Eugenie to relocate to Dubai for ‘fresh start’ amid parents’ scandals",
+      "source_url": "https://www.standard.co.uk/news/royals/princess-eugenie-move-dubai-jack-brooksbank-b1309617.html",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "royalty",
+        "dubai",
+        "scandal",
+        "family",
+        "move"
+      ],
+      "duration_sec": 30.14,
+      "quality_score": 100,
+      "script_preview": "Did the British royalty just choose Dubai over Buckingham Palace? | Princess Eugenie, 36, and her husband Jack Brooksbank are reportedly packing up their London life, bringing their three kids along, as they chase a fresh start away from the spotlight. | But why Dubai? Rumors say the move could help them dodge the fallout from their parents' scandals and tap into a booming luxury market.",
+      "published_at": "2026-12-19T19:02:17+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
