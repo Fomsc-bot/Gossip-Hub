@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-19T17:03:51+00:00",
+  "last_updated_utc": "2026-12-19T17:15:25+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -9329,6 +9329,51 @@
         "checked_at": "2026-12-19T17:03:36+00:00"
       },
       "performance_tier": "STEADY",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "4SdaqFVDXBw",
+      "format": "short",
+      "title": "Nick Cannon's Shocking Reason Mariah Carey Left Him #Shorts",
+      "description": "Nick Cannon finally opens up about the secret that led to his split from Mariah Carey. Discover the 'sense of failure' he felt after filing for divorce and the hidden drama that sealed the deal. #NickCannon #MariahCarey #CelebrityDrama #DivorceSecrets\n\nWatch next: https://www.youtube.com/watch?v=25_wd47L1Mc\n\nSource: https://pagesix.com/2026/12/18/entertainment/nick-cannon-reveals-what-led-to-the-demise-of-his-marriage-with-dream-girl-mariah-carey/",
+      "tags": [
+        "Nick Cannon",
+        "Mariah Carey",
+        "Divorce",
+        "Celebrity News",
+        "Entertainment",
+        "Gossip",
+        "Shorts",
+        "Breaking News"
+      ],
+      "source_headline": "Nick Cannon reveals what led to the demise of his marriage with ‘dream girl’ Mariah Carey - Page Six",
+      "source_url": "https://pagesix.com/2026/12/18/entertainment/nick-cannon-reveals-what-led-to-the-demise-of-his-marriage-with-dream-girl-mariah-carey/",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "shock_reveal",
+      "topic_keywords": [
+        "nick cannon",
+        "mariah carey",
+        "divorce",
+        "celebrity marriage"
+      ],
+      "duration_sec": 23.66,
+      "quality_score": 100,
+      "script_preview": "Nick Cannon just spilled the secret that ended his marriage to Mariah Carey. | He says the 'sense of failure' after filing for divorce was a turning point that shocked both fans and insiders. | Cannon hints that a hidden argument over creative control and personal freedom might have sealed the deal.",
+      "published_at": "2026-12-19T17:15:25+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
       "metadata_revisions": 0,
       "last_optimized_at": "",
       "engagement_comment_posted": false,
