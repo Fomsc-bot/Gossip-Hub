@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-19T19:02:17+00:00",
+  "last_updated_utc": "2026-12-19T19:18:06+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -9410,6 +9410,42 @@
       "quality_score": 100,
       "script_preview": "Did the British royalty just choose Dubai over Buckingham Palace? | Princess Eugenie, 36, and her husband Jack Brooksbank are reportedly packing up their London life, bringing their three kids along, as they chase a fresh start away from the spotlight. | But why Dubai? Rumors say the move could help them dodge the fallout from their parents' scandals and tap into a booming luxury market.",
       "published_at": "2026-12-19T19:02:17+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "72pXD4e1HFE",
+      "format": "short",
+      "title": "40 Years Later: Liverpool Teen’s 1987 Disappearance Still Unsolved #Shorts #Shorts",
+      "description": "BBC reports on a 1987 disappearance of 15‑year‑old Mark Garvey in Liverpool, and his sister’s ongoing quest for answers after nearly four decades.\n\nLiverpool Teen’s 1987 Disappearance Still Unresolved After 40 Years\n\nBBC reports on a 1987 disappearance of 15‑year‑old Mark Garvey in Liverpool, and his sister’s ongoing quest for answers after nearly four decades.\n\nRead the full story: https://gossiphubofficial.blogspot.com/2026/12/liverpool-teens-1987-disappearance.html\n\n#GossipHub #EntertainmentNews #MissingPersons #Liverpool #1987 #FamilySearch",
+      "tags": [
+        "shorts",
+        "gossiphub",
+        "entertainment",
+        "celebrity"
+      ],
+      "source_headline": "40 Years Later: Liverpool Teen’s 1987 Disappearance Still Unsolved #Shorts",
+      "source_url": "",
+      "voice": "",
+      "hook_style": "",
+      "topic_keywords": [],
+      "duration_sec": 0.0,
+      "quality_score": 0,
+      "script_preview": "",
+      "published_at": "2026-12-19T19:18:06+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
