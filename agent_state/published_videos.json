@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-19T12:56:44+00:00",
+  "last_updated_utc": "2026-12-19T16:41:31+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -9211,6 +9211,51 @@
       "quality_score": 0,
       "script_preview": "",
       "published_at": "2026-12-19T12:56:44+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "li2WM7z4SXw",
+      "format": "long",
+      "title": "Secret Wars Countdown: Avengers Survivors Revealed",
+      "description": "Find out who survived the epic Avengers: Doomsday deaths and why it matters for the upcoming Secret Wars. Dive into the shock, the mystery, and the Marvel universe’s twists! #Marvel #Avengers #SecretWars\n\nWatch next: https://www.youtube.com/watch?v=25_wd47L1Mc\n\nSource: https://variety.com/lists/avengers-doomsday-cast-deaths-thor-ant-man/",
+      "tags": [
+        "Avengers",
+        "Marvel",
+        "SecretWars",
+        "Doomsday",
+        "Thor",
+        "AntMan",
+        "Loki",
+        "XMen"
+      ],
+      "source_headline": "‘Avengers: Doomsday’ Cast: All the Deaths and Who Survives for ‘Secret Wars’ - Variety",
+      "source_url": "https://variety.com/lists/avengers-doomsday-cast-deaths-thor-ant-man/",
+      "voice": "en-US-BrianNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "avengers",
+        "doomsday",
+        "secret wars",
+        "superhero deaths"
+      ],
+      "duration_sec": 0.0,
+      "quality_score": 100,
+      "script_preview": "When the world thought the Avengers were invincible, a single headline shook Hollywood. Avengers: Doomsday claimed the lives of Thor, Ant Man, Loki, Cyclops, and Beast. But as the universe braces for the cosmic clash of Secret Wars, who remains? Stay tuned to uncover the survivors that could rewrite the saga. | Thor, the God of Thunder, fell during a battle that shattered the skies. His hammer, Mj",
+      "published_at": "2026-12-19T16:41:31+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
