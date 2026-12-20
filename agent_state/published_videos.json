@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-20T21:36:18+00:00",
+  "last_updated_utc": "2026-12-20T22:12:30+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -10092,6 +10092,52 @@
         "checked_at": "2026-12-20T21:36:03+00:00"
       },
       "performance_tier": "STEADY",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "T4nnIzu8re8",
+      "format": "short",
+      "title": "Royal Family’s Secret California Christmas Trip #Shorts",
+      "description": "Prince Harry & Meghan return to California for a secret family Christmas! Catch the rare airport photos of Archie & Lilibet. #RoyalFamily #CaliforniaHoliday #PrinceHarry #MeghanMarkle\n\nWatch next: https://www.youtube.com/watch?v=25_wd47L1Mc\n\nSource: https://www.harpersbazaar.com/celebrity/latest/a74749283/prince-harry-meghan-markle-archie-lilibet-return-california-rare-family-photos/",
+      "tags": [
+        "shorts",
+        "royal",
+        "princeharry",
+        "meghanmarkle",
+        "archie",
+        "lilibet",
+        "california",
+        "paparazzi",
+        "familyholiday"
+      ],
+      "source_headline": "Prince Harry and Duchess Meghan Take Rarely-Seen Archie and Lilibet Back to California for Christmas - Harper's BAZAAR",
+      "source_url": "https://www.harpersbazaar.com/celebrity/latest/a74749283/prince-harry-meghan-markle-archie-lilibet-return-california-rare-family-photos/",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "royal",
+        "california",
+        "archie",
+        "lilibet"
+      ],
+      "duration_sec": 32.39,
+      "quality_score": 100,
+      "script_preview": "Did you know the royal family just took a secret family trip to California for Christmas? | Prince Harry and Meghan spotted at LAX with their little princes, Archie and Lilibet, returning from their UK holiday. But why this sudden California adventure? | The paparazzi captured rare photos of the kids laughing, wearing matching Santa hats, a glimpse of a private jet and a surprise family picnic in ",
+      "published_at": "2026-12-20T22:12:30+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
       "metadata_revisions": 0,
       "last_optimized_at": "",
       "engagement_comment_posted": false,
