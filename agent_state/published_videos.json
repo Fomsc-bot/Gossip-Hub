@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-20T12:14:34+00:00",
+  "last_updated_utc": "2026-12-20T13:04:28+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -9805,6 +9805,42 @@
         "2026-12-20T12:14:28+00:00: optimized metadata -> Chi McBride's Sudden Death: The Real Cause Revealed",
         "2026-12-20T12:14:31+00:00: updated custom thumbnail"
       ]
+    },
+    {
+      "video_id": "b7EiVEVxY9M",
+      "format": "short",
+      "title": "Simu Liu Teaches Angelina Jolie How to Play League of Legends #Shorts #Shorts",
+      "description": "BeritaJejaring.co.id reports Simu Liu spent hours explaining League of Legends to Angelina Jolie at a 2019 Marvel dinner, raising curiosity about interactions.\n\nSimu Liu Explains League of Legends to Angelina Jolie\n\nBeritaJejaring.co.id reports Simu Liu spent hours explaining League of Legends to Angelina Jolie at a 2019 Marvel dinner, raising curiosity about interactions.\n\nRead the full story: https://gossiphubofficial.blogspot.com/2026/12/simu-liu-explains-league-of-legends-to.html\n\n#GossipHub #EntertainmentNews #Marvel #Gaming #CelebrityInterviews #Simu",
+      "tags": [
+        "shorts",
+        "gossiphub",
+        "entertainment",
+        "celebrity"
+      ],
+      "source_headline": "Simu Liu Teaches Angelina Jolie How to Play League of Legends #Shorts",
+      "source_url": "",
+      "voice": "",
+      "hook_style": "",
+      "topic_keywords": [],
+      "duration_sec": 0.0,
+      "quality_score": 0,
+      "script_preview": "",
+      "published_at": "2026-12-20T13:04:28+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
     }
   ]
 }
