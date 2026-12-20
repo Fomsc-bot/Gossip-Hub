@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-20T04:58:38+00:00",
+  "last_updated_utc": "2026-12-20T06:46:28+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -9656,6 +9656,52 @@
       "actions_taken": [
         "2026-12-20T04:58:23+00:00: posted engagement comment"
       ]
+    },
+    {
+      "video_id": "jMPJ8uh1PN0",
+      "format": "short",
+      "title": "How She Hid Pregnancy for Months? #Shorts",
+      "description": "Discover how ITV's This Morning host Josie Gibson secretly kept her pregnancy hidden for months. Fans are stunned as the reveal unfolds. #JosieGibson #Pregnancy #ThisMorning #CelebrityNews\n\nWatch next: https://www.youtube.com/watch?v=25_wd47L1Mc\n\nSource: https://www.mirror.co.uk/3am/celebrity-news/josie-gibson-pregnancy-baby-clues-37995328",
+      "tags": [
+        "shorts",
+        "Josie Gibson",
+        "This Morning",
+        "pregnancy",
+        "TV celebrity",
+        "Big Brother",
+        "secret pregnancy",
+        "hidden baby",
+        "celebrity gossip"
+      ],
+      "source_headline": "How ITV This Morning star Josie Gibson kept pregnancy a secret for months",
+      "source_url": "https://www.mirror.co.uk/3am/celebrity-news/josie-gibson-pregnancy-baby-clues-37995328",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "josie gibson",
+        "pregnancy",
+        "this morning",
+        "celebrity secret"
+      ],
+      "duration_sec": 29.82,
+      "quality_score": 100,
+      "script_preview": "She hid a secret that shocked her fans, but no one saw it coming. | Josie Gibson, ITV's This Morning host and former Big Brother star, announced she's expecting a second child a daughter after months of silence. Sources say she and her on-off partner kept the pregnancy hidden to protect their private lives. | But how did she manage to keep it under wraps while juggling a busy TV schedule? The answ",
+      "published_at": "2026-12-20T06:46:28+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
     }
   ]
 }
