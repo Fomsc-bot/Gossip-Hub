@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-20T17:23:38+00:00",
+  "last_updated_utc": "2026-12-20T17:29:10+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -9901,6 +9901,51 @@
       "actions_taken": [
         "2026-12-20T17:23:27+00:00: posted engagement comment"
       ]
+    },
+    {
+      "video_id": "mgJnTAB1J1A",
+      "format": "short",
+      "title": "SNL's Commerce Secretary? Pete Davidson's Senate Shock! #Shorts",
+      "description": "Watch the SNL cold open that turned Pete Davidson into a Commerce Secretary and saw him tackle the Nvidia scandal head‑on. This hilarious sketch had the Senate in stitches—find out why it’s going viral! #SNL #PeteDavidson #NvidiaScandal #Comedy #Shorts\n\nWatch next: https://www.youtube.com/watch?v=25_wd47L1Mc\n\nSource: https://www.rollingstone.com/tv-movies/tv-movie-news/snl-cold-open-howard-lutnick-appears-senate-commerce-secretary-1235680123/",
+      "tags": [
+        "SNL",
+        "Pete Davidson",
+        "Nvidia",
+        "Commerce Secretary",
+        "Senate",
+        "Cold Open",
+        "Comedy",
+        "Shorts"
+      ],
+      "source_headline": "SNL' Cold Open: Howard Lutnick Appears Before Senate to Find Out What His Job Is",
+      "source_url": "https://www.rollingstone.com/tv-movies/tv-movie-news/snl-cold-open-howard-lutnick-appears-senate-commerce-secretary-1235680123/",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "duff",
+        "secret",
+        "battle",
+        "commerce"
+      ],
+      "duration_sec": 30.76,
+      "quality_score": 100,
+      "script_preview": "What if the guy who s supposed to regulate tech suddenly finds himself in a Senate hearing? Howard Lutnick just did it. | In a jaw dropping SNL cold open, Pete Davidson steps into the Commerce Secretary role, facing the Nvidia scandal like a reality TV cliffhanger. | But when the Senate fires back, Davidson's lines blur politics and punchlines will he survive the backlash or become a meme?",
+      "published_at": "2026-12-20T17:29:10+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
     }
   ]
 }
