@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-20T13:04:28+00:00",
+  "last_updated_utc": "2026-12-20T17:10:12+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -9826,6 +9826,51 @@
       "quality_score": 0,
       "script_preview": "",
       "published_at": "2026-12-20T13:04:28+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "pC-Gq-m3G38",
+      "format": "long",
+      "title": "Chainsaw Man's Assassin Arc: Summer 2027 Reveal + New Cast Shocks Fans!",
+      "description": "Chainsaw Man's Assassin Arc is set to debut in Summer 2027, featuring new cast members Yūma Uchida and Ryōtarō Okiayu. Watch our deep dive into the latest teaser trailer from Jump Festa '27 and find out what this means for fans. #ChainsawMan #AnimeNews #JumpFesta\n\nWatch next: https://www.youtube.com/watch?v=25_wd47L1Mc\n\nSource: https://www.animenewsnetwork.com/news/2026-12-19/chainsaw-man-assassins-arc-anime-reveals-summer-2027-debut-more-cast-in-teaser-trailer/.245035",
+      "tags": [
+        "Chainsaw Man",
+        "Assassin Arc",
+        "Anime",
+        "Jump Festa",
+        "Yūma Uchida",
+        "Ryōtarō Okiayu",
+        "Anime News",
+        "Anime Trailer"
+      ],
+      "source_headline": "Chainsaw Man Assassins Arc Anime Reveals Summer 2027 Debut, More Cast in Teaser Trailer",
+      "source_url": "https://www.animenewsnetwork.com/news/2026-12-19/chainsaw-man-assassins-arc-anime-reveals-summer-2027-debut-more-cast-in-teaser-trailer/.245035",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "chainsaw man",
+        "assassin arc",
+        "anime",
+        "jump festa"
+      ],
+      "duration_sec": 0.0,
+      "quality_score": 100,
+      "script_preview": "Hold onto your seats, anime lovers Chainsaw Man's Assassin Arc is hitting screens in Summer 2027, and the latest teaser just dropped at Jump Festa '27. This isn t just another anime release; it s the moment the world s most intense demon-hunting saga gets a brand new voice, and you ll want to know why. | Picture a world where every demon has a price, and the stakes are higher than ever. The Assass",
+      "published_at": "2026-12-20T17:10:12+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
