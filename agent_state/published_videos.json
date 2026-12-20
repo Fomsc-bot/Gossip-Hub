@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-20T17:29:10+00:00",
+  "last_updated_utc": "2026-12-20T19:02:43+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -9931,6 +9931,51 @@
       "quality_score": 100,
       "script_preview": "What if the guy who s supposed to regulate tech suddenly finds himself in a Senate hearing? Howard Lutnick just did it. | In a jaw dropping SNL cold open, Pete Davidson steps into the Commerce Secretary role, facing the Nvidia scandal like a reality TV cliffhanger. | But when the Senate fires back, Davidson's lines blur politics and punchlines will he survive the backlash or become a meme?",
       "published_at": "2026-12-20T17:29:10+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "HBEfzxUXJ2A",
+      "format": "short",
+      "title": "What Regret Did Nick Cannon Reveal After Zen's Death? #Shorts",
+      "description": "Nick Cannon breaks down in tears, revealing his biggest regret after losing son Zen to a rare brain cancer. Hear the emotional story that left fans stunned. #NickCannon #Zen #BrainCancer #Tragedy #Shorts\n\nWatch next: https://www.youtube.com/watch?v=25_wd47L1Mc\n\nSource: https://pagesix.com/2026/12/19/celebrity-news/nick-cannon-breaks-down-in-tears-as-he-reveals-his-biggest-regret-following-son-zens-death/",
+      "tags": [
+        "NickCannon",
+        "Zen",
+        "glioma",
+        "braincancer",
+        "celebritynews",
+        "tragedy",
+        "regret",
+        "shorts"
+      ],
+      "source_headline": "Nick Cannon breaks down in tears as he reveals his biggest regret following son Zen's death - Page Six",
+      "source_url": "https://pagesix.com/2026/12/19/celebrity-news/nick-cannon-breaks-down-in-tears-as-he-reveals-his-biggest-regret-following-son-zens-death/",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "shock_reveal",
+      "topic_keywords": [
+        "celebrity",
+        "regret",
+        "brain cancer",
+        "nick cannon"
+      ],
+      "duration_sec": 34.66,
+      "quality_score": 100,
+      "script_preview": "He broke down crying, saying his biggest regret | Nick Cannon's son Zen died in December 2021 after a brutal battle with high-grade glioma, a rare brain cancer diagnosed when Zen was only two months old. | During a tear filled interview, Cannon revealed his biggest regret, but he left the details out, leaving fans guessing.",
+      "published_at": "2026-12-20T19:02:43+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
