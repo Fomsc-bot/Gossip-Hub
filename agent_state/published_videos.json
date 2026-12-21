@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-21T16:33:23+00:00",
+  "last_updated_utc": "2026-12-21T21:00:45+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -10426,6 +10426,51 @@
       "quality_score": 0,
       "script_preview": "",
       "published_at": "2026-12-21T16:33:23+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "hak9eggIFL4",
+      "format": "long",
+      "title": "SNL's Shocking Skit That Took on a Senator—You Won't Believe Who Returned!",
+      "description": "SNL pulls no punches as Pete Davidson returns to lampoon Senator Howard Lutnick’s testimony while Timothée Chalamet hosts the finale. Watch the viral skit that’s sparking debate across the country. #SNL #PeteDavidson #TimotheeChalamet #HowardLutnick\n\nWatch next: https://www.youtube.com/watch?v=25_wd47L1Mc\n\nSource: https://www.washingtonpost.com/entertainment/tv/2026/12/20/snl-cold-open-mocks-howard-lutnicks-senate-testimony-nvidia/",
+      "tags": [
+        "SNL",
+        "Pete Davidson",
+        "Timothée Chalamet",
+        "Howard Lutnick",
+        "Senate Testimony",
+        "Comedy Skit",
+        "Political Satire",
+        "Viral Video"
+      ],
+      "source_headline": "SNL brings in a ringer to lampoon Lutnick’s Senate testimony - The Washington Post",
+      "source_url": "https://www.washingtonpost.com/entertainment/tv/2026/12/20/snl-cold-open-mocks-howard-lutnicks-senate-testimony-nvidia/",
+      "voice": "en-US-BrianNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "snl",
+        "pete davidson",
+        "timothée chalamet",
+        "howard lutnick"
+      ],
+      "duration_sec": 0.0,
+      "quality_score": 100,
+      "script_preview": "What happens when a top comedian steps back into the spotlight to mock a senator's testimony? Tonight, SNL turns the political stage into a punchline, and the world is watching, and it's not just about politics it's a cultural moment. | Pete Davidson, the former cast member known for his razor sharp humor, re enters the show as the Commerce Secretary, delivering lines that cut deeper than any poli",
+      "published_at": "2026-12-21T21:00:45+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
