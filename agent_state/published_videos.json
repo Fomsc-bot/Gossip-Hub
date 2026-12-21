@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-21T21:15:47+00:00",
+  "last_updated_utc": "2026-12-21T22:23:13+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -10518,6 +10518,52 @@
       "quality_score": 100,
       "script_preview": "What if a WWE superstar s death ride stunt nearly destroyed AEW, but ended up saving it? | The Death Riders chaotic entrance shook the promotion, but their raw energy forced AEW to reinvent its identity. | Meanwhile, Adam Copeland learned to ditch the over the top persona, sparking a new, relatable vibe that fans loved.",
       "published_at": "2026-12-21T21:15:47+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "-GTnvGhGw7k",
+      "format": "short",
+      "title": "Did Avengers: Doomsday Break Every Record? #Shorts",
+      "description": "Marvel's latest hit Avengers: Doomsday smashed multiple box office records in its opening weekend, setting new highs for the franchise and superhero films alike. Watch the short to see how it broke the charts and what that means for the future of Marvel. #Marvel #Doomsday #BoxOffice #Superhero\n\nWatch next: https://www.youtube.com/watch?v=25_wd47L1Mc\n\nSource: https://variety.com/2026/film/box-office/avengers-doomsday-box-office-records-opening-weekend-1236980576/",
+      "tags": [
+        "shorts",
+        "Avengers",
+        "Marvel",
+        "Box Office",
+        "Doomsday",
+        "Superhero",
+        "Record",
+        "Movie",
+        "Film"
+      ],
+      "source_headline": "‘Avengers: Doomsday’ Box Office: All the Records Smashed in Opening Weekend - Variety",
+      "source_url": "https://variety.com/2026/film/box-office/avengers-doomsday-box-office-records-opening-weekend-1236980576/",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "avengers",
+        "box office",
+        "marvel",
+        "record"
+      ],
+      "duration_sec": 29.13,
+      "quality_score": 100,
+      "script_preview": "Did you know the latest Avengers hit a box office earthquake in its first weekend? | Avengers: Doomsday shattered the record for the biggest opening weekend in Marvel history, pulling in a staggering $400 million domestically. | It also eclipsed every superhero film's debut, topping the all-time chart for the largest opening weekend ever for a comic book movie.",
+      "published_at": "2026-12-21T22:23:13+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
