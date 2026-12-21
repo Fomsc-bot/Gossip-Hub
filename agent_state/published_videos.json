@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-20T22:12:30+00:00",
+  "last_updated_utc": "2026-12-21T00:18:30+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -10128,6 +10128,51 @@
       "quality_score": 100,
       "script_preview": "Did you know the royal family just took a secret family trip to California for Christmas? | Prince Harry and Meghan spotted at LAX with their little princes, Archie and Lilibet, returning from their UK holiday. But why this sudden California adventure? | The paparazzi captured rare photos of the kids laughing, wearing matching Santa hats, a glimpse of a private jet and a surprise family picnic in ",
       "published_at": "2026-12-20T22:12:30+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "Fll41ETRHSc",
+      "format": "long",
+      "title": "How 69-Year-Old Actor Squats While Signing Books—The Secret to Forever Young!",
+      "description": "Discover how Hong Kong star Ray Lui, 69, keeps his body youthful by squatting while signing books. Learn the daily leg routine that defies age and the secret behind his strong legs. #RayLui #AgeDefying #LegWorkout #MartialArts\n\nWatch next: https://www.youtube.com/watch?v=25_wd47L1Mc\n\nSource: https://www.8days.sg/entertainment/asian/ray-lui-69-squat-while-autographing-867026",
+      "tags": [
+        "Ray Lui",
+        "Age Defying",
+        "Leg Workout",
+        "Martial Arts",
+        "Fitness Routine",
+        "Hong Kong Actors",
+        "Youthful Body",
+        "Squat Routine"
+      ],
+      "source_headline": "HK Star Ray Lui, 69, Ditches Chair & Holds Squat While Autographing Books, Says Strong Legs Are Key To Staying Young",
+      "source_url": "https://www.8days.sg/entertainment/asian/ray-lui-69-squat-while-autographing-867026",
+      "voice": "en-US-JennyNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "ray lui",
+        "age-defying",
+        "leg exercise",
+        "martial arts"
+      ],
+      "duration_sec": 0.0,
+      "quality_score": 100,
+      "script_preview": "Why should a 69-year-old Hong Kong actor be your new fitness guru? Because Ray Lui just proved that age is nothing but a number when you squat while signing books. His secret? Strong legs that keep him forever young. He swears by a daily routine that starts at sunrise and ends at sunset, turning his body into a living testament of vitality. | Ray s journey began with childhood martial arts, where ",
+      "published_at": "2026-12-21T00:18:30+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
