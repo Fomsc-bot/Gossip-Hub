@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-21T22:23:13+00:00",
+  "last_updated_utc": "2026-12-21T22:46:11+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -10564,6 +10564,42 @@
       "quality_score": 100,
       "script_preview": "Did you know the latest Avengers hit a box office earthquake in its first weekend? | Avengers: Doomsday shattered the record for the biggest opening weekend in Marvel history, pulling in a staggering $400 million domestically. | It also eclipsed every superhero film's debut, topping the all-time chart for the largest opening weekend ever for a comic book movie.",
       "published_at": "2026-12-21T22:23:13+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "gf7VzTOokKw",
+      "format": "short",
+      "title": "Rob Sheffield's 2026 Album Countdown: The Final Surprise #Shorts #Shorts",
+      "description": "Explore Rob Sheffield’s 20 top albums of 2026, from Paul McCartney’s new record to Olivia Rodrigo’s pop masterpiece, and why 2026 was a musical turning point.\n\nRob Sheffield’s 2026 Album Countdown: A Year of Musical Surprises\n\nExplore Rob Sheffield’s 20 top albums of 2026, from Paul McCartney’s new record to Olivia Rodrigo’s pop masterpiece, and why 2026 was a musical turning point.\n\nRead the full story: https://gossiphubofficial.blogspot.com/2026/12/rob-sheffields-2026-album-countdown.html\n\n#GossipHub #EntertainmentNews #2026Music #AlbumReviews #PopCulture #IndieSpotlight",
+      "tags": [
+        "shorts",
+        "gossiphub",
+        "entertainment",
+        "celebrity"
+      ],
+      "source_headline": "Rob Sheffield's 2026 Album Countdown: The Final Surprise #Shorts",
+      "source_url": "",
+      "voice": "",
+      "hook_style": "",
+      "topic_keywords": [],
+      "duration_sec": 0.0,
+      "quality_score": 0,
+      "script_preview": "",
+      "published_at": "2026-12-21T22:46:11+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
