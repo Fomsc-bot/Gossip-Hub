@@ -7,6 +7,7 @@ Facebook using credentials supplied through environment variables.
 from __future__ import annotations
 
 import html
+from html.parser import HTMLParser
 import json
 import os
 import random
@@ -197,10 +198,75 @@ def get_news() -> list[dict[str, Any]]:
         url = clean(item.get("url") or item.get("link"))
         description = clean(item.get("description") or item.get("content"))
         if title and url.startswith(("https://", "http://")) and description:
+            source = clean((item.get("source") or {}).get("name"))
+            source_text = fetch_source_text(url)
+            # A headline and a one-line feed teaser are not enough research for
+            # an original article. Skip the candidate instead of padding it.
+            if len(source_text.split()) < 350:
+                print(f"Skipping {url}: source page yielded fewer than 350 usable words.", flush=True)
+                continue
             return [{"title": title, "url": url, "description": description,
-                     "source": clean((item.get("source") or {}).get("name")),
+                     "source_text": source_text, "source": source,
                      "image": clean(item.get("urlToImage") or item.get("image"))}]
     raise RuntimeError("The news feeds returned no usable articles with source links and descriptions.")
+
+
+class _ArticleTextParser(HTMLParser):
+    """Collect readable paragraph text from article/main regions without a dependency."""
+
+    def __init__(self) -> None:
+        super().__init__(convert_charrefs=True)
+        self.region_depth = 0
+        self.paragraph_depth = 0
+        self.current: list[str] = []
+        self.paragraphs: list[tuple[bool, str]] = []
+
+    def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
+        attrs_map = dict(attrs)
+        if tag in {"article", "main"} or attrs_map.get("role") == "main":
+            self.region_depth += 1
+        if tag == "p":
+            self.paragraph_depth += 1
+            if self.paragraph_depth == 1:
+                self.current = []
+
+    def handle_endtag(self, tag: str) -> None:
+        if tag == "p" and self.paragraph_depth:
+            self.paragraph_depth -= 1
+            if not self.paragraph_depth:
+                text = clean(" ".join(self.current))
+                if text:
+                    self.paragraphs.append((self.region_depth > 0, text))
+        elif tag in {"article", "main"} and self.region_depth:
+            self.region_depth -= 1
+
+    def handle_data(self, data: str) -> None:
+        if self.paragraph_depth:
+            self.current.append(data)
+
+
+def fetch_source_text(url: str) -> str:
+    """Fetch the linked reporting so article generation can add grounded context."""
+    try:
+        response = requests.get(
+            url,
+            headers={"User-Agent": USER_AGENT, "Accept": "text/html"},
+            timeout=(10, 25),
+        )
+        response.raise_for_status()
+        if "html" not in response.headers.get("Content-Type", "").lower():
+            return ""
+        parser = _ArticleTextParser()
+        parser.feed(response.text[:2_000_000])
+        preferred = [text for in_region, text in parser.paragraphs if in_region]
+        paragraphs = preferred or [text for _, text in parser.paragraphs]
+        # Avoid boilerplate and tiny fragments; cap prompt size while keeping
+        # enough of the reporting to support a useful, specific explanation.
+        paragraphs = [p for p in paragraphs if len(p.split()) >= 8]
+        return "\n\n".join(paragraphs)[:24000]
+    except (requests.RequestException, ValueError) as exc:
+        print(f"Could not retrieve source article {url}: {type(exc).__name__}.", flush=True)
+        return ""
 
 
 def article_completeness(data: dict[str, Any]) -> tuple[int, int, int]:
@@ -245,18 +311,20 @@ def generate_article(story: dict[str, str]) -> tuple[str, str, list[str], str]:
     groq_key = os.getenv("GROQ_API_KEY")
     if not groq_key:
         raise RuntimeError("GROQ_API_KEY is missing from GitHub Actions secrets.")
-    prompt = f"""Write a useful, reader-first entertainment news analysis using only the source details below.
-Do not invent quotes, facts, dates, motives, reactions, legal outcomes, or confirmation. Attribute reported claims to the named publisher and clearly state what the short source summary does not establish.
-Do not reproduce the source headline or copy its wording. Add context by explaining implications and unanswered questions without inventing details. Avoid sensationalism, keyword stuffing, unsupported claims, and generic filler.
+    prompt = f"""Write an original, reader-first entertainment article that helps a reader understand this specific report.
+Use the source reporting as factual evidence, but do not copy its wording or reproduce long passages. Attribute claims and distinguish confirmed details from speculation. Do not invent quotes, facts, dates, motives, reactions, legal outcomes, or confirmation.
+Explain the event, the relevant context present in the source, why it matters to readers, and what remains unknown. Include concrete details from the reporting throughout. If the available evidence cannot support a useful article, return a JSON object with an empty title and explain that in an empty sections array so publication is blocked. Avoid generic filler, repeated points, and keyword stuffing.
 Return only valid JSON with these keys: title, dek, meta_description, sections, labels.
 title: descriptive, accurate, concise (about 50-65 characters, never misleading).
 dek: one short introductory summary.
 meta_description: accurate search snippet, 140-160 characters.
-sections: array of 3 objects, each with a descriptive heading and 2 substantive paragraphs. Headings should reflect this specific story, not generic SEO headings.
+sections: array of 4 or 5 objects, each with a story-specific heading and 2-3 substantive paragraphs. Each paragraph should contribute a distinct, evidence-based point. Total article body must be at least 450 words, excluding headings, dek, and summary.
 labels: array of 3-5 concise Blogger labels.
 
 Source headline: {story['title']}
 Source summary: {story['description']}
+Source reporting (use as facts, not text to paraphrase sentence by sentence):
+{story.get('source_text', '')}
 Publisher: {story['source'] or urlparse(story['url']).netloc}
 Source URL: {story['url']}
 """
@@ -280,8 +348,8 @@ Source URL: {story['url']}
                         {
                             "role": "user",
                             "content": prompt + (
-                                "\nYour previous response was incomplete. Return all 3 sections, "
-                                "with 2 substantive paragraphs per section and at least 250 article words."
+                                "\nYour previous response was incomplete. Return all 4 or 5 sections, "
+                                "with 4 or 5 story-specific sections, 2-3 substantive paragraphs each, and at least 450 article words."
                                 if attempt > 1 else ""
                             ),
                         },
@@ -306,7 +374,7 @@ Source URL: {story['url']}
             if not isinstance(data, dict):
                 raise TypeError("Groq response JSON was not an object")
             section_count, paragraph_count, word_count = article_completeness(data)
-            if not data.get("title") or section_count < 3 or paragraph_count < 3 or word_count < 220:
+            if not data.get("title") or section_count < 4 or paragraph_count < 8 or word_count < 450:
                 last_error = (
                     f"incomplete article ({section_count} sections, {paragraph_count} paragraphs, "
                     f"{word_count} words)"
@@ -374,7 +442,7 @@ Source URL: {story['url']}
         (heading or fallback_headings[index % len(fallback_headings)], paragraphs)
         for index, (heading, paragraphs) in enumerate(valid_sections)
     ]
-    if not title or len(valid_sections) < 3 or paragraph_count < 3 or article_word_count < 220:
+    if not title or len(valid_sections) < 4 or paragraph_count < 8 or article_word_count < 450:
         raise RuntimeError(
             f"Groq returned an article that is too incomplete to publish "
             f"({len(valid_sections)} sections, {paragraph_count} paragraphs, {article_word_count} words). "
