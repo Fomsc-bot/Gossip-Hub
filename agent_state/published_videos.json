@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-21T15:16:58+00:00",
+  "last_updated_utc": "2026-12-21T16:33:23+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -10405,6 +10405,42 @@
         "2026-12-21T15:16:49+00:00: optimized metadata -> Don Knotts’ 800‑Episode Soap Career: How It Built His Comedy Empire",
         "2026-12-21T15:16:52+00:00: updated custom thumbnail"
       ]
+    },
+    {
+      "video_id": "0yCk1koZ9gs",
+      "format": "short",
+      "title": "Why Charlie Sheen Is Fleeing California #Shorts #Shorts",
+      "description": "Charlie Sheen reveals his desire to leave California for lower‑tax, quieter states, citing traffic, crime and family ties that keep him rooted.\n\nCharlie Sheen Contemplates Leaving California for Low‑Tax States\n\nCharlie Sheen reveals his desire to leave California for lower‑tax, quieter states, citing traffic, crime and family ties that keep him rooted.\n\nRead the full story: https://gossiphubofficial.blogspot.com/2026/12/charlie-sheen-contemplates-leaving.html\n\n#GossipHub #EntertainmentNews #CharlieSheen #CelebrityMoves #Charlie #Sheen",
+      "tags": [
+        "shorts",
+        "gossiphub",
+        "entertainment",
+        "celebrity"
+      ],
+      "source_headline": "Why Charlie Sheen Is Fleeing California #Shorts",
+      "source_url": "",
+      "voice": "",
+      "hook_style": "",
+      "topic_keywords": [],
+      "duration_sec": 0.0,
+      "quality_score": 0,
+      "script_preview": "",
+      "published_at": "2026-12-21T16:33:23+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
     }
   ]
 }
