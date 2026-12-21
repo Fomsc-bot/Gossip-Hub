@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-21T21:00:45+00:00",
+  "last_updated_utc": "2026-12-21T21:15:47+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -10471,6 +10471,53 @@
       "quality_score": 100,
       "script_preview": "What happens when a top comedian steps back into the spotlight to mock a senator's testimony? Tonight, SNL turns the political stage into a punchline, and the world is watching, and it's not just about politics it's a cultural moment. | Pete Davidson, the former cast member known for his razor sharp humor, re enters the show as the Commerce Secretary, delivering lines that cut deeper than any poli",
       "published_at": "2026-12-21T21:00:45+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "A35_NAFPMn4",
+      "format": "short",
+      "title": "Death Riders Almost Killed AEW—Then Saved It #Shorts",
+      "description": "Discover how the Death Riders nearly destroyed AEW, Adam Copeland’s persona shift, and the Dark Order’s chilling transformation. Watch the twists that turned failures into fan favorites! #AEW #Wrestling #DarkOrder #DeathRiders #AdamCopeland\n\nWatch next: https://www.youtube.com/watch?v=25_wd47L1Mc\n\nSource: https://whatculture.com/wwe/8-exact-moments-failed-aew-gimmicks-actually-got-over",
+      "tags": [
+        "AEW",
+        "Death Riders",
+        "Adam Copeland",
+        "Dark Order",
+        "Wrestling",
+        "Gimmick",
+        "Shorts",
+        "Entertainment"
+      ],
+      "source_headline": "8 Exact Moments Failed AEW Gimmicks Actually Got Over",
+      "source_url": "https://whatculture.com/wwe/8-exact-moments-failed-aew-gimmicks-actually-got-over",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "death riders",
+        "aew",
+        "adam copeland",
+        "dark order",
+        "wrestling",
+        "gimmick"
+      ],
+      "duration_sec": 31.82,
+      "quality_score": 100,
+      "script_preview": "What if a WWE superstar s death ride stunt nearly destroyed AEW, but ended up saving it? | The Death Riders chaotic entrance shook the promotion, but their raw energy forced AEW to reinvent its identity. | Meanwhile, Adam Copeland learned to ditch the over the top persona, sparking a new, relatable vibe that fans loved.",
+      "published_at": "2026-12-21T21:15:47+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
