@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-21T07:30:56+00:00",
+  "last_updated_utc": "2026-12-21T09:26:05+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -10273,6 +10273,42 @@
       "quality_score": 100,
       "script_preview": "Did you know 'Avengers: Doomsday' landed the lowest Rotten Tomatoes score in MCU history? | While critics slammed it, the film opened to a record breaking box office, raking in $200M on day one. | What does this mean for Marvel s future? Fans are divided some say it s a sign of a new era, others fear a decline.",
       "published_at": "2026-12-21T07:30:56+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "e_fuj2RLwYE",
+      "format": "short",
+      "title": "GLP-1 Injections: Did Your Skin Lose It Too? #Shorts #Shorts",
+      "description": "GLP‑1 weight‑loss drugs can shrink facial fat, lower collagen and elastin, and cause sagging skin. Experts explain the science, treatments like Sculptra, and wh\n\nGLP‑1 Injections: How Rapid Weight Loss Affects Your Skin and Face\n\nGLP‑1 weight‑loss drugs can shrink facial fat, lower collagen and elastin, and cause sagging skin. Experts explain the science, treatments like Sculptra, and wh\n\nRead the full story: https://gossiphubofficial.blogspot.com/2026/12/glp1-injections-how-rapid-weight-loss.html\n\n#GossipHub #EntertainmentNews #GLP1 #WeightLoss #SkinCare #Aesthetics",
+      "tags": [
+        "shorts",
+        "gossiphub",
+        "entertainment",
+        "celebrity"
+      ],
+      "source_headline": "GLP-1 Injections: Did Your Skin Lose It Too? #Shorts",
+      "source_url": "",
+      "voice": "",
+      "hook_style": "",
+      "topic_keywords": [],
+      "duration_sec": 0.0,
+      "quality_score": 0,
+      "script_preview": "",
+      "published_at": "2026-12-21T09:26:05+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
