@@ -332,12 +332,12 @@ Source URL: {story['url']}
     groq_model = os.getenv("GROQ_MODEL", "openai/gpt-oss-20b").strip()
     last_error = "unknown Groq API error"
     data = None
-    for attempt, delay in enumerate((0, 4, 10), start=1):
+    for attempt, delay in enumerate((0, 4, 10, 18), start=1):
         if delay:
-            print(f"Groq retry {attempt}/3 after {delay}s.", flush=True)
+            print(f"Groq retry {attempt}/4 after {delay}s.", flush=True)
             time.sleep(delay)
         try:
-            print(f"Requesting article generation from Groq model {groq_model} (attempt {attempt}/3)...", flush=True)
+            print(f"Requesting article generation from Groq model {groq_model} (attempt {attempt}/4)...", flush=True)
             response = requests.post(
                 "https://api.groq.com/openai/v1/chat/completions",
                 headers={"Authorization": f"Bearer {groq_key}"},
@@ -348,17 +348,20 @@ Source URL: {story['url']}
                         {
                             "role": "user",
                             "content": prompt + (
-                                "\nYour previous response was incomplete. Return all 4 or 5 sections, "
-                                "with 4 or 5 story-specific sections, 2-3 substantive paragraphs each, and at least 450 article words."
+                                "\nThe last draft did not meet the article length or structure requirement. "
+                                "Return valid JSON with 4 story-specific sections and 2 substantive paragraphs per section. "
+                                "Make the body at least 450 words, with distinct details and no repetition."
                                 if attempt > 1 else ""
                             ),
                         },
                     ],
                     "response_format": {"type": "json_object"},
                     "temperature": 0.5,
-                    "max_completion_tokens": 5000,
+                    # GPT-OSS may spend a substantial portion of its completion
+                    # budget reasoning before emitting the JSON body.
+                    "max_completion_tokens": 8000,
                 },
-                timeout=60,
+                timeout=90,
             )
             # Groq's JSON-constrained output can intermittently reject a
             # completion from GPT-OSS with json_validate_failed. Treat that
@@ -367,6 +370,7 @@ Source URL: {story['url']}
                 response.status_code == 400 and "json_validate_failed" in response.text
             ):
                 last_error = f"Groq HTTP {response.status_code}: {' '.join(response.text.split())[:500]}"
+                print(f"Groq response was not complete ({last_error}); retrying with a fresh completion.", flush=True)
                 continue
             response.raise_for_status()
             raw = response.json()["choices"][0]["message"]["content"]
@@ -395,7 +399,7 @@ Source URL: {story['url']}
             break
     if data is None:
         raise RuntimeError(
-            f"Groq article generation failed after 3 attempts for {groq_model}. "
+            f"Groq article generation failed after 4 attempts for {groq_model}. "
             f"Last error: {last_error}. No Blogger post was created."
         )
     title = clean(data.get("title") or data.get("headline") or story["title"])[:100]
