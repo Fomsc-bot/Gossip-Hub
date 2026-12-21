@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated_utc": "2026-12-21T05:39:05+00:00",
+  "last_updated_utc": "2026-12-21T15:16:58+00:00",
   "preferred_voices": {
     "short": [
       "en-US-AndrewMultilingualNeural",
@@ -19,27 +19,31 @@
   },
   "voice_performance": {
     "en-US-AndrewMultilingualNeural": {
-      "samples": 74,
-      "avg_score": 43.27
+      "samples": 75,
+      "avg_score": 42.6
     },
     "en-US-JennyNeural": {
       "samples": 11,
-      "avg_score": 40.86
+      "avg_score": 173.46
     },
     "en-US-BrianNeural": {
       "samples": 6,
-      "avg_score": 308.68
+      "avg_score": 300.05
     },
     "en-US-GuyNeural": {
       "samples": 4,
-      "avg_score": 12.82
+      "avg_score": 11.26
     },
     "en-US-AriaNeural": {
       "samples": 5,
-      "avg_score": 11.65
+      "avg_score": 11.2
     }
   },
   "winning_keywords": [
+    "ray lui",
+    "age-defying",
+    "leg exercise",
+    "martial arts",
     "haylie",
     "settles",
     "custody",
@@ -50,11 +54,7 @@
     "john wayne",
     "airport",
     "jordan peele",
-    "jenna",
-    "bush",
-    "hager",
-    "when",
-    "adults"
+    "jenna"
   ],
   "avoid_keywords": [],
   "winning_hook_styles": [
@@ -75,153 +75,153 @@
   },
   "queued_followups": [
     {
-      "id": "463a405b",
-      "topic": "Viral Kicked Boy Breaks Silence After Footage Surfaces",
-      "reason": "VIRAL_BREAKOUT (1172 views)",
-      "source_video_id": "K9UK8VRQnCI",
+      "id": "24fa244f",
+      "topic": "Nicky Hilton’s Lobster Salad Scandal: The Shocking Truth",
+      "reason": "VIRAL_BREAKOUT (750 views)",
+      "source_video_id": "tJQc7ATUgkg",
       "format": "long",
       "comments_hint": [],
-      "created_at": "2026-12-21T05:39:04+00:00",
+      "created_at": "2026-12-21T15:16:58+00:00",
       "consumed": false
     },
     {
-      "id": "bbc3d92c",
-      "topic": "Saif Ali Khan's Shocking Photo Reply to 'Absent Father' Rumors",
-      "reason": "VIRAL_BREAKOUT (1024 views)",
-      "source_video_id": "EUZDaAPY8r0",
+      "id": "1c5e4dee",
+      "topic": "Zendaya's Most Insane Look Yet?",
+      "reason": "VIRAL_BREAKOUT (947 views)",
+      "source_video_id": "Xpyq_Xwq88w",
       "format": "long",
       "comments_hint": [],
-      "created_at": "2026-12-21T05:39:04+00:00",
+      "created_at": "2026-12-21T15:16:58+00:00",
       "consumed": false
     },
     {
-      "id": "86d8ecee",
-      "topic": "Nicky’s Lobster Salad Scandal: Kathy’s Shocking Response",
-      "reason": "VIRAL_BREAKOUT (966 views)",
-      "source_video_id": "xT25H6weTxA",
+      "id": "1e464d9d",
+      "topic": "Jake Reiner's Wedding Shock: Secret Twin Revealed",
+      "reason": "VIRAL_BREAKOUT (348 views)",
+      "source_video_id": "nIqBfs7jwek",
       "format": "long",
       "comments_hint": [],
-      "created_at": "2026-12-21T05:39:04+00:00",
+      "created_at": "2026-12-21T15:16:58+00:00",
       "consumed": false
     },
     {
-      "id": "b16afe52",
-      "topic": "Is Harry Clinging to the Crown? Meghan Wants a New Path",
-      "reason": "VIRAL_BREAKOUT (912 views)",
-      "source_video_id": "YnUXAkSZEKs",
+      "id": "7c0b3736",
+      "topic": "Dionne Warwick's Secret Elvis Deal That Changed Music",
+      "reason": "VIRAL_BREAKOUT (621 views)",
+      "source_video_id": "PVX0_L4f2Uk",
       "format": "long",
       "comments_hint": [],
-      "created_at": "2026-12-21T05:39:04+00:00",
+      "created_at": "2026-12-21T15:16:58+00:00",
       "consumed": false
     },
     {
-      "id": "aa15c9d0",
-      "topic": "Kelly Clarkson's Shocking Grief Hack for Her Kids",
-      "reason": "VIRAL_BREAKOUT (926 views)",
-      "source_video_id": "MjsQaLFXSqg",
+      "id": "bb37f567",
+      "topic": "Marvel Honors Patrick Stewart—And A Surprise in Avengers: Doomsday",
+      "reason": "VIRAL_BREAKOUT (412 views)",
+      "source_video_id": "y_qMksE2WzQ",
       "format": "long",
       "comments_hint": [],
-      "created_at": "2026-12-21T05:39:04+00:00",
+      "created_at": "2026-12-21T15:16:58+00:00",
       "consumed": false
     },
     {
-      "id": "10d94be4",
-      "topic": "Sussexes Hit: 'Box‑Office Poison' Label Sparks Memoir Fallout",
-      "reason": "VIRAL_BREAKOUT (968 views)",
-      "source_video_id": "4fuh75ySGAo",
+      "id": "38749ee4",
+      "topic": "Stylist Gone Wrong? Korean Idol's Outfit Sparks Outrage",
+      "reason": "VIRAL_BREAKOUT (891 views)",
+      "source_video_id": "ijNnebI2bG8",
       "format": "long",
       "comments_hint": [],
-      "created_at": "2026-12-21T05:39:04+00:00",
+      "created_at": "2026-12-21T15:16:58+00:00",
       "consumed": false
     },
     {
-      "id": "ad96cbf2",
-      "topic": "Sussexes Excluded: King Charles' Secret Christmas Lunch",
-      "reason": "VIRAL_BREAKOUT (981 views)",
-      "source_video_id": "k20WAzB5Qj4",
+      "id": "36bc615d",
+      "topic": "Royal Christmas Surprise: Meghan & Harry’s Cozy Holiday Card",
+      "reason": "VIRAL_BREAKOUT (456 views)",
+      "source_video_id": "VQnfikUhCRk",
       "format": "long",
       "comments_hint": [],
-      "created_at": "2026-12-21T05:39:04+00:00",
+      "created_at": "2026-12-21T15:16:58+00:00",
       "consumed": false
     },
     {
-      "id": "3784f2c7",
-      "topic": "Did Taylor Swift Just Redefine Celebrity Style?",
-      "reason": "VIRAL_BREAKOUT (929 views)",
-      "source_video_id": "XOkBT0P_PjI",
-      "format": "long",
-      "comments_hint": [],
-      "created_at": "2026-12-21T05:39:04+00:00",
-      "consumed": false
-    },
-    {
-      "id": "54385a69",
-      "topic": "Sussexes Visit Royal Wedding Site, Skip King Charles",
-      "reason": "VIRAL_BREAKOUT (928 views)",
-      "source_video_id": "Bko9XijQ_iU",
-      "format": "long",
-      "comments_hint": [],
-      "created_at": "2026-12-21T05:39:04+00:00",
-      "consumed": false
-    },
-    {
-      "id": "fc3436c3",
-      "topic": "Did the Russo Brothers Leak the Next Marvel Secret?",
+      "id": "919b14b3",
+      "topic": "Meghan Markle’s Secret TV Mentors?",
       "reason": "VIRAL_BREAKOUT (957 views)",
-      "source_video_id": "bC99m4uvDKY",
+      "source_video_id": "Td_6acDxdBE",
       "format": "long",
       "comments_hint": [],
-      "created_at": "2026-12-21T05:39:04+00:00",
+      "created_at": "2026-12-21T15:16:58+00:00",
       "consumed": false
     },
     {
-      "id": "be214061",
-      "topic": "Matt Reeves Is Remaking This 1987 Sci-Fi Horror Classic",
-      "reason": "VIRAL_BREAKOUT (894 views)",
-      "source_video_id": "YP2m6yuI31s",
+      "id": "2f3b0148",
+      "topic": "BOYNEXTDOOR's Viral Clip: Is It Hype or Disaster?",
+      "reason": "VIRAL_BREAKOUT (1217 views)",
+      "source_video_id": "g9i83nKsmpY",
       "format": "long",
       "comments_hint": [],
-      "created_at": "2026-12-21T05:39:04+00:00",
+      "created_at": "2026-12-21T15:16:58+00:00",
       "consumed": false
     },
     {
-      "id": "bc40ee54",
-      "topic": "Florence Aquino's Sudden Death: What We Know",
-      "reason": "VIRAL_BREAKOUT (1148 views)",
-      "source_video_id": "BelUkYlhSNY",
+      "id": "83d45b2a",
+      "topic": "Sussexes Denied a UK Home—What Happens Next?",
+      "reason": "VIRAL_BREAKOUT (906 views)",
+      "source_video_id": "9VOT8LoBwzQ",
       "format": "long",
       "comments_hint": [],
-      "created_at": "2026-12-21T05:39:04+00:00",
+      "created_at": "2026-12-21T15:16:58+00:00",
       "consumed": false
     },
     {
-      "id": "44da3976",
-      "topic": "Simu Liu Teaches Angelina Jolie How to Play League of Legends",
-      "reason": "VIRAL_BREAKOUT (576 views)",
-      "source_video_id": "b7EiVEVxY9M",
+      "id": "2348a0a8",
+      "topic": "Archewell's $5M Deficit: Royal Charity in Crisis",
+      "reason": "VIRAL_BREAKOUT (797 views)",
+      "source_video_id": "9qGEOdpLTU8",
       "format": "long",
       "comments_hint": [],
-      "created_at": "2026-12-21T05:39:04+00:00",
+      "created_at": "2026-12-21T15:16:58+00:00",
       "consumed": false
     },
     {
-      "id": "68eee10b",
-      "topic": "What Regret Did Nick Cannon Reveal After Zen's Death?",
+      "id": "c1feadab",
+      "topic": "Nick Cannon's Shocking Reason Mariah Carey Left Him",
+      "reason": "VIRAL_BREAKOUT (1003 views)",
+      "source_video_id": "4SdaqFVDXBw",
+      "format": "long",
+      "comments_hint": [],
+      "created_at": "2026-12-21T15:16:58+00:00",
+      "consumed": false
+    },
+    {
+      "id": "f3d68786",
+      "topic": "Royal Family's Dubai Escape: What They’re Really After?",
+      "reason": "VIRAL_BREAKOUT (696 views)",
+      "source_video_id": "gq8ZIecvwXE",
+      "format": "long",
+      "comments_hint": [],
+      "created_at": "2026-12-21T15:16:58+00:00",
+      "consumed": false
+    },
+    {
+      "id": "d4fab50f",
+      "topic": "Jon Favreau Exposes Robert Downey Jr's Secret",
+      "reason": "VIRAL_BREAKOUT (644 views)",
+      "source_video_id": "RVSLUf8xeK8",
+      "format": "long",
+      "comments_hint": [],
+      "created_at": "2026-12-21T15:16:58+00:00",
+      "consumed": false
+    },
+    {
+      "id": "19b64e73",
+      "topic": "Avengers: Doomsday's Shocking Lowest Score – Fans React",
       "reason": "VIRAL_BREAKOUT (327 views)",
-      "source_video_id": "HBEfzxUXJ2A",
+      "source_video_id": "lEmJv6aSaKY",
       "format": "long",
       "comments_hint": [],
-      "created_at": "2026-12-21T05:39:04+00:00",
-      "consumed": false
-    },
-    {
-      "id": "f55f4a6b",
-      "topic": "Royal Family’s Secret California Christmas Trip",
-      "reason": "VIRAL_BREAKOUT (391 views)",
-      "source_video_id": "T4nnIzu8re8",
-      "format": "long",
-      "comments_hint": [],
-      "created_at": "2026-12-21T05:39:04+00:00",
+      "created_at": "2026-12-21T15:16:58+00:00",
       "consumed": false
     }
   ],
@@ -233,9 +233,9 @@
   ],
   "last_bonus_dispatch_utc": "2026-12-21T05:39:05+00:00",
   "channel_summary": {
-    "total_tracked": 210,
+    "total_tracked": 214,
     "median_views": 76,
-    "median_views_per_hour": 0.44,
+    "median_views_per_hour": 0.48,
     "top_video_id": "25_wd47L1Mc",
     "top_video_title": "Prince Harry And Meghan Kids' American Accents Revealed #Shorts #Shorts"
   }
