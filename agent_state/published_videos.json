@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-22T18:56:34+00:00",
+  "last_updated_utc": "2026-12-22T19:33:50+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -11100,6 +11100,52 @@
       "quality_score": 100,
       "script_preview": "What if the city s hottest fitness craze hides a dark secret? Amazon s new doc Spin Wars drops Dec. 22, promising to lift the curtain on SoulCycle s glitter glam façade. Stay tuned this isn t just a workout story; it s a battle for the soul of NYC. | Founded by former tri athlete Emily Weiss, SoulCycle promised community and transformation. Within months, the studio s six pack instructors became o",
       "published_at": "2026-12-22T18:56:34+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "JhzB-bcdXYk",
+      "format": "short",
+      "title": "How a Guwahati Gunman Took Down Ekta Kapoor's Office #Shorts",
+      "description": "Delhi Police arrest gunman behind Ekta Kapoor office shootout. Learn how the case unfolded from Guwahati to Mumbai and the role of logistical support. #Gunman #Shootout #MumbaiCrime #EktaKapoor #BalajiTelefilms #DelhiPolice\n\nWatch next: https://www.youtube.com/watch?v=25_wd47L1Mc\n\nSource: https://m.rediff.com/news/report/balaji-telefilms-firing-three-accused-nabbed-from-mp-one-in-assam/20261222.htm",
+      "tags": [
+        "shorts",
+        "Gunman",
+        "Shootout",
+        "EktaKapoor",
+        "BalajiTelefilms",
+        "MumbaiCrime",
+        "DelhiPolice",
+        "Arrest",
+        "CrimeNews"
+      ],
+      "source_headline": "Man who fired outside Ekta Kapoor's Mumbai office arrested",
+      "source_url": "https://m.rediff.com/news/report/balaji-telefilms-firing-three-accused-nabbed-from-mp-one-in-assam/20261222.htm",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "gunman",
+        "shootout",
+        "police",
+        "mumbai"
+      ],
+      "duration_sec": 32.16,
+      "quality_score": 100,
+      "script_preview": "What if the gunman behind Ekta Kapoor's office shootout is caught in a faraway city? | Delhi Police swooped on Himanshu Pali, the main shooter, in Guwahati. He fired at Balaji Telefilms office in Mumbai. | Meanwhile, Mumbai Crime Branch nabbed three others in Madhya Pradesh, accused of logistical support for the shooting.",
+      "published_at": "2026-12-22T19:33:50+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
