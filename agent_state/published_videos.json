@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-22T00:35:07+00:00",
+  "last_updated_utc": "2026-12-22T01:15:21+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -10682,6 +10682,52 @@
         "checked_at": "2026-12-22T00:34:43+00:00"
       },
       "performance_tier": "STEADY",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "PQWSECmFnWU",
+      "format": "short",
+      "title": "Olivia Rodrigo Beats Taylor Swift: Billboard 200 Showdown! #Shorts",
+      "description": "Olivia Rodrigo just outperformed Taylor Swift, taking the number one spot on the Billboard 200. Find out how her new album eclipsed Swift’s 'The Life of a Showgirl'. #OliviaRodrigo #TaylorSwift #Billboard200 #MusicNews\n\nWatch next: https://www.youtube.com/watch?v=25_wd47L1Mc\n\nSource: https://www.the-independent.com/arts-entertainment/music/news/olivia-rodrigo-taylor-swift-record-b3106405.html",
+      "tags": [
+        "shorts",
+        "Olivia Rodrigo",
+        "Taylor Swift",
+        "Billboard 200",
+        "album record",
+        "pop music",
+        "chart battle",
+        "music news",
+        "celebrity rivalry"
+      ],
+      "source_headline": "Olivia Rodrigo beats Taylor Swift to claim number one album record",
+      "source_url": "https://www.the-independent.com/arts-entertainment/music/news/olivia-rodrigo-taylor-swift-record-b3106405.html",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "olivia rodrigo",
+        "taylor swift",
+        "billboard 200",
+        "album record"
+      ],
+      "duration_sec": 27.26,
+      "quality_score": 100,
+      "script_preview": "Olivia Rodrigo just smashed Taylor Swift s record here s how. | Her new album, 'You Seem Pretty Sad for a Girl So in Love', topped the Billboard 200, leaving Swift s 'The Life of a Showgirl' in the dust. | It s the first time a single artist has dethroned another in a head to head battle on the charts, and the numbers are staggering.",
+      "published_at": "2026-12-22T01:15:21+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
       "metadata_revisions": 0,
       "last_optimized_at": "",
       "engagement_comment_posted": false,
