@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated_utc": "2026-12-22T13:59:20+00:00",
+  "last_updated_utc": "2026-12-22T23:05:30+00:00",
   "preferred_voices": {
     "short": [
       "en-US-AndrewMultilingualNeural",
@@ -19,32 +19,32 @@
   },
   "voice_performance": {
     "en-US-AndrewMultilingualNeural": {
-      "samples": 79,
-      "avg_score": 40.27
+      "samples": 81,
+      "avg_score": 39.16
     },
     "en-US-JennyNeural": {
       "samples": 11,
-      "avg_score": 82.15
+      "avg_score": 81.85
     },
     "en-US-BrianNeural": {
-      "samples": 8,
-      "avg_score": 220.45
+      "samples": 9,
+      "avg_score": 195.24
     },
     "en-US-GuyNeural": {
       "samples": 5,
-      "avg_score": 9.24
+      "avg_score": 10.8
     },
     "en-US-AriaNeural": {
       "samples": 5,
-      "avg_score": 10.4
+      "avg_score": 10.15
     }
   },
   "winning_keywords": [
-    "battle",
     "haylie",
     "settles",
     "custody",
     "duff",
+    "battle",
     "ray lui",
     "age-defying",
     "leg exercise",
@@ -75,153 +75,153 @@
   },
   "queued_followups": [
     {
-      "id": "c702d9e4",
-      "topic": "Saif Ali Khan's Shocking Photo Reply to 'Absent Father' Rumors",
-      "reason": "VIRAL_BREAKOUT (1024 views)",
-      "source_video_id": "EUZDaAPY8r0",
+      "id": "f8916181",
+      "topic": "Did Taylor Swift Just Redefine Celebrity Style?",
+      "reason": "VIRAL_BREAKOUT (929 views)",
+      "source_video_id": "XOkBT0P_PjI",
       "format": "long",
       "comments_hint": [],
-      "created_at": "2026-12-22T13:59:19+00:00",
+      "created_at": "2026-12-22T23:05:30+00:00",
       "consumed": false
     },
     {
-      "id": "db4fe682",
-      "topic": "Nicky’s Lobster Salad Scandal: Kathy’s Shocking Response",
-      "reason": "VIRAL_BREAKOUT (966 views)",
-      "source_video_id": "xT25H6weTxA",
+      "id": "394c8861",
+      "topic": "Sussexes Visit Royal Wedding Site, Skip King Charles",
+      "reason": "VIRAL_BREAKOUT (932 views)",
+      "source_video_id": "Bko9XijQ_iU",
       "format": "long",
       "comments_hint": [],
-      "created_at": "2026-12-22T13:59:19+00:00",
+      "created_at": "2026-12-22T23:05:30+00:00",
       "consumed": false
     },
     {
-      "id": "aefdeba0",
-      "topic": "Marvel Honors Patrick Stewart—And A Surprise in Avengers: Doomsday",
-      "reason": "VIRAL_BREAKOUT (413 views)",
-      "source_video_id": "y_qMksE2WzQ",
-      "format": "long",
-      "comments_hint": [],
-      "created_at": "2026-12-22T13:59:19+00:00",
-      "consumed": false
-    },
-    {
-      "id": "a37d4ecc",
-      "topic": "Stylist Gone Wrong? Korean Idol's Outfit Sparks Outrage",
-      "reason": "VIRAL_BREAKOUT (893 views)",
-      "source_video_id": "ijNnebI2bG8",
-      "format": "long",
-      "comments_hint": [],
-      "created_at": "2026-12-22T13:59:19+00:00",
-      "consumed": false
-    },
-    {
-      "id": "e937bf68",
-      "topic": "Royal Christmas Surprise: Meghan & Harry’s Cozy Holiday Card",
-      "reason": "VIRAL_BREAKOUT (456 views)",
-      "source_video_id": "VQnfikUhCRk",
-      "format": "long",
-      "comments_hint": [],
-      "created_at": "2026-12-22T13:59:19+00:00",
-      "consumed": false
-    },
-    {
-      "id": "93b6b6c1",
-      "topic": "Meghan Markle’s Secret TV Mentors?",
+      "id": "f22a5421",
+      "topic": "Did the Russo Brothers Leak the Next Marvel Secret?",
       "reason": "VIRAL_BREAKOUT (957 views)",
-      "source_video_id": "Td_6acDxdBE",
+      "source_video_id": "bC99m4uvDKY",
       "format": "long",
       "comments_hint": [],
-      "created_at": "2026-12-22T13:59:19+00:00",
+      "created_at": "2026-12-22T23:05:30+00:00",
       "consumed": false
     },
     {
-      "id": "54f72a1a",
-      "topic": "BOYNEXTDOOR's Viral Clip: Is It Hype or Disaster?",
-      "reason": "VIRAL_BREAKOUT (1224 views)",
-      "source_video_id": "g9i83nKsmpY",
+      "id": "e402e5bb",
+      "topic": "Matt Reeves Is Remaking This 1987 Sci-Fi Horror Classic",
+      "reason": "VIRAL_BREAKOUT (899 views)",
+      "source_video_id": "YP2m6yuI31s",
       "format": "long",
       "comments_hint": [],
-      "created_at": "2026-12-22T13:59:19+00:00",
+      "created_at": "2026-12-22T23:05:30+00:00",
       "consumed": false
     },
     {
-      "id": "2164938c",
-      "topic": "Sussexes Denied a UK Home—What Happens Next?",
-      "reason": "VIRAL_BREAKOUT (907 views)",
-      "source_video_id": "9VOT8LoBwzQ",
+      "id": "777662b6",
+      "topic": "Florence Aquino's Sudden Death: What We Know",
+      "reason": "VIRAL_BREAKOUT (1328 views)",
+      "source_video_id": "BelUkYlhSNY",
       "format": "long",
       "comments_hint": [],
-      "created_at": "2026-12-22T13:59:19+00:00",
+      "created_at": "2026-12-22T23:05:30+00:00",
       "consumed": false
     },
     {
-      "id": "ff01c0c8",
-      "topic": "Archewell's $5M Deficit: Royal Charity in Crisis",
-      "reason": "VIRAL_BREAKOUT (799 views)",
-      "source_video_id": "9qGEOdpLTU8",
+      "id": "3249f134",
+      "topic": "Simu Liu Teaches Angelina Jolie How to Play League of Legends",
+      "reason": "VIRAL_BREAKOUT (948 views)",
+      "source_video_id": "b7EiVEVxY9M",
       "format": "long",
       "comments_hint": [],
-      "created_at": "2026-12-22T13:59:19+00:00",
+      "created_at": "2026-12-22T23:05:30+00:00",
       "consumed": false
     },
     {
-      "id": "fbf9f801",
-      "topic": "Nick Cannon's Shocking Reason Mariah Carey Left Him",
-      "reason": "VIRAL_BREAKOUT (1004 views)",
-      "source_video_id": "4SdaqFVDXBw",
+      "id": "7a03d402",
+      "topic": "SNL's Commerce Secretary? Pete Davidson's Senate Shock!",
+      "reason": "VIRAL_BREAKOUT (300 views)",
+      "source_video_id": "mgJnTAB1J1A",
       "format": "long",
       "comments_hint": [],
-      "created_at": "2026-12-22T13:59:19+00:00",
+      "created_at": "2026-12-22T23:05:30+00:00",
       "consumed": false
     },
     {
-      "id": "13f48f5d",
-      "topic": "Royal Family's Dubai Escape: What They’re Really After?",
-      "reason": "VIRAL_BREAKOUT (705 views)",
-      "source_video_id": "gq8ZIecvwXE",
+      "id": "6a247a7e",
+      "topic": "What Regret Did Nick Cannon Reveal After Zen's Death?",
+      "reason": "VIRAL_BREAKOUT (959 views)",
+      "source_video_id": "HBEfzxUXJ2A",
       "format": "long",
       "comments_hint": [],
-      "created_at": "2026-12-22T13:59:19+00:00",
+      "created_at": "2026-12-22T23:05:30+00:00",
       "consumed": false
     },
     {
-      "id": "b76fc6b5",
-      "topic": "Jon Favreau Exposes Robert Downey Jr's Secret",
-      "reason": "VIRAL_BREAKOUT (950 views)",
-      "source_video_id": "RVSLUf8xeK8",
+      "id": "1111100c",
+      "topic": "Pete Davidson's Shocking SNL Return Sparks Senate Chaos",
+      "reason": "VIRAL_BREAKOUT (307 views)",
+      "source_video_id": "wl9LU-jmgBE",
       "format": "long",
       "comments_hint": [],
-      "created_at": "2026-12-22T13:59:19+00:00",
+      "created_at": "2026-12-22T23:05:30+00:00",
       "consumed": false
     },
     {
-      "id": "8e437f80",
-      "topic": "Avengers: Doomsday's Shocking Lowest Score – Fans React",
-      "reason": "VIRAL_BREAKOUT (655 views)",
-      "source_video_id": "lEmJv6aSaKY",
+      "id": "d2a5e6bc",
+      "topic": "Royal Family’s Secret California Christmas Trip",
+      "reason": "VIRAL_BREAKOUT (980 views)",
+      "source_video_id": "T4nnIzu8re8",
       "format": "long",
       "comments_hint": [],
-      "created_at": "2026-12-22T13:59:19+00:00",
+      "created_at": "2026-12-22T23:05:30+00:00",
       "consumed": false
     },
     {
-      "id": "087ff82f",
-      "topic": "Olivia Rodrigo Beats Taylor Swift: Billboard 200 Showdown!",
-      "reason": "VIRAL_BREAKOUT (522 views)",
-      "source_video_id": "PQWSECmFnWU",
+      "id": "14cbbbcf",
+      "topic": "Why Charlie Sheen Is Fleeing California",
+      "reason": "VIRAL_BREAKOUT (704 views)",
+      "source_video_id": "0yCk1koZ9gs",
       "format": "long",
       "comments_hint": [],
-      "created_at": "2026-12-22T13:59:19+00:00",
+      "created_at": "2026-12-22T23:05:30+00:00",
       "consumed": false
     },
     {
-      "id": "01e28aba",
-      "topic": "Will Dune 3 Push U.S. Box Office Past $10B? Find Out",
-      "reason": "VIRAL_BREAKOUT (69 views)",
-      "source_video_id": "jhe5X7we66A",
+      "id": "004b87e4",
+      "topic": "Death Riders Almost Killed AEW—Then Saved It",
+      "reason": "VIRAL_BREAKOUT (417 views)",
+      "source_video_id": "A35_NAFPMn4",
       "format": "long",
       "comments_hint": [],
-      "created_at": "2026-12-22T13:59:19+00:00",
+      "created_at": "2026-12-22T23:05:30+00:00",
+      "consumed": false
+    },
+    {
+      "id": "20ac28a3",
+      "topic": "Did Avengers: Doomsday Break Every Record?",
+      "reason": "VIRAL_BREAKOUT (686 views)",
+      "source_video_id": "-GTnvGhGw7k",
+      "format": "long",
+      "comments_hint": [],
+      "created_at": "2026-12-22T23:05:30+00:00",
+      "consumed": false
+    },
+    {
+      "id": "7a0ddbd3",
+      "topic": "Michael Bolton’s Secret 3-Year Health Battle",
+      "reason": "VIRAL_BREAKOUT (170 views)",
+      "source_video_id": "i2UBCt31214",
+      "format": "long",
+      "comments_hint": [],
+      "created_at": "2026-12-22T23:05:30+00:00",
+      "consumed": false
+    },
+    {
+      "id": "e423bb3b",
+      "topic": "Nicky Hilton's Nanny Reveals Shocking Lobster Salad Cover-Up",
+      "reason": "VIRAL_BREAKOUT (48 views)",
+      "source_video_id": "VfYvUzkCtfg",
+      "format": "long",
+      "comments_hint": [],
+      "created_at": "2026-12-22T23:05:30+00:00",
       "consumed": false
     }
   ],
@@ -233,9 +233,9 @@
   ],
   "last_bonus_dispatch_utc": "2026-12-22T13:59:20+00:00",
   "channel_summary": {
-    "total_tracked": 227,
+    "total_tracked": 233,
     "median_views": 72,
-    "median_views_per_hour": 0.49,
+    "median_views_per_hour": 0.46,
     "top_video_id": "25_wd47L1Mc",
     "top_video_title": "Prince Harry And Meghan Kids' American Accents Revealed #Shorts #Shorts"
   }
