@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-22T01:15:21+00:00",
+  "last_updated_utc": "2026-12-22T02:36:46+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -10718,6 +10718,56 @@
       "quality_score": 100,
       "script_preview": "Olivia Rodrigo just smashed Taylor Swift s record here s how. | Her new album, 'You Seem Pretty Sad for a Girl So in Love', topped the Billboard 200, leaving Swift s 'The Life of a Showgirl' in the dust. | It s the first time a single artist has dethroned another in a head to head battle on the charts, and the numbers are staggering.",
       "published_at": "2026-12-22T01:15:21+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "PfYwIvN4At8",
+      "format": "long",
+      "title": "Aliens' actor dies at 86, family pays tribute — The Untold Story",
+      "description": "Aliens' actor dies at 86, family pays tribute\n\nLance Henriksen, who brought an android to life in \"Aliens\" and explored the minds of killers on \"Millennium,\" has died at 86.\nWatch our trending video: https://www.youtube.com/watch?v=25_wd47L1Mc\n\nSource: https://www.usatoday.com/story/entertainment/movies/2026/12/21/lance-henriksen-death-aliens-movies/93330284007/\n\n#GossipHub #CelebrityNews #EntertainmentNews #Hollywood",
+      "tags": [
+        "aliens",
+        "actor",
+        "dies",
+        "family",
+        "pays",
+        "tribute",
+        "gossip hub",
+        "celebrity news",
+        "entertainment",
+        "viral",
+        "news update"
+      ],
+      "source_headline": "Aliens' actor dies at 86, family pays tribute",
+      "source_url": "https://www.usatoday.com/story/entertainment/movies/2026/12/21/lance-henriksen-death-aliens-movies/93330284007/",
+      "voice": "en-US-BrianNeural",
+      "hook_style": "breaking_insider",
+      "topic_keywords": [
+        "Aliens",
+        "actor",
+        "dies",
+        "family",
+        "pays",
+        "tribute"
+      ],
+      "duration_sec": 0.0,
+      "quality_score": 90,
+      "script_preview": "Everyone is talking about this right now, and for good reason. Today on Gossip Hub, we are breaking down why Aliens' actor dies at 86, family pays tribute. | Lance Henriksen, who brought an android to life in \"Aliens\" and explored the minds of killers on \"Millennium,\" has died at 86. | Fans across social media immediately started connecting the dots, pointing out how fast this situation escalated ",
+      "published_at": "2026-12-22T02:36:46+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
