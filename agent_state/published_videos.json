@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-22T13:59:20+00:00",
+  "last_updated_utc": "2026-12-22T14:48:44+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -11034,6 +11034,42 @@
       "actions_taken": [
         "2026-12-22T13:59:19+00:00: optimized metadata -> Avengers: Secret Wars Could Rewrite Marvel History #Shorts"
       ]
+    },
+    {
+      "video_id": "71gvjv3jbyM",
+      "format": "short",
+      "title": "Heather Locklear's Closet Battle with Tom Cruise Revealed! #Shorts #Shorts",
+      "description": "Heather Locklear talks about hiding in a closet to avoid Tom Cruise during a 1980s audition, revealing a sweet but non‑romantic teenage friendship.\n\nHeather Locklear Shares Closet Hide‑and‑Seek With Tom Cruise\n\nHeather Locklear talks about hiding in a closet to avoid Tom Cruise during a 1980s audition, revealing a sweet but non‑romantic teenage friendship.\n\nRead the full story: https://gossiphubofficial.blogspot.com/2026/12/heather-locklear-shares-closet.html\n\n#GossipHub #EntertainmentNews #Hollywood #Celebrity #Entertainment #TomCruise",
+      "tags": [
+        "shorts",
+        "gossiphub",
+        "entertainment",
+        "celebrity"
+      ],
+      "source_headline": "Heather Locklear's Closet Battle with Tom Cruise Revealed! #Shorts",
+      "source_url": "",
+      "voice": "",
+      "hook_style": "",
+      "topic_keywords": [],
+      "duration_sec": 0.0,
+      "quality_score": 0,
+      "script_preview": "",
+      "published_at": "2026-12-22T14:48:44+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
     }
   ]
 }
