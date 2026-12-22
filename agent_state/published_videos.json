@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-22T19:33:50+00:00",
+  "last_updated_utc": "2026-12-22T20:42:39+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -11146,6 +11146,51 @@
       "quality_score": 100,
       "script_preview": "What if the gunman behind Ekta Kapoor's office shootout is caught in a faraway city? | Delhi Police swooped on Himanshu Pali, the main shooter, in Guwahati. He fired at Balaji Telefilms office in Mumbai. | Meanwhile, Mumbai Crime Branch nabbed three others in Madhya Pradesh, accused of logistical support for the shooting.",
       "published_at": "2026-12-22T19:33:50+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "VfYvUzkCtfg",
+      "format": "short",
+      "title": "Nicky Hilton's Nanny Reveals Shocking Lobster Salad Cover-Up #Shorts",
+      "description": "Nicky Hilton’s former nanny drops a jaw‑dropping confession about the viral lobster salad drama. Find out how a childcare specialist turned the tables in this celebrity kitchen showdown. #NickyHilton #LobsterSalad #CelebrityNews #Shorts\n\nWatch next: https://www.youtube.com/watch?v=25_wd47L1Mc\n\nSource: https://pagesix.com/2026/12/21/celebrity-news/nicky-hiltons-former-nanny-issues-surprising-response-to-viral-lobster-salad-drama/",
+      "tags": [
+        "Nicky Hilton",
+        "Nanny",
+        "Lobster Salad",
+        "Celebrity Scandal",
+        "Viral Video",
+        "Childcare Specialist",
+        "Food Drama",
+        "Shorts"
+      ],
+      "source_headline": "Nicky Hilton’s former nanny issues surprising response to viral lobster salad drama - Page Six",
+      "source_url": "https://pagesix.com/2026/12/21/celebrity-news/nicky-hiltons-former-nanny-issues-surprising-response-to-viral-lobster-salad-drama/",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "nanny",
+        "lobster salad",
+        "viral scandal",
+        "childcare specialist"
+      ],
+      "duration_sec": 27.78,
+      "quality_score": 100,
+      "script_preview": "What if the person who raised a future star turns the tables on a viral food feud? | After Nicky Hilton's baby was born, her nanny an expert childcare specialist found herself embroiled in a lobster salad scandal that swept the internet. | When the nanny posted her side of the story, viewers were shocked she claimed the salad was a setup to expose a deeper conspiracy.",
+      "published_at": "2026-12-22T20:42:39+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
