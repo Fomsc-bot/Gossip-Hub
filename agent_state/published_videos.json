@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-22T10:26:41+00:00",
+  "last_updated_utc": "2026-12-22T12:23:00+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -10897,6 +10897,42 @@
       "quality_score": 100,
       "script_preview": "Lance Henriksen, the iconic 'Aliens' star, just died at 86 and the story that shocked everyone. | Henriksen, famed for his chilling role in the alien film and the thriller series 'Millennium,' left fans stunned. | The cause of death hasn't been released yet, but insiders say there were unusual circumstances.",
       "published_at": "2026-12-22T10:26:41+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "i2UBCt31214",
+      "format": "short",
+      "title": "Michael Bolton’s Secret 3-Year Health Battle #Shorts #Shorts",
+      "description": "Grammy winner Michael Bolton is reportedly in critical condition after a glioblastoma diagnosis in 2023. Family, friends and doctors share his rapid decline.\n\nMichael Bolton’s 3‑Year Battle with Brain Cancer\n\nGrammy winner Michael Bolton is reportedly in critical condition after a glioblastoma diagnosis in 2023. Family, friends and doctors share his rapid decline.\n\nRead the full story: https://gossiphubofficial.blogspot.com/2026/12/michael-boltons-3year-battle-with-brain.html\n\n#GossipHub #EntertainmentNews #MichaelBolton #BrainCancer #CelebrityHealth #Music",
+      "tags": [
+        "shorts",
+        "gossiphub",
+        "entertainment",
+        "celebrity"
+      ],
+      "source_headline": "Michael Bolton’s Secret 3-Year Health Battle #Shorts",
+      "source_url": "",
+      "voice": "",
+      "hook_style": "",
+      "topic_keywords": [],
+      "duration_sec": 0.0,
+      "quality_score": 0,
+      "script_preview": "",
+      "published_at": "2026-12-22T12:23:00+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
