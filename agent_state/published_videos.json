@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-22T23:05:30+00:00",
+  "last_updated_utc": "2026-12-22T23:42:57+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -11323,6 +11323,52 @@
       "actions_taken": [
         "2026-12-22T23:05:21+00:00: optimized metadata -> Doomsday's Hidden Post-Credit Scene Finally Added to All Shows #Shorts"
       ]
+    },
+    {
+      "video_id": "JCiPckjoc7Y",
+      "format": "short",
+      "title": "Shocking Truth: Why Frankie Valli Died #Shorts",
+      "description": "The legendary Frankie Valli’s cause of death finally revealed. Find out what happened during his final days in Los Angeles. #FrankieValli #FourSeasons #CauseOfDeath #MusicLegend\n\nWatch next: https://www.youtube.com/watch?v=25_wd47L1Mc\n\nSource: https://www.usatoday.com/story/entertainment/music/2026/12/21/frankie-valli-cause-of-death-four-seasons/93336009007/",
+      "tags": [
+        "shorts",
+        "Frankie Valli",
+        "Four Seasons",
+        "Cause of Death",
+        "Music News",
+        "Los Angeles",
+        "Celebrity Death",
+        "Music History",
+        "Entertainment"
+      ],
+      "source_headline": "Frankie Valli's cause of death revealed - USA Today",
+      "source_url": "https://www.usatoday.com/story/entertainment/music/2026/12/21/frankie-valli-cause-of-death-four-seasons/93336009007/",
+      "voice": "en-US-AriaNeural",
+      "hook_style": "shock_reveal",
+      "topic_keywords": [
+        "frankie valli",
+        "four seasons",
+        "cause of death",
+        "la hospitalization"
+      ],
+      "duration_sec": 29.7,
+      "quality_score": 100,
+      "script_preview": "Frankie Valli s death mystery finally cracked here s the shocking truth. | After a sudden hospitalization in Los Angeles, the Four Seasons icon was rushed to the hospital. The cause? It s not what you d expect. | The doctor s note said it was a sudden heart event, but rumors swirl about a hidden condition.",
+      "published_at": "2026-12-22T23:42:57+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
     }
   ]
 }
