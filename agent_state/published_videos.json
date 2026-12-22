@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-22T14:48:44+00:00",
+  "last_updated_utc": "2026-12-22T18:56:34+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -11055,6 +11055,51 @@
       "quality_score": 0,
       "script_preview": "",
       "published_at": "2026-12-22T14:48:44+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "llwYUGAMWxI",
+      "format": "long",
+      "title": "Spin Wars Exposed: The Dark Truth Behind SoulCycle's Rise & Fall",
+      "description": "Dive into the untold story of SoulCycle’s meteoric rise and shocking fall. Amazon’s ‘Spin Wars’ exposes the hidden battles, betrayals, and the real cost behind the cardio craze. #SoulCycle #SpinWars #FitnessScandal\n\nWatch next: https://www.youtube.com/watch?v=25_wd47L1Mc\n\nSource: https://nypost.com/2026/12/21/lifestyle/behind-soulcycles-rise-and-fall/",
+      "tags": [
+        "SoulCycle",
+        "SpinWars",
+        "Amazon",
+        "FitnessScandal",
+        "NYC",
+        "Documentary",
+        "Backstabbing",
+        "Workout"
+      ],
+      "source_headline": "Exclusive | The sex, scandal and backstabbing behind SoulCycle’s rise and fall - New York Post",
+      "source_url": "https://nypost.com/2026/12/21/lifestyle/behind-soulcycles-rise-and-fall/",
+      "voice": "en-US-BrianNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "battle",
+        "scandal",
+        "spin wars",
+        "soulcycle"
+      ],
+      "duration_sec": 0.0,
+      "quality_score": 100,
+      "script_preview": "What if the city s hottest fitness craze hides a dark secret? Amazon s new doc Spin Wars drops Dec. 22, promising to lift the curtain on SoulCycle s glitter glam façade. Stay tuned this isn t just a workout story; it s a battle for the soul of NYC. | Founded by former tri athlete Emily Weiss, SoulCycle promised community and transformation. Within months, the studio s six pack instructors became o",
+      "published_at": "2026-12-22T18:56:34+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
