@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-22T20:42:39+00:00",
+  "last_updated_utc": "2026-12-22T21:01:19+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -11191,6 +11191,42 @@
       "quality_score": 100,
       "script_preview": "What if the person who raised a future star turns the tables on a viral food feud? | After Nicky Hilton's baby was born, her nanny an expert childcare specialist found herself embroiled in a lobster salad scandal that swept the internet. | When the nanny posted her side of the story, viewers were shocked she claimed the salad was a setup to expose a deeper conspiracy.",
       "published_at": "2026-12-22T20:42:39+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "lemWRbUgHGo",
+      "format": "short",
+      "title": "LG’s Arabic Holiday Guide: Family‑Friendly TV Picks #Shorts #Shorts",
+      "description": "Explore LG’s new holiday viewing guide on webOS: festive films, Egyptian comedies, Iraqi dramas, and free Arabic channels for family nights.\n\nLG’s Holiday Viewing Guide Brings Family‑Friendly Arabic Entertainment\n\nExplore LG’s new holiday viewing guide on webOS: festive films, Egyptian comedies, Iraqi dramas, and free Arabic channels for family nights.\n\nRead the full story: https://gossiphubofficial.blogspot.com/2026/12/lgs-holiday-viewing-guide-brings.html\n\n#GossipHub #EntertainmentNews #LG #WebOS #ArabicEntertainment #HolidayGuide",
+      "tags": [
+        "shorts",
+        "gossiphub",
+        "entertainment",
+        "celebrity"
+      ],
+      "source_headline": "LG’s Arabic Holiday Guide: Family‑Friendly TV Picks #Shorts",
+      "source_url": "",
+      "voice": "",
+      "hook_style": "",
+      "topic_keywords": [],
+      "duration_sec": 0.0,
+      "quality_score": 0,
+      "script_preview": "",
+      "published_at": "2026-12-22T21:01:19+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
