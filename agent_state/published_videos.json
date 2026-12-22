@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-22T02:36:46+00:00",
+  "last_updated_utc": "2026-12-22T07:42:36+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -10768,6 +10768,52 @@
       "quality_score": 90,
       "script_preview": "Everyone is talking about this right now, and for good reason. Today on Gossip Hub, we are breaking down why Aliens' actor dies at 86, family pays tribute. | Lance Henriksen, who brought an android to life in \"Aliens\" and explored the minds of killers on \"Millennium,\" has died at 86. | Fans across social media immediately started connecting the dots, pointing out how fast this situation escalated ",
       "published_at": "2026-12-22T02:36:46+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "c6r0d6CKfNU",
+      "format": "short",
+      "title": "The Bachelor Returns? 2027 Reality TV Shock List #Shorts",
+      "description": "Discover the top 9 reality TV shows to watch in 2027, from The Bachelor’s surprising twist to fresh new favorites. Get the inside scoop on the most anticipated unscripted series debuting next year. #RealityTV #2027Shows #Bachelorette #Unscripted\n\nWatch next: https://www.youtube.com/watch?v=25_wd47L1Mc\n\nSource: https://www.hollywoodreporter.com/lists/most-anticipated-reality-tv-shows-2027/",
+      "tags": [
+        "shorts",
+        "RealityTV",
+        "2027Shows",
+        "Bachelor",
+        "MormonWives",
+        "Unscripted",
+        "NewSeries",
+        "TVTrends",
+        "BingeWatch"
+      ],
+      "source_headline": "Most Anticipated Reality TV Shows of 2027",
+      "source_url": "https://www.hollywoodreporter.com/lists/most-anticipated-reality-tv-shows-2027/",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "haylie",
+        "settles",
+        "custody",
+        "duff"
+      ],
+      "duration_sec": 24.66,
+      "quality_score": 100,
+      "script_preview": "What if your favorite reality show was swapped with a Mormon family drama? | The Bachelor is back, but this time it s starring the Secret Lives of Mormon Wives no Taylor Frankie Paul, extra drama. | That s just the start nine shows are set to dominate 2027, from age-defying challenges to custody battles.",
+      "published_at": "2026-12-22T07:42:36+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
