@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-23T14:37:30+00:00",
+  "last_updated_utc": "2026-12-23T18:48:13+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -11625,6 +11625,53 @@
       "quality_score": 0,
       "script_preview": "",
       "published_at": "2026-12-23T14:37:30+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "UkHsGv6g0JA",
+      "format": "long",
+      "title": "When Spielberg Honored Clint Eastwood – The Moment That Shook Hollywood",
+      "description": "Explore how Steven Spielberg honored his longtime friend Clint Eastwood after his passing. Dive into Eastwood's legendary career, Spielberg's heartfelt tribute, and what this means for the future of cinema. #ClintEastwood #StevenSpielberg #HollywoodTributes #FilmLegacy\n\nWatch next: https://www.youtube.com/watch?v=BelUkYlhSNY\n\nSource: https://www.irishtimes.com/culture/film/2026/12/23/steven-spielberg-leads-tributes-to-pal-clint-eastwood-after-his-death-aged-96-clone/",
+      "tags": [
+        "Steven Spielberg",
+        "Clint Eastwood",
+        "Hollywood",
+        "Film Legacy",
+        "Western Movies",
+        "Dollars Trilogy",
+        "Rawhide",
+        "Tribute Video"
+      ],
+      "source_headline": "Steven Spielberg leads tributes to ‘pal’ Clint Eastwood after his death",
+      "source_url": "https://www.irishtimes.com/culture/film/2026/12/23/steven-spielberg-leads-tributes-to-pal-clint-eastwood-after-his-death-aged-96-clone/",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "steven spielberg",
+        "clint eastwood",
+        "hollywood tributes",
+        "film legacy",
+        "western classics",
+        "dollars trilogy"
+      ],
+      "duration_sec": 0.0,
+      "quality_score": 100,
+      "script_preview": "When Clint Eastwood, the icon of Western grit, left us at 96, the Hollywood skyline seemed to pause. One name rose above the silence Steven Spielberg ready to honor a friend whose films shaped an era. | Eastwood's journey began in the dusty lanes of Rawhide, a TV western that turned a young actor into a household name. His later roles in Sergio Leone's Dollars Trilogy 'A Fistful of Dollars', 'For ",
+      "published_at": "2026-12-23T18:48:13+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
