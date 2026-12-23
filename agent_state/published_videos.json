@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-23T18:48:13+00:00",
+  "last_updated_utc": "2026-12-23T19:15:58+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -11672,6 +11672,53 @@
       "quality_score": 100,
       "script_preview": "When Clint Eastwood, the icon of Western grit, left us at 96, the Hollywood skyline seemed to pause. One name rose above the silence Steven Spielberg ready to honor a friend whose films shaped an era. | Eastwood's journey began in the dusty lanes of Rawhide, a TV western that turned a young actor into a household name. His later roles in Sergio Leone's Dollars Trilogy 'A Fistful of Dollars', 'For ",
       "published_at": "2026-12-23T18:48:13+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "P86e3WC4IZs",
+      "format": "short",
+      "title": "Coronation Street's 2027 Twist: Lisa Connor-Swain's Shocking Future #Shorts",
+      "description": "Coronation Street fans, brace yourself: Vicky Myers reveals Lisa Connor‑Swain's 2027 storyline will be 'very topical' and could shake the street. Find out what drama awaits in this exclusive scoop. #CoronationStreet #LisaConnorSwain #Soaps #Drama #Shorts\n\nWatch next: https://www.youtube.com/watch?v=BelUkYlhSNY\n\nSource: https://www.digitalspy.com/soaps/coronation-street/a74741628/coronation-street-spoilers-lisa-2027-storyline/",
+      "tags": [
+        "Coronation Street",
+        "Lisa Connor-Swain",
+        "Vicky Myers",
+        "soaps",
+        "custody battle",
+        "2027 storyline",
+        "soap drama",
+        "shorts"
+      ],
+      "source_headline": "Exclusive: Coronation Street confirms 2027 storyline for Lisa Connor-Swain",
+      "source_url": "https://www.digitalspy.com/soaps/coronation-street/a74741628/coronation-street-spoilers-lisa-2027-storyline/",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "haylie",
+        "custody",
+        "battle",
+        "duff",
+        "sean duffy",
+        "ray lui"
+      ],
+      "duration_sec": 24.76,
+      "quality_score": 100,
+      "script_preview": "What if your favorite soap star was about to drop a bombshell that could shake the entire town? | Vicky Myers just confirmed that Lisa Connor Swain will headline a 2027 storyline, and she called it 'very topical'. | Rumors hint it could be a custody battle that throws the street into chaos will Lisa fight to keep her kids?",
+      "published_at": "2026-12-23T19:15:58+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
