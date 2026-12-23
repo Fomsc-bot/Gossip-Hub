@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-23T13:47:32+00:00",
+  "last_updated_utc": "2026-12-23T14:37:30+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -11604,6 +11604,42 @@
         "2026-12-23T13:47:23+00:00: optimized metadata -> Avengers: Doomsday Final Scene Returned—Why It Was Removed!",
         "2026-12-23T13:47:27+00:00: updated custom thumbnail"
       ]
+    },
+    {
+      "video_id": "zRUo8G0yark",
+      "format": "short",
+      "title": "AEW Ticket Sales Soar—Is a Record Gate Coming? #Shorts #Shorts",
+      "description": "AEW Revolution 2027 ticket sales launch Monday with over 12,000 distributed tickets, a growing queue, and hints of a record‑breaking gate. Fans track daily upda\n\nAEW Revolution 2027 Ticket Sales Kick Off: Early Numbers Hint at Record‑Breaking Gate\n\nAEW Revolution 2027 ticket sales launch Monday with over 12,000 distributed tickets, a growing queue, and hints of a record‑breaking gate. Fans track daily upda\n\nRead the full story: https://gossiphubofficial.blogspot.com/2026/12/aew-revolution-2027-ticket-sales-kick.html\n\n#GossipHub #EntertainmentNews #AEW #TicketSales #Revolution2027 #SoFiStadium",
+      "tags": [
+        "shorts",
+        "gossiphub",
+        "entertainment",
+        "celebrity"
+      ],
+      "source_headline": "AEW Ticket Sales Soar—Is a Record Gate Coming? #Shorts",
+      "source_url": "",
+      "voice": "",
+      "hook_style": "",
+      "topic_keywords": [],
+      "duration_sec": 0.0,
+      "quality_score": 0,
+      "script_preview": "",
+      "published_at": "2026-12-23T14:37:30+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
     }
   ]
 }
