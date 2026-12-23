@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-23T05:59:49+00:00",
+  "last_updated_utc": "2026-12-23T07:29:47+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -11439,6 +11439,53 @@
       "actions_taken": [
         "2026-12-23T05:59:24+00:00: posted engagement comment"
       ]
+    },
+    {
+      "video_id": "pesWBeCYqGg",
+      "format": "short",
+      "title": "Avengers' Secret Post-Credit Scene Now in All Theaters #Shorts",
+      "description": "Marvel fans rejoice— the hidden Avengers: Doomsday post-credit scene is now in every theater! Find out why the exclusive Infinity Vision clip was dropped and what it means for the next saga. #Avengers #Marvel #Doomsday #InfinityVision #PostCredit #MovieNews\n\nWatch next: https://www.youtube.com/watch?v=25_wd47L1Mc\n\nSource: https://variety.com/2026/film/news/avengers-doomsday-post-credit-scene-added-all-showings-1236982046/",
+      "tags": [
+        "shorts",
+        "Avengers",
+        "Marvel",
+        "Doomboy",
+        "InfinityVision",
+        "PostCreditScene",
+        "MovieNews",
+        "FilmRelease",
+        "MovieSpoiler"
+      ],
+      "source_headline": "‘Avengers: Doomsday’ Post-Credit Scene Added to All Showings After Infinity Vision Exclusivity - Variety",
+      "source_url": "https://variety.com/2026/film/news/avengers-doomsday-post-credit-scene-added-all-showings-1236982046/",
+      "voice": "en-US-GuyNeural",
+      "hook_style": "shock_reveal",
+      "topic_keywords": [
+        "avengers",
+        "post-credit",
+        "battle",
+        "doomsday",
+        "infinity vision"
+      ],
+      "duration_sec": 25.6,
+      "quality_score": 100,
+      "script_preview": "The Avengers post-credit scene you thought was a secret is now in every theater! | After months of fans debating, Marvel finally dropped the hidden clip into every showing. | The scene, originally locked to Infinity Vision's exclusive stream, shows the true cost of the final battle and hints at a new villain.",
+      "published_at": "2026-12-23T07:29:47+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
     }
   ]
 }
