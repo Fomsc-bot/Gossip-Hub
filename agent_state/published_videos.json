@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-23T19:15:58+00:00",
+  "last_updated_utc": "2026-12-23T20:25:39+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -11719,6 +11719,52 @@
       "quality_score": 100,
       "script_preview": "What if your favorite soap star was about to drop a bombshell that could shake the entire town? | Vicky Myers just confirmed that Lisa Connor Swain will headline a 2027 storyline, and she called it 'very topical'. | Rumors hint it could be a custody battle that throws the street into chaos will Lisa fight to keep her kids?",
       "published_at": "2026-12-23T19:15:58+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "ikdgQuwM44M",
+      "format": "short",
+      "title": "Can Jumanji Beat Avengers & Dune for the Biggest Holiday Hit? #Shorts",
+      "description": "Jumanji: Open World is set to clash with Avengers: Doomsday and Dune 3 for the top spot this Christmas. Find out who might win the holiday blockbuster showdown. #Jumanji #Avengers #Dune #BoxOffice #ChristmasMovies\n\nWatch next: https://www.youtube.com/watch?v=BelUkYlhSNY\n\nSource: https://variety.com/2026/film/box-office/jumanji-open-world-box-office-avengers-doomsday-dune-3-1236981714/",
+      "tags": [
+        "shorts",
+        "Jumanji",
+        "Avengers",
+        "Dune",
+        "Box Office",
+        "Christmas Movies",
+        "Blockbuster",
+        "Movie Showdown",
+        "Film News"
+      ],
+      "source_headline": "Box Office: ‘Jumanji: Open World’ to Battle ‘Avengers: Doomsday’ and ‘Dune 3,’ Aims for $50 Million Christmas Debut - Variety",
+      "source_url": "https://variety.com/2026/film/box-office/jumanji-open-world-box-office-avengers-doomsday-dune-3-1236981714/",
+      "voice": "en-US-AriaNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "jumanji",
+        "avengers",
+        "dune",
+        "box office"
+      ],
+      "duration_sec": 32.87,
+      "quality_score": 100,
+      "script_preview": "What if the biggest box office showdown this Christmas is about to change the rule book? | Jumanji: Open World is set to rake in $50 million in its first weekend, but can it outshine the cinematic giants Avengers: Doomsday and Dune 3? | Variety reports that the jungle adventure will battle the superhero saga and sci fi epic for the top spot, turning the holiday season into a blockbuster battlefiel",
+      "published_at": "2026-12-23T20:25:39+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
