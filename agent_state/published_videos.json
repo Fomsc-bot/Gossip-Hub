@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-23T22:56:08+00:00",
+  "last_updated_utc": "2026-12-23T23:42:26+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -11888,6 +11888,50 @@
         "checked_at": "2026-12-23T22:55:48+00:00"
       },
       "performance_tier": "STEADY",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "ltRXpjKN7FU",
+      "format": "short",
+      "title": "Is This the End of the Davido-Burna Boy Feud? #Shorts",
+      "description": "Watch the explosive moment when Davido pulls Burna Boy onto the stage at Flytime Fest, sparking rumors of a peace treaty between the two Nigerian music giants. Could this be the end of their long‑standing feud? #Davido #BurnaBoy #FlytimeFest #MusicReunion #NigerianMusic\n\nWatch next: https://www.youtube.com/watch?v=BelUkYlhSNY\n\nSource: https://www.galaxytvonline.com/news/entertainment/davido-brings-burna-boy-on-stage-at-lagos-concert",
+      "tags": [
+        "Davido",
+        "BurnaBoy",
+        "FlytimeFest",
+        "NigerianMusic",
+        "MusicReunion",
+        "FeudEnd",
+        "LiveConcert",
+        "Shorts"
+      ],
+      "source_headline": "Davido, Burna Boy reunite on stage at Flytime Fest",
+      "source_url": "https://www.galaxytvonline.com/news/entertainment/davido-brings-burna-boy-on-stage-at-lagos-concert",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "settles",
+        "martial arts",
+        "custody"
+      ],
+      "duration_sec": 23.13,
+      "quality_score": 100,
+      "script_preview": "You won't believe who just walked onto the stage in Lagos. | Davido surprised the massive big crowd by pulling out Burna Boy, and together they dropped the hit 'Last Last'. | The moment felt like a ceasefire, leaving fans buzzing about a possible big truce between the two megastars.",
+      "published_at": "2026-12-23T23:42:26+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
       "metadata_revisions": 0,
       "last_optimized_at": "",
       "engagement_comment_posted": false,
