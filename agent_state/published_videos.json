@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-22T23:42:57+00:00",
+  "last_updated_utc": "2026-12-23T01:07:27+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -11354,6 +11354,51 @@
       "quality_score": 100,
       "script_preview": "Frankie Valli s death mystery finally cracked here s the shocking truth. | After a sudden hospitalization in Los Angeles, the Four Seasons icon was rushed to the hospital. The cause? It s not what you d expect. | The doctor s note said it was a sudden heart event, but rumors swirl about a hidden condition.",
       "published_at": "2026-12-22T23:42:57+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "JaVMx7FMJRQ",
+      "format": "long",
+      "title": "Britney Spears' Shocking Memoir Confession—What She Really Said!",
+      "description": "Britney Spears just dropped a bombshell about her memoir that could rewrite pop history. Find out why this matters now and how it ties into the Justin Timberlake documentary. #BritneySpears #Memoir #JustinTimberlake\n\nWatch next: https://www.youtube.com/watch?v=25_wd47L1Mc\n\nSource: https://www.yahoo.com/entertainment/celebrity/interviews/articles/britney-spears-makes-bombshell-confession-125825250.html",
+      "tags": [
+        "BritneySpears",
+        "JustinTimberlake",
+        "Memoir",
+        "CelebrityNews",
+        "MusicIndustry",
+        "PopCulture",
+        "BusinessStrategy",
+        "PopRevealed"
+      ],
+      "source_headline": "Britney Spears Makes Bombshell Confession About Her Explosive Memoir",
+      "source_url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/britney-spears-makes-bombshell-confession-125825250.html",
+      "voice": "en-US-BrianNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "britney spears",
+        "memoir",
+        "justin timberlake",
+        "business"
+      ],
+      "duration_sec": 0.0,
+      "quality_score": 100,
+      "script_preview": "Britney Spears just spilled the tea on her memoir why it matters now. In a jaw dropping interview, she admitted the book was a strategic business move amid the swirling controversy over Justin Timberlake s new documentary. | The interview, filmed in a dimly lit studio, revealed that Spears felt the memoir was a necessary shield to protect her brand and future ventures. She said it wasn t just a di",
+      "published_at": "2026-12-23T01:07:27+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
