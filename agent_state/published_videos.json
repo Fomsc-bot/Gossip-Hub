@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-24T07:37:38+00:00",
+  "last_updated_utc": "2026-12-24T09:09:44+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -12091,6 +12091,42 @@
       "quality_score": 100,
       "script_preview": "Clint Eastwood s kids reveal the secret he kept in his last days. | The legendary actor spent his final weeks in a quiet cabin, sharing quiet moments with his daughters and sons, telling stories of his early career that no one had heard before. | One night, he surprised them with a handwritten letter that hinted at a hidden family secret what could it be?",
       "published_at": "2026-12-24T07:37:38+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "2jr9Nn2psZ0",
+      "format": "short",
+      "title": "Justin Timberlake's DUI & Cheating Confession – Shocking Truth #Shorts #Shorts",
+      "description": "Justin Timberlake’s Apple TV series reveals how childhood abuse, alcohol abuse, a cheating scandal and a 2024 DUI arrest intertwine, and what’s still unclear.\n\nJustin Timberlake Opens Up About Alcohol, Cheating, DUI\n\nJustin Timberlake’s Apple TV series reveals how childhood abuse, alcohol abuse, a cheating scandal and a 2024 DUI arrest intertwine, and what’s still unclear.\n\nRead the full story: https://gossiphubofficial.blogspot.com/2026/12/justin-timberlake-opens-up-about_01354436937.html\n\n#GossipHub #EntertainmentNews #JustinTimberlake #AppleTV #AlcoholAbuse #DUI",
+      "tags": [
+        "shorts",
+        "gossiphub",
+        "entertainment",
+        "celebrity"
+      ],
+      "source_headline": "Justin Timberlake's DUI & Cheating Confession – Shocking Truth #Shorts",
+      "source_url": "",
+      "voice": "",
+      "hook_style": "",
+      "topic_keywords": [],
+      "duration_sec": 0.0,
+      "quality_score": 0,
+      "script_preview": "",
+      "published_at": "2026-12-24T09:09:44+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
