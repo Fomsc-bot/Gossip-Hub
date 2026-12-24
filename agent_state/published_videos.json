@@ -1,53 +1,8 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-24T22:53:22+00:00",
+  "last_updated_utc": "2026-12-24T23:24:03+00:00",
   "videos": [
-    {
-      "video_id": "lYWP6TSJgME",
-      "format": "short",
-      "title": "Pink Carey Hart 🔥🎬✨ #shorts #buzz #mustwatch #viralpost #update",
-      "description": "The singer and the former freestyle motocross racer were both spotted without their wedding rings this week.\n\n#Viral #Trending #shorts #buzz #mustwatch #viralpost #update",
-      "tags": [
-        "celebrity",
-        "entertainment",
-        "news",
-        "shorts",
-        "viral",
-        "ytshorts"
-      ],
-      "source_headline": "Pink Carey Hart 🔥🎬✨ #shorts #buzz #mustwatch #viralpost #update",
-      "source_url": "",
-      "voice": "",
-      "hook_style": "",
-      "topic_keywords": [
-        "pink",
-        "carey",
-        "hart",
-        "shorts",
-        "buzz"
-      ],
-      "duration_sec": 27.0,
-      "quality_score": 0,
-      "published_at": "2026-12-04T21:06:08Z",
-      "metrics": {
-        "views": 997,
-        "likes": 4,
-        "comments": 0,
-        "age_hours": 481.8,
-        "views_per_hour": 2.07,
-        "engagement_rate": 0.004,
-        "avg_view_percentage": 40.61,
-        "subscribers_gained": 0,
-        "checked_at": "2026-12-24T22:53:12+00:00"
-      },
-      "performance_tier": "VIRAL_BREAKOUT",
-      "metadata_revisions": 0,
-      "last_optimized_at": "",
-      "engagement_comment_posted": false,
-      "thumbnail_updated": false,
-      "actions_taken": []
-    },
     {
       "video_id": "uy_364NBjqM",
       "format": "short",
@@ -12220,6 +12175,52 @@
         "2026-12-24T22:53:15+00:00: optimized metadata -> Will Secret Wars End? Kevin Feige Reveals the Final MCU Twist",
         "2026-12-24T22:53:19+00:00: updated custom thumbnail"
       ]
+    },
+    {
+      "video_id": "gD6Mbb6dbHQ",
+      "format": "short",
+      "title": "Clint Eastwood's Final Secret: Natural Death Revealed #Shorts",
+      "description": "Clint Eastwood’s death was officially confirmed as natural causes by the Monterey County Coroner. Find out why the world waited and what this could mean for Hollywood’s aging legends. #ClintEastwood #Hollywood #NaturalCauses #DeathMystery #Shorts\n\nWatch next: https://www.youtube.com/watch?v=BelUkYlhSNY\n\nSource: http://deadline.com/2026/12/clint-eastwood-cause-of-death-1237257541/",
+      "tags": [
+        "Clint Eastwood",
+        "Hollywood",
+        "Natural Causes",
+        "Death",
+        "Coroner",
+        "Age Defying",
+        "Hollywood Legends",
+        "Shorts"
+      ],
+      "source_headline": "Clint Eastwood’s Cause Of Death Confirmed - Deadline",
+      "source_url": "http://deadline.com/2026/12/clint-eastwood-cause-of-death-1237257541/",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "clint eastwood",
+        "natural causes",
+        "hollywood",
+        "coroner",
+        "age-defying"
+      ],
+      "duration_sec": 27.04,
+      "quality_score": 100,
+      "script_preview": "What if I told you Clint Eastwood s final breath was the ultimate secret to staying alive? | Eastwood s family confirmed he died of natural causes in Monterey County, and the coroner s office has verified it. | But why did the world wait weeks to hear? And what could the silent death reveal about Hollywood s aging legends?",
+      "published_at": "2026-12-24T23:24:03+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
     }
   ]
 }
