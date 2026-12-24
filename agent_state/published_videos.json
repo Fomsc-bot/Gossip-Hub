@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-23T23:42:26+00:00",
+  "last_updated_utc": "2026-12-24T01:18:29+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -11922,6 +11922,51 @@
       "quality_score": 100,
       "script_preview": "You won't believe who just walked onto the stage in Lagos. | Davido surprised the massive big crowd by pulling out Burna Boy, and together they dropped the hit 'Last Last'. | The moment felt like a ceasefire, leaving fans buzzing about a possible big truce between the two megastars.",
       "published_at": "2026-12-23T23:42:26+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "0KwJRIKEKl0",
+      "format": "long",
+      "title": "Prince Harry Closes US Chapter: Meghan's Reaction Says It All!",
+      "description": "Prince Harry has officially closed a major US chapter as new details emerge about his residency. How did Meghan Markle really react to this stunning development? Watch till the end for the full story. #PrinceHarry #MeghanMarkle #RoyalNews\n\nWatch next: https://www.youtube.com/watch?v=BelUkYlhSNY\n\nSource: https://www.geo.tv/latest/696260-prince-harry-closes-us-chapter-meghans-reaction-says-it-all",
+      "tags": [
+        "Prince Harry",
+        "Meghan Markle",
+        "US chapter",
+        "Duke of Sussex",
+        "royal news",
+        "residence change",
+        "Gossip Hub",
+        "breaking news"
+      ],
+      "source_headline": "Prince Harry closes US chapter, Meghan's reaction says it all",
+      "source_url": "https://www.geo.tv/latest/696260-prince-harry-closes-us-chapter-meghans-reaction-says-it-all",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "prince harry",
+        "meghan markle",
+        "us chapter",
+        "residence"
+      ],
+      "duration_sec": 0.0,
+      "quality_score": 100,
+      "script_preview": "Everything changes right now as Prince Harry officially closes his US chapter for a significant period of time, and Meghan Markle's immediate reaction says absolute volumes about what is happening behind closed doors. | In a major development that has sent shockwaves through royal watchers, it has just been revealed that the Duke of Sussex has made massive moves regarding his official life and sta",
+      "published_at": "2026-12-24T01:18:29+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
