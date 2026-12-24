@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-24T13:51:42+00:00",
+  "last_updated_utc": "2026-12-24T14:37:23+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -12172,6 +12172,42 @@
       "actions_taken": [
         "2026-12-24T13:51:29+00:00: posted engagement comment"
       ]
+    },
+    {
+      "video_id": "2iL7SrYwplQ",
+      "format": "short",
+      "title": "Bunnie Xo Claims Divorce Order Silences Her – Shocking Truth! #Shorts #Shorts",
+      "description": "Bunnie Xo reveals she’s bound by a gag order after her July divorce from Jelly Roll, shares her emotional journey, new relationship, and what remains unknown.\n\nBunnie Xo Says She’s ‘Silenced’ by Divorce Gag Order\n\nBunnie Xo reveals she’s bound by a gag order after her July divorce from Jelly Roll, shares her emotional journey, new relationship, and what remains unknown.\n\nRead the full story: https://gossiphubofficial.blogspot.com/2026/12/bunnie-xo-says-shes-silenced-by-divorce.html\n\n#GossipHub #EntertainmentNews #CelebrityNews #Divorce #Entertainment #Bunnie",
+      "tags": [
+        "shorts",
+        "gossiphub",
+        "entertainment",
+        "celebrity"
+      ],
+      "source_headline": "Bunnie Xo Claims Divorce Order Silences Her – Shocking Truth! #Shorts",
+      "source_url": "",
+      "voice": "",
+      "hook_style": "",
+      "topic_keywords": [],
+      "duration_sec": 0.0,
+      "quality_score": 0,
+      "script_preview": "",
+      "published_at": "2026-12-24T14:37:23+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
     }
   ]
 }
