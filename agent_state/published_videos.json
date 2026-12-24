@@ -1,53 +1,8 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-24T19:09:34+00:00",
+  "last_updated_utc": "2026-12-24T20:29:04+00:00",
   "videos": [
-    {
-      "video_id": "Q9y1-oIvYmk",
-      "format": "short",
-      "title": "Matt Damon Daughter 🔥🎬✨ #shorts #buzz #mustwatch #viralpost #update",
-      "description": "Matt Damon’s daughter Isabella, 20, shared one of her dad’s most embarrassing red carpet habits in a December 2 interview. The actor apparently kept saying “6-7” throughout his press run for ‘The Odyssey,’ which Isabella told him was “bad” and a go-to that ha…\n\n#Viral #Trending #shorts #buzz #mustwatch #viralpost #update",
-      "tags": [
-        "celebrity",
-        "entertainment",
-        "news",
-        "shorts",
-        "viral",
-        "ytshorts"
-      ],
-      "source_headline": "Matt Damon Daughter 🔥🎬✨ #shorts #buzz #mustwatch #viralpost #update",
-      "source_url": "",
-      "voice": "",
-      "hook_style": "",
-      "topic_keywords": [
-        "matt",
-        "damon",
-        "daughter",
-        "shorts",
-        "buzz"
-      ],
-      "duration_sec": 40.0,
-      "quality_score": 0,
-      "published_at": "2026-12-04T22:19:52Z",
-      "metrics": {
-        "views": 956,
-        "likes": 4,
-        "comments": 0,
-        "age_hours": 471.5,
-        "views_per_hour": 2.03,
-        "engagement_rate": 0.0042,
-        "avg_view_percentage": 31.08,
-        "subscribers_gained": 0,
-        "checked_at": "2026-12-24T13:51:27+00:00"
-      },
-      "performance_tier": "VIRAL_BREAKOUT",
-      "metadata_revisions": 0,
-      "last_optimized_at": "",
-      "engagement_comment_posted": false,
-      "thumbnail_updated": false,
-      "actions_taken": []
-    },
     {
       "video_id": "tVjeIjes-5M",
       "format": "short",
@@ -12184,6 +12139,52 @@
       "quality_score": 0,
       "script_preview": "",
       "published_at": "2026-12-24T19:09:34+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "NWFrfsjFMhQ",
+      "format": "short",
+      "title": "Doctor Doom's Secret Stash Could Bring Tom Holland Back! #Shorts",
+      "description": "The Russo brothers hint at Tom Holland’s return in Avengers: Secret Wars, with Doctor Doom’s iconic Spider‑Man suit in the mix. Could the next epic crossover bring our friendly neighborhood hero back? Watch the full reveal and let us know what you think! #SpiderMan #Avengers #SecretWars #TomHolland #DoctorDoom\n\nWatch next: https://www.youtube.com/watch?v=BelUkYlhSNY\n\nSource: https://collider.com/avengers-secret-wars-tom-holland-spider-man/",
+      "tags": [
+        "shorts",
+        "Spider-Man",
+        "Tom Holland",
+        "Secret Wars",
+        "Doctor Doom",
+        "Avengers",
+        "Russo Brothers",
+        "Marvel Cinematic Universe",
+        "Movie Trailer"
+      ],
+      "source_headline": "Tom Holland’s Spider-Man Will Return in ‘Avengers: Secret Wars’ - Collider",
+      "source_url": "https://collider.com/avengers-secret-wars-tom-holland-spider-man/",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "spider-man",
+        "tom holland",
+        "secret wars",
+        "doctor doom"
+      ],
+      "duration_sec": 32.31,
+      "quality_score": 100,
+      "script_preview": "What if Doctor Doom's secret stash holds the key to Tom Holland's next Spider Man adventure? | The Russo brothers just dropped a hint that the iconic suit could be back in a new epic crossover. | Imagine Spider Man swinging through a multiverse of villains, with Tom Holland's charisma and a surprise cameo from Doctor Doom.",
+      "published_at": "2026-12-24T20:29:04+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
