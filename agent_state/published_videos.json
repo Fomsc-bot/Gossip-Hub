@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-24T06:02:21+00:00",
+  "last_updated_utc": "2026-12-24T07:37:38+00:00",
   "videos": [
     {
       "video_id": "oqFVgLPDeGE",
@@ -12060,6 +12060,52 @@
         "2026-12-24T06:02:13+00:00: optimized metadata -> Kevin Feige Reveals Steve Rogers Was a One‑Liner in Avengers: Doomsday",
         "2026-12-24T06:02:16+00:00: updated custom thumbnail"
       ]
+    },
+    {
+      "video_id": "4ajVlyZIQFE",
+      "format": "short",
+      "title": "Clint Eastwood’s Final Family Secrets Revealed #Shorts",
+      "description": "Clint Eastwood’s children share intimate moments from his last weeks. Discover the hidden letter that left fans stunned. #ClintEastwood #Hollywood #FamilySecrets\n\nWatch next: https://www.youtube.com/watch?v=BelUkYlhSNY\n\nSource: https://www.usatoday.com/story/entertainment/movies/2026/12/23/clint-eastwood-death-children-final-weeks/93363145007/",
+      "tags": [
+        "shorts",
+        "clint eastwood",
+        "family secrets",
+        "final days",
+        "legendary actor",
+        "behind the scenes",
+        "hollywood",
+        "celebrity family",
+        "mysterious letter"
+      ],
+      "source_headline": "What his children said about his final weeks",
+      "source_url": "https://www.usatoday.com/story/entertainment/movies/2026/12/23/clint-eastwood-death-children-final-weeks/93363145007/",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "age-defying",
+        "john wayne",
+        "universal",
+        "summer 2027"
+      ],
+      "duration_sec": 28.91,
+      "quality_score": 100,
+      "script_preview": "Clint Eastwood s kids reveal the secret he kept in his last days. | The legendary actor spent his final weeks in a quiet cabin, sharing quiet moments with his daughters and sons, telling stories of his early career that no one had heard before. | One night, he surprised them with a handwritten letter that hinted at a hidden family secret what could it be?",
+      "published_at": "2026-12-24T07:37:38+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
     }
   ]
 }
