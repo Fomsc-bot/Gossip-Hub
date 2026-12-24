@@ -1,54 +1,8 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-24T18:26:49+00:00",
+  "last_updated_utc": "2026-12-24T19:05:10+00:00",
   "videos": [
-    {
-      "video_id": "Nhl39VghNgg",
-      "format": "short",
-      "title": "Noah Cyrus Makes Big Revelation About Miley’s Wedding Day - Yahoo - Entertainment News Update",
-      "description": "Noah Cyrus has shared an emotional glimpse into her sister Miley Cyrus‘s wedding to Maxx Morando. The singer reflected on the ceremony while attending a majo...\n\nRead the full story here: https://www.mandatory.com/celebrities/1907345-noah-cyrus-wedding-admission\n\nSubscribe to Gossip Hub for daily entertainment updates!",
-      "tags": [
-        "celebrity gossip",
-        "entertainment",
-        "gossiphub",
-        "hollywood",
-        "news update"
-      ],
-      "source_headline": "Noah Cyrus Makes Big Revelation About Miley’s Wedding Day - Yahoo - Entertainment News Update",
-      "source_url": "",
-      "voice": "",
-      "hook_style": "",
-      "topic_keywords": [
-        "noah",
-        "cyrus",
-        "makes",
-        "revelation",
-        "about"
-      ],
-      "duration_sec": 56.0,
-      "quality_score": 0,
-      "published_at": "2026-12-05T02:50:12Z",
-      "metrics": {
-        "views": 36,
-        "likes": 1,
-        "comments": 1,
-        "age_hours": 467.0,
-        "views_per_hour": 0.08,
-        "engagement_rate": 0.1111,
-        "avg_view_percentage": null,
-        "subscribers_gained": 0,
-        "checked_at": "2026-12-24T13:51:27+00:00"
-      },
-      "performance_tier": "UNDERPERFORMING",
-      "metadata_revisions": 0,
-      "last_optimized_at": "",
-      "engagement_comment_posted": true,
-      "thumbnail_updated": false,
-      "actions_taken": [
-        "2026-12-05T07:40:14+00:00: posted engagement comment"
-      ]
-    },
     {
       "video_id": "9DVkVxN6OgA",
       "format": "short",
@@ -12193,6 +12147,52 @@
       "quality_score": 90,
       "script_preview": "Everyone is talking about this right now, and for good reason. Today on Gossip Hub, we are breaking down why Charli xcx Rebukes Sky Ferreira s Destructive Claims Over Wuthering Heights Demos. | After Ferreira claimed Chains of Love was her demo, Charli said co-writer Justin Raisen sent her the track two years before Ferreira s involvement | Fans across social media immediately started connecting t",
       "published_at": "2026-12-24T18:26:49+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "1Iyf2cPzR7Y",
+      "format": "short",
+      "title": "Avengers Doomsday Shatters Tuesday Records? #Shorts",
+      "description": "Avengers: Doomsday breaks Tuesday box‑office records with $43.5M, while Dune 3 edges toward a $100M milestone. Find out who’s leading the charge! #Avengers #Dune3 #BoxOffice #MovieNews\n\nWatch next: https://www.youtube.com/watch?v=BelUkYlhSNY\n\nSource: http://deadline.com/2026/12/box-office-doomsday-dune-3-tuesday-record-1237257314/",
+      "tags": [
+        "shorts",
+        "Avengers",
+        "Dune3",
+        "BoxOffice",
+        "MovieNews",
+        "TuesdayRecords",
+        "Blockbuster",
+        "Cinema",
+        "Hollywood"
+      ],
+      "source_headline": "‘Avengers: Doomsday’ Continues To Conquer Records With $43M+ Tuesday; ‘Dune 3’ Nears $100M – Box Office - Deadline",
+      "source_url": "http://deadline.com/2026/12/box-office-doomsday-dune-3-tuesday-record-1237257314/",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "avengers",
+        "doomsday",
+        "dune 3",
+        "box office"
+      ],
+      "duration_sec": 27.83,
+      "quality_score": 100,
+      "script_preview": "Did Avengers: Doomsday just rewrite Tuesday box office history? | The blockbuster raked in $43.5 million on Tuesday alone, eclipsing every previous record. | Meanwhile, Dune 3 is on a steady climb, pulling in $11 million this Tuesday and eyeing a $100 million milestone.",
+      "published_at": "2026-12-24T19:05:10+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
