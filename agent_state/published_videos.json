@@ -1,53 +1,8 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-24T19:05:10+00:00",
+  "last_updated_utc": "2026-12-24T19:09:34+00:00",
   "videos": [
-    {
-      "video_id": "9DVkVxN6OgA",
-      "format": "short",
-      "title": "Cunningham Longtime Patron 🔥🎬✨ #shorts #news #media #currentevents #popculture",
-      "description": "Tim Cunningham, a baseball coach and actor best known for playing a longtime bar patron on \"Cheers,\" has died at the age of 80.\n\n#News #Update #shorts #news #media #currentevents #popculture",
-      "tags": [
-        "celebrity",
-        "entertainment",
-        "news",
-        "shorts",
-        "viral",
-        "ytshorts"
-      ],
-      "source_headline": "Cunningham Longtime Patron 🔥🎬✨ #shorts #news #media #currentevents #popculture",
-      "source_url": "",
-      "voice": "",
-      "hook_style": "",
-      "topic_keywords": [
-        "cunningham",
-        "longtime",
-        "patron",
-        "shorts",
-        "news"
-      ],
-      "duration_sec": 27.0,
-      "quality_score": 0,
-      "published_at": "2026-12-05T01:37:10Z",
-      "metrics": {
-        "views": 900,
-        "likes": 3,
-        "comments": 0,
-        "age_hours": 468.2,
-        "views_per_hour": 1.92,
-        "engagement_rate": 0.0033,
-        "avg_view_percentage": null,
-        "subscribers_gained": 0,
-        "checked_at": "2026-12-24T13:51:27+00:00"
-      },
-      "performance_tier": "VIRAL_BREAKOUT",
-      "metadata_revisions": 0,
-      "last_optimized_at": "",
-      "engagement_comment_posted": false,
-      "thumbnail_updated": false,
-      "actions_taken": []
-    },
     {
       "video_id": "Q9y1-oIvYmk",
       "format": "short",
@@ -12193,6 +12148,42 @@
       "quality_score": 100,
       "script_preview": "Did Avengers: Doomsday just rewrite Tuesday box office history? | The blockbuster raked in $43.5 million on Tuesday alone, eclipsing every previous record. | Meanwhile, Dune 3 is on a steady climb, pulling in $11 million this Tuesday and eyeing a $100 million milestone.",
       "published_at": "2026-12-24T19:05:10+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "3LHhW7DDObI",
+      "format": "short",
+      "title": "Charli XCX Fires Back At Demo Claims #Shorts #Shorts",
+      "description": "Charli XCX and Justin Raisen deny Sky Ferreira’s claim that “Chains of Love” was her demo, revealing the track’s 2011 origins and the impact of fan culture.\n\nCharli XCX Denies Sky Ferreira’s ‘Chains of Love’ Demo Claim\n\nCharli XCX and Justin Raisen deny Sky Ferreira’s claim that “Chains of Love” was her demo, revealing the track’s 2011 origins and the impact of fan culture.\n\nRead the full story: https://gossiphubofficial.blogspot.com/2026/12/charli-xcx-denies-sky-ferreiras-chains.html\n\n#GossipHub #EntertainmentNews #Music #CharliXCX #SkyFerreira #Songwriting",
+      "tags": [
+        "shorts",
+        "gossiphub",
+        "entertainment",
+        "celebrity"
+      ],
+      "source_headline": "Charli XCX Fires Back At Demo Claims #Shorts",
+      "source_url": "",
+      "voice": "",
+      "hook_style": "",
+      "topic_keywords": [],
+      "duration_sec": 0.0,
+      "quality_score": 0,
+      "script_preview": "",
+      "published_at": "2026-12-24T19:09:34+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
