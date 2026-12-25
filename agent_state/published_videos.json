@@ -1,53 +1,8 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-25T22:54:10+00:00",
+  "last_updated_utc": "2026-12-25T23:21:55+00:00",
   "videos": [
-    {
-      "video_id": "tBTnamwy1gc",
-      "format": "short",
-      "title": "Ireland Baldwin Welcomes 🔥🎬✨ #shorts #reels #hotnews #trendingnow #viralvideo #Shorts",
-      "description": "Ireland Baldwin and boyfriend RAC welcome their second child, expanding their family after the 3‑year‑old daughter Holland.\n\nIreland Baldwin Welcomes Second Child with Partner RAC\n\nIreland Baldwin and boyfriend RAC welcome their second child, expanding their family after the 3‑year‑old daughter Holland.\n\nRead the full story: https://gossiphubofficial.blogspot.com/2026/12/ireland-baldwin-welcomes-second-child.html\n\n#GossipHub #EntertainmentNews #Entertainment #CelebrityNews #Parenting #Ireland\n\n#Viral #Trending #News #Update #shorts #reels #hotnews #trendingnow",
-      "tags": [
-        "celebrity",
-        "entertainment",
-        "news",
-        "shorts",
-        "viral",
-        "ytshorts"
-      ],
-      "source_headline": "Ireland Baldwin Welcomes 🔥🎬✨ #shorts #reels #hotnews #trendingnow #viralvideo #Shorts",
-      "source_url": "",
-      "voice": "",
-      "hook_style": "",
-      "topic_keywords": [
-        "ireland",
-        "baldwin",
-        "welcomes",
-        "shorts",
-        "reels"
-      ],
-      "duration_sec": 19.0,
-      "quality_score": 0,
-      "published_at": "2026-12-03T15:16:25Z",
-      "metrics": {
-        "views": 167,
-        "likes": 0,
-        "comments": 0,
-        "age_hours": 535.6,
-        "views_per_hour": 0.31,
-        "engagement_rate": 0.0,
-        "avg_view_percentage": null,
-        "subscribers_gained": 0,
-        "checked_at": "2026-12-25T22:53:56+00:00"
-      },
-      "performance_tier": "OUTPERFORMING",
-      "metadata_revisions": 0,
-      "last_optimized_at": "",
-      "engagement_comment_posted": false,
-      "thumbnail_updated": false,
-      "actions_taken": []
-    },
     {
       "video_id": "B6_KeH_lq0k",
       "format": "short",
@@ -12261,6 +12216,52 @@
       "actions_taken": [
         "2026-12-25T22:53:57+00:00: posted engagement comment"
       ]
+    },
+    {
+      "video_id": "ljg48OesQpI",
+      "format": "short",
+      "title": "Brooke Shields' Christmas Photo Sparks a Scandal #Shorts",
+      "description": "Brooke Shields shares a heartwarming Christmas Eve photo with her daughters, but the spotlight is on her husband’s recent DWI arrest. Watch the drama unfold as fans speculate about the future of the couple. #BrookeShields #Christmas #CelebrityNews #DWI\n\nWatch next: https://www.youtube.com/watch?v=BelUkYlhSNY\n\nSource: https://www.tmz.com/2026/12/24/brooke-shields-shares-christmas-eve-family-picture-without-husband/",
+      "tags": [
+        "shorts",
+        "Brooke Shields",
+        "Christmas Eve",
+        "DWI arrest",
+        "Celebrity scandal",
+        "family photo",
+        "holiday drama",
+        "Chris Henchy",
+        "TMZ"
+      ],
+      "source_headline": "Brooke Shields Shares Christmas Eve Photo Without Husband After DWI Arrest - TMZ",
+      "source_url": "https://www.tmz.com/2026/12/24/brooke-shields-shares-christmas-eve-family-picture-without-husband/",
+      "voice": "en-US-GuyNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "holiday",
+        "celebrity",
+        "scandal",
+        "family"
+      ],
+      "duration_sec": 27.81,
+      "quality_score": 100,
+      "script_preview": "Brooke Shields just posted a Christmas photo that s sparking a debate worldwide. | She shared a cozy picture with her daughters, yet her husband Chris Henchy was arrested for DWI just weeks ago, causing drama. | Fans are buzzing some say it's a bold move, others whisper about a possible split, leaving everyone guessing.",
+      "published_at": "2026-12-25T23:21:55+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
     }
   ]
 }
