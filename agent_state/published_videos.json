@@ -1,62 +1,8 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-25T05:58:46+00:00",
+  "last_updated_utc": "2026-12-25T07:51:03+00:00",
   "videos": [
-    {
-      "video_id": "GLH91CEWr58",
-      "format": "short",
-      "title": "Cursed Island Secrets Revealed – Must‑See TV Highlights #Shorts",
-      "description": "Dive into the latest 2026 TV lineup! From the spine‑ticking drama of Cursed Island to the Emmy‑winning Widow’s Bay, plus the thrilling Green Lantern spin‑off, we’re breaking down the must‑watch shows for your holiday binge. Find out which series stole the spotlight and why you can’t miss them. Watch the full rundown on our blog: https://gossiphubofficial.blogspot.com/2026/12/2026-tv-highlights-from-cursed-island.html #GossipHub #Entertainme\n\nWatch our trending story: https://www.youtube.com/watch?v=B4icWzPrhkY",
-      "tags": [
-        "2026 TV",
-        "Cursed Island",
-        "Drama",
-        "Emmy Winner",
-        "Green Lantern",
-        "Holiday Binge",
-        "Must Watch",
-        "New Series",
-        "Sci-Fi",
-        "Shorts",
-        "TV Highlights",
-        "TV Show",
-        "Widow's Bay"
-      ],
-      "source_headline": "Highlights From Cursed 🔥🎬✨ #shorts #buzz #mustwatch #viralpost #update #Shorts",
-      "source_url": "",
-      "voice": "",
-      "hook_style": "",
-      "topic_keywords": [
-        "highlights",
-        "from",
-        "cursed",
-        "shorts",
-        "buzz"
-      ],
-      "duration_sec": 21.0,
-      "quality_score": 0,
-      "published_at": "2026-12-04T15:35:58Z",
-      "metrics": {
-        "views": 6,
-        "likes": 0,
-        "comments": 0,
-        "age_hours": 494.4,
-        "views_per_hour": 0.01,
-        "engagement_rate": 0.0,
-        "avg_view_percentage": null,
-        "subscribers_gained": 0,
-        "checked_at": "2026-12-25T05:58:35+00:00"
-      },
-      "performance_tier": "UNDERPERFORMING",
-      "metadata_revisions": 1,
-      "last_optimized_at": "2026-12-05T07:40:20+00:00",
-      "engagement_comment_posted": false,
-      "thumbnail_updated": false,
-      "actions_taken": [
-        "2026-12-05T07:40:20+00:00: optimized metadata -> Cursed Island Secrets Revealed – Must‑See TV Highlights #Shorts"
-      ]
-    },
     {
       "video_id": "ybpejxkBlvw",
       "format": "short",
@@ -12226,6 +12172,51 @@
       "actions_taken": [
         "2026-12-25T05:58:36+00:00: posted engagement comment"
       ]
+    },
+    {
+      "video_id": "SlaSV8ATfeA",
+      "format": "short",
+      "title": "Why Eastwood Died? The Real Cause Revealed #Shorts",
+      "description": "Clint Eastwood's death stunned fans—what was the real cause? Find out the shocking details and join the conversation! #ClintEastwood #Hollywood #CelebrityDeath #Shorts\n\nWatch next: https://www.youtube.com/watch?v=BelUkYlhSNY\n\nSource: https://www.the-independent.com/arts-entertainment/films/news/clint-eastwood-cause-of-death-age-b3107958.html",
+      "tags": [
+        "ClintEastwood",
+        "Hollywood",
+        "CelebrityDeath",
+        "HeartFailure",
+        "MovieLegend",
+        "FilmIndustry",
+        "Shorts",
+        "Mystery"
+      ],
+      "source_headline": "Clint Eastwood’s cause of death released after actor dies at 96 - The Independent",
+      "source_url": "https://www.the-independent.com/arts-entertainment/films/news/clint-eastwood-cause-of-death-age-b3107958.html",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "clint eastwood",
+        "john wayne",
+        "heart failure",
+        "celebrity death"
+      ],
+      "duration_sec": 31.48,
+      "quality_score": 100,
+      "script_preview": "Clint Eastwood's death left the world stunned until the real reason was finally revealed. | Eastwood, 96, quietly passed away on Dec 22 at his California ranch. The cause? Natural. A post mortem report finally revealed that heart failure was the culprit. | But why was the news delayed? The family kept details private, sparking rumors and speculation among fans.",
+      "published_at": "2026-12-25T07:51:03+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
     }
   ]
 }
