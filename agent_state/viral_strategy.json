@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated_utc": "2026-12-24T22:53:22+00:00",
+  "last_updated_utc": "2026-12-25T05:58:46+00:00",
   "preferred_voices": {
     "short": [
       "en-US-AndrewMultilingualNeural",
@@ -19,42 +19,42 @@
   },
   "voice_performance": {
     "en-US-AndrewMultilingualNeural": {
-      "samples": 88,
-      "avg_score": 41.75
+      "samples": 89,
+      "avg_score": 39.7
     },
     "en-US-JennyNeural": {
       "samples": 11,
-      "avg_score": 63.45
+      "avg_score": 63.25
     },
     "en-US-BrianNeural": {
-      "samples": 10,
-      "avg_score": 82.05
+      "samples": 11,
+      "avg_score": 74.46
     },
     "en-US-GuyNeural": {
       "samples": 6,
-      "avg_score": 8.88
+      "avg_score": 8.7
     },
     "en-US-AriaNeural": {
       "samples": 7,
-      "avg_score": 16.96
+      "avg_score": 16.72
     }
   },
   "winning_keywords": [
-    "age-defying",
-    "universal",
-    "summer 2027",
+    "hart",
     "leg exercise",
-    "john wayne",
     "sean duffy",
     "airport",
+    "carey",
     "jordan peele",
     "horror comedy",
+    "john wayne",
+    "universal",
+    "summer 2027",
+    "age-defying",
     "michael crichton",
     "us chapter",
     "residence",
-    "california supreme court",
-    "ip lawsuit",
-    "settles"
+    "california supreme court"
   ],
   "avoid_keywords": [],
   "winning_hook_styles": [
@@ -75,153 +75,153 @@
   },
   "queued_followups": [
     {
-      "id": "d1e6a6eb",
-      "topic": "Simu Liu Teaches Angelina Jolie How to Play League of Legends",
-      "reason": "VIRAL_BREAKOUT (954 views)",
-      "source_video_id": "b7EiVEVxY9M",
+      "id": "34fbf675",
+      "topic": "Meghan Markle’s Secret TV Mentors?",
+      "reason": "VIRAL_BREAKOUT (958 views)",
+      "source_video_id": "Td_6acDxdBE",
       "format": "long",
       "comments_hint": [],
-      "created_at": "2026-12-24T22:53:22+00:00",
+      "created_at": "2026-12-25T05:58:45+00:00",
       "consumed": false
     },
     {
-      "id": "accd1b9c",
-      "topic": "SNL's Commerce Secretary? Pete Davidson's Senate Shock!",
-      "reason": "VIRAL_BREAKOUT (300 views)",
-      "source_video_id": "mgJnTAB1J1A",
+      "id": "0cbde340",
+      "topic": "Sussexes Visit Royal Wedding Site, Skip King Charles",
+      "reason": "VIRAL_BREAKOUT (932 views)",
+      "source_video_id": "Bko9XijQ_iU",
       "format": "long",
       "comments_hint": [],
-      "created_at": "2026-12-24T22:53:22+00:00",
+      "created_at": "2026-12-25T05:58:45+00:00",
       "consumed": false
     },
     {
-      "id": "04d8c5fe",
-      "topic": "What Regret Did Nick Cannon Reveal After Zen's Death?",
-      "reason": "VIRAL_BREAKOUT (960 views)",
-      "source_video_id": "HBEfzxUXJ2A",
+      "id": "9bbfa127",
+      "topic": "BOYNEXTDOOR's Viral Clip: Is It Hype or Disaster?",
+      "reason": "VIRAL_BREAKOUT (1242 views)",
+      "source_video_id": "g9i83nKsmpY",
       "format": "long",
       "comments_hint": [],
-      "created_at": "2026-12-24T22:53:22+00:00",
+      "created_at": "2026-12-25T05:58:45+00:00",
       "consumed": false
     },
     {
-      "id": "0ab51d01",
-      "topic": "Pete Davidson's Shocking SNL Return Sparks Senate Chaos",
-      "reason": "VIRAL_BREAKOUT (326 views)",
-      "source_video_id": "wl9LU-jmgBE",
+      "id": "14a118e6",
+      "topic": "Sussexes Denied a UK Home—What Happens Next?",
+      "reason": "VIRAL_BREAKOUT (909 views)",
+      "source_video_id": "9VOT8LoBwzQ",
       "format": "long",
       "comments_hint": [],
-      "created_at": "2026-12-24T22:53:22+00:00",
+      "created_at": "2026-12-25T05:58:45+00:00",
       "consumed": false
     },
     {
-      "id": "75d13f0b",
-      "topic": "Royal Family’s Secret California Christmas Trip",
-      "reason": "VIRAL_BREAKOUT (988 views)",
-      "source_video_id": "T4nnIzu8re8",
+      "id": "75c1b845",
+      "topic": "Did the Russo Brothers Leak the Next Marvel Secret?",
+      "reason": "VIRAL_BREAKOUT (957 views)",
+      "source_video_id": "bC99m4uvDKY",
       "format": "long",
       "comments_hint": [],
-      "created_at": "2026-12-24T22:53:22+00:00",
+      "created_at": "2026-12-25T05:58:45+00:00",
       "consumed": false
     },
     {
-      "id": "d2be22c6",
-      "topic": "Why Charlie Sheen Is Fleeing California",
-      "reason": "VIRAL_BREAKOUT (933 views)",
-      "source_video_id": "0yCk1koZ9gs",
+      "id": "56c1b5ef",
+      "topic": "Archewell's $5M Deficit: Royal Charity in Crisis",
+      "reason": "VIRAL_BREAKOUT (801 views)",
+      "source_video_id": "9qGEOdpLTU8",
       "format": "long",
       "comments_hint": [],
-      "created_at": "2026-12-24T22:53:22+00:00",
+      "created_at": "2026-12-25T05:58:45+00:00",
       "consumed": false
     },
     {
-      "id": "d3de5207",
-      "topic": "Death Riders Almost Killed AEW—Then Saved It",
-      "reason": "VIRAL_BREAKOUT (566 views)",
-      "source_video_id": "A35_NAFPMn4",
+      "id": "52102e23",
+      "topic": "Matt Reeves Is Remaking This 1987 Sci-Fi Horror Classic",
+      "reason": "VIRAL_BREAKOUT (901 views)",
+      "source_video_id": "YP2m6yuI31s",
       "format": "long",
       "comments_hint": [],
-      "created_at": "2026-12-24T22:53:22+00:00",
+      "created_at": "2026-12-25T05:58:45+00:00",
       "consumed": false
     },
     {
-      "id": "f8eb7557",
-      "topic": "Did Avengers: Doomsday Break Every Record?",
-      "reason": "VIRAL_BREAKOUT (929 views)",
-      "source_video_id": "-GTnvGhGw7k",
+      "id": "e36e6450",
+      "topic": "Nick Cannon's Shocking Reason Mariah Carey Left Him",
+      "reason": "VIRAL_BREAKOUT (1007 views)",
+      "source_video_id": "4SdaqFVDXBw",
       "format": "long",
       "comments_hint": [],
-      "created_at": "2026-12-24T22:53:22+00:00",
+      "created_at": "2026-12-25T05:58:45+00:00",
       "consumed": false
     },
     {
-      "id": "c07bc6e4",
-      "topic": "Michael Bolton’s Secret 3-Year Health Battle",
-      "reason": "VIRAL_BREAKOUT (831 views)",
-      "source_video_id": "i2UBCt31214",
+      "id": "587226aa",
+      "topic": "Royal Family's Dubai Escape: What They’re Really After?",
+      "reason": "VIRAL_BREAKOUT (709 views)",
+      "source_video_id": "gq8ZIecvwXE",
       "format": "long",
       "comments_hint": [],
-      "created_at": "2026-12-24T22:53:22+00:00",
+      "created_at": "2026-12-25T05:58:45+00:00",
       "consumed": false
     },
     {
-      "id": "f4d73017",
-      "topic": "Nicky Hilton's Nanny Reveals Shocking Lobster Salad Cover-Up",
-      "reason": "VIRAL_BREAKOUT (774 views)",
-      "source_video_id": "VfYvUzkCtfg",
+      "id": "f003b675",
+      "topic": "Florence Aquino's Sudden Death: What We Know",
+      "reason": "VIRAL_BREAKOUT (1359 views)",
+      "source_video_id": "BelUkYlhSNY",
       "format": "long",
       "comments_hint": [],
-      "created_at": "2026-12-24T22:53:22+00:00",
+      "created_at": "2026-12-25T05:58:45+00:00",
       "consumed": false
     },
     {
-      "id": "50290999",
-      "topic": "Avengers' Secret Post-Credit Scene Now in All Theaters",
-      "reason": "VIRAL_BREAKOUT (319 views)",
-      "source_video_id": "pesWBeCYqGg",
-      "format": "long",
+      "id": "e52ed0e8",
+      "topic": "Chainsaw Man's Assassin Arc: Summer 2027 Reveal + New Cast Shocks Fans!",
+      "reason": "VIRAL_BREAKOUT (304 views)",
+      "source_video_id": "pC-Gq-m3G38",
+      "format": "short",
       "comments_hint": [],
-      "created_at": "2026-12-24T22:53:22+00:00",
+      "created_at": "2026-12-25T05:58:45+00:00",
       "consumed": false
     },
     {
-      "id": "1d3c1bd7",
-      "topic": "Why Radcliffe Won’t Return as Harry Potter?",
-      "reason": "VIRAL_BREAKOUT (764 views)",
-      "source_video_id": "xR6k8ZPj7fQ",
+      "id": "2933fa50",
+      "topic": "Jon Favreau Exposes Robert Downey Jr's Secret",
+      "reason": "VIRAL_BREAKOUT (967 views)",
+      "source_video_id": "RVSLUf8xeK8",
       "format": "long",
       "comments_hint": [],
-      "created_at": "2026-12-24T22:53:22+00:00",
+      "created_at": "2026-12-25T05:58:45+00:00",
       "consumed": false
     },
     {
-      "id": "514240b0",
-      "topic": "Bunnie Xo Claims Divorce Order Silences Her – Shocking Truth!",
-      "reason": "VIRAL_BREAKOUT (212 views)",
-      "source_video_id": "2iL7SrYwplQ",
+      "id": "010b1dd2",
+      "topic": "Avengers: Doomsday's Shocking Lowest Score – Fans React",
+      "reason": "VIRAL_BREAKOUT (787 views)",
+      "source_video_id": "lEmJv6aSaKY",
       "format": "long",
       "comments_hint": [],
-      "created_at": "2026-12-24T22:53:22+00:00",
+      "created_at": "2026-12-25T05:58:45+00:00",
       "consumed": false
     },
     {
-      "id": "eb17c7a2",
-      "topic": "Avengers Doomsday Shatters Tuesday Records?",
-      "reason": "VIRAL_BREAKOUT (132 views)",
-      "source_video_id": "1Iyf2cPzR7Y",
+      "id": "9e1e1961",
+      "topic": "Olivia Rodrigo Beats Taylor Swift: Billboard 200 Showdown!",
+      "reason": "VIRAL_BREAKOUT (879 views)",
+      "source_video_id": "PQWSECmFnWU",
       "format": "long",
       "comments_hint": [],
-      "created_at": "2026-12-24T22:53:22+00:00",
+      "created_at": "2026-12-25T05:58:45+00:00",
       "consumed": false
     },
     {
-      "id": "b0a20f2b",
-      "topic": "Doctor Doom's Secret Stash Could Bring Tom Holland Back!",
-      "reason": "VIRAL_BREAKOUT (153 views)",
-      "source_video_id": "NWFrfsjFMhQ",
+      "id": "3977c234",
+      "topic": "Clint Eastwood's Final Secret: Natural Death Revealed",
+      "reason": "VIRAL_BREAKOUT (940 views)",
+      "source_video_id": "gD6Mbb6dbHQ",
       "format": "long",
       "comments_hint": [],
-      "created_at": "2026-12-24T22:53:22+00:00",
+      "created_at": "2026-12-25T05:58:45+00:00",
       "consumed": false
     }
   ],
@@ -231,11 +231,11 @@
     15,
     21
   ],
-  "last_bonus_dispatch_utc": "2026-12-24T13:51:42+00:00",
+  "last_bonus_dispatch_utc": "2026-12-25T05:58:46+00:00",
   "channel_summary": {
-    "total_tracked": 251,
-    "median_views": 72,
-    "median_views_per_hour": 0.44,
+    "total_tracked": 250,
+    "median_views": 75,
+    "median_views_per_hour": 0.43,
     "top_video_id": "BelUkYlhSNY",
     "top_video_title": "Florence Aquino's Sudden Death: What We Know #Shorts"
   }
