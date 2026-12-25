@@ -1,53 +1,8 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-25T18:57:19+00:00",
+  "last_updated_utc": "2026-12-25T20:24:54+00:00",
   "videos": [
-    {
-      "video_id": "Pubtjx40ZDg",
-      "format": "short",
-      "title": "John Wayne Airport 🔥🎬✨ #shorts #reels #hotnews #trendingnow #viralvideo #Shorts",
-      "description": "California officials voted to rename John Wayne Airport after the actor’s racist remarks, prompting debate on honoring controversial figures.\n\nJohn Wayne Airport Renamed Amid Calls to Remove Racist Legacy\n\nCalifornia officials voted to rename John Wayne Airport after the actor’s racist remarks, prompting debate on honoring controversial figures.\n\nRead the full story: https://gossiphubofficial.blogspot.com/2026/12/john-wayne-airport-renamed-amid-calls.html\n\n#GossipHub #EntertainmentNews #AirportRenaming #JohnWayne #PublicPolicy #John\n\n#Viral #Trending #News #Update #shorts #reels #hotnews #trendingnow",
-      "tags": [
-        "celebrity",
-        "entertainment",
-        "news",
-        "shorts",
-        "viral",
-        "ytshorts"
-      ],
-      "source_headline": "John Wayne Airport 🔥🎬✨ #shorts #reels #hotnews #trendingnow #viralvideo #Shorts",
-      "source_url": "",
-      "voice": "",
-      "hook_style": "",
-      "topic_keywords": [
-        "john",
-        "wayne",
-        "airport",
-        "shorts",
-        "reels"
-      ],
-      "duration_sec": 20.0,
-      "quality_score": 0,
-      "published_at": "2026-12-03T17:27:24Z",
-      "metrics": {
-        "views": 10,
-        "likes": 0,
-        "comments": 0,
-        "age_hours": 524.3,
-        "views_per_hour": 0.02,
-        "engagement_rate": 0.0,
-        "avg_view_percentage": null,
-        "subscribers_gained": 0,
-        "checked_at": "2026-12-25T13:44:57+00:00"
-      },
-      "performance_tier": "UNDERPERFORMING",
-      "metadata_revisions": 0,
-      "last_optimized_at": "",
-      "engagement_comment_posted": false,
-      "thumbnail_updated": false,
-      "actions_taken": []
-    },
     {
       "video_id": "_c70EFe2VQ8",
       "format": "short",
@@ -12215,6 +12170,53 @@
       "quality_score": 100,
       "script_preview": "What Chad Lowe wrote to his dead daughter will leave you speechless. | After Fiona s tragic September death, actor Chad Lowe and wife Kim Painter poured their hearts into a raw, tear filled letter that fans are now reading. | The message, posted on a quiet Instagram story, confesses guilt, love, and a promise to keep her memory alive, yet it also hints at a secret plan the family is keeping.",
       "published_at": "2026-12-25T18:57:19+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "wdZN3RsQZzo",
+      "format": "short",
+      "title": "The Book That Solved Hollywood’s Biggest Mystery #Shorts",
+      "description": "Discover how Tarantino’s new novel 'Cliff Booth' finally solves the biggest mystery from 'Once Upon a Time in Hollywood' and reveals a raucous farewell. Dive into the shocking twist and see why the film’s iconic scene is more than it seems. #Hollywood #Tarantino #CliffBooth #MovieMystery #Sequel\n\nWatch next: https://www.youtube.com/watch?v=BelUkYlhSNY\n\nSource: http://www.hollywoodreporter.com/movies/movie-features/quentin-tarantino-cliff-booth-novel-movie-biggest-mystery-1236781589/",
+      "tags": [
+        "shorts",
+        "CliffBooth",
+        "HollywoodMystery",
+        "Tarantino",
+        "MovieSequel",
+        "OnceUponATimeInHollywood",
+        "FilmTwist",
+        "BookReveal",
+        "HollywoodDrama"
+      ],
+      "source_headline": "The ‘Cliff Booth’ Novel Explains the Movie’s Biggest Mystery - The Hollywood Reporter",
+      "source_url": "http://www.hollywoodreporter.com/movies/movie-features/quentin-tarantino-cliff-booth-novel-movie-biggest-mystery-1236781589/",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "cliff booth",
+        "hollywood mystery",
+        "tarantino",
+        "novel",
+        "sequel"
+      ],
+      "duration_sec": 27.62,
+      "quality_score": 100,
+      "script_preview": "Did you know the biggest mystery in 'Once Upon a Time in Hollywood' was actually solved in a book? | Tarantino's new novel, 'Cliff Booth,' gives a raucous sequel twist, revealing why the old Hollywood legend finally says goodbye. | Inside the pages, we learn how Booth's last stand reshaped the film s infamous shootout, leaving audiences stunned.",
+      "published_at": "2026-12-25T20:24:54+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
