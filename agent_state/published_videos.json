@@ -1,52 +1,8 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-25T14:31:06+00:00",
+  "last_updated_utc": "2026-12-25T18:28:22+00:00",
   "videos": [
-    {
-      "video_id": "DcPjvtWWnF4",
-      "format": "short",
-      "title": "“I Love Playing Characters”—Britney Spears Talks Her New Zine and Merc - Entertainment News Update",
-      "description": "The pop princess partnered with Humberto Leon on a new project revisiting her iconic shoots (including never-before-seen images). “These were such a fun and exciting time in my life and culture.”\n\nRead the full story here: https://www.vogue.com/article/britney-spears-humberto-leon-zine-merch-line\n\nSubscribe to Gossip Hub for daily entertainment updates!",
-      "tags": [
-        "celebrity gossip",
-        "entertainment",
-        "gossiphub",
-        "hollywood",
-        "news update"
-      ],
-      "source_headline": "“I Love Playing Characters”—Britney Spears Talks Her New Zine and Merc - Entertainment News Update",
-      "source_url": "",
-      "voice": "",
-      "hook_style": "",
-      "topic_keywords": [
-        "love",
-        "playing",
-        "characters",
-        "britney",
-        "spears"
-      ],
-      "duration_sec": 60.0,
-      "quality_score": 0,
-      "published_at": "2026-12-03T20:58:28Z",
-      "metrics": {
-        "views": 24,
-        "likes": 0,
-        "comments": 0,
-        "age_hours": 520.8,
-        "views_per_hour": 0.05,
-        "engagement_rate": 0.0,
-        "avg_view_percentage": null,
-        "subscribers_gained": 0,
-        "checked_at": "2026-12-25T13:44:57+00:00"
-      },
-      "performance_tier": "UNDERPERFORMING",
-      "metadata_revisions": 0,
-      "last_optimized_at": "",
-      "engagement_comment_posted": false,
-      "thumbnail_updated": false,
-      "actions_taken": []
-    },
     {
       "video_id": "oWhIfboZUEQ",
       "format": "short",
@@ -12214,6 +12170,51 @@
       "quality_score": 0,
       "script_preview": "",
       "published_at": "2026-12-25T14:31:06+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "Wy0y20cmlf0",
+      "format": "long",
+      "title": "10 Years After George Michael's Death: The Shocking 'Deal or No Deal' Gift He Left Behind",
+      "description": "On this anniversary of George Michael's passing, discover the heartwarming story of how the late pop icon's generosity touched a 'Deal or No Deal' contestant. Watch the emotional message that still resonates. #GeorgeMichael #DealOrNoDeal #CelebrityGenerosity #Christmas\n\nWatch next: https://www.youtube.com/watch?v=BelUkYlhSNY\n\nSource: https://metro.co.uk/2026/12/25/george-michael-miracle-deal-no-deal-babys-message-10-years-singers-death-29861376/",
+      "tags": [
+        "George Michael",
+        "Deal or No Deal",
+        "celebrity generosity",
+        "Christmas surprise",
+        "heartwarming story",
+        "music legend",
+        "tv game show",
+        "viral story"
+      ],
+      "source_headline": "George Michael miracle 'Deal or No Deal' baby's message 10 years after singer's death",
+      "source_url": "https://metro.co.uk/2026/12/25/george-michael-miracle-deal-no-deal-babys-message-10-years-singers-death-29861376/",
+      "voice": "en-US-BrianNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "george michael",
+        "deal or no deal",
+        "celebrity generosity",
+        "christmas"
+      ],
+      "duration_sec": 0.0,
+      "quality_score": 100,
+      "script_preview": "Ten years after George Michael's sudden death, a heart shattering story from 'Deal or No Deal' surfaces one that shows why his legacy still matters today. Imagine a superstar's generosity turning a game show moment into a miracle. | On Christmas 2016, the world lost a music icon. His 52 year old life ended in a quiet home, but his impact echoed beyond the charts. His sudden passing left fans world",
+      "published_at": "2026-12-25T18:28:22+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
