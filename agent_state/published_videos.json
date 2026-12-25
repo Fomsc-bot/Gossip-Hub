@@ -1,53 +1,8 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-25T20:24:54+00:00",
+  "last_updated_utc": "2026-12-25T20:48:54+00:00",
   "videos": [
-    {
-      "video_id": "_c70EFe2VQ8",
-      "format": "short",
-      "title": "Dwts Gleb Savchenko 🔥🎬✨ #shorts #reels #hotnews #trendingnow #viralvideo",
-      "description": "Dancing with the Stars\" pro Gleb Savchenko is asking a judge to toss out his ex-wife's contempt filing after she says he enrolled their daughter, Olivia, in an L.A. school without her permission ... TMZ has learned.\n\n#Viral #Trending #News #Update #shorts #reels #hotnews #trendingnow",
-      "tags": [
-        "celebrity",
-        "entertainment",
-        "news",
-        "shorts",
-        "viral",
-        "ytshorts"
-      ],
-      "source_headline": "Dwts Gleb Savchenko 🔥🎬✨ #shorts #reels #hotnews #trendingnow #viralvideo",
-      "source_url": "",
-      "voice": "",
-      "hook_style": "",
-      "topic_keywords": [
-        "dwts",
-        "gleb",
-        "savchenko",
-        "shorts",
-        "reels"
-      ],
-      "duration_sec": 35.0,
-      "quality_score": 0,
-      "published_at": "2026-12-03T17:02:31Z",
-      "metrics": {
-        "views": 9,
-        "likes": 0,
-        "comments": 0,
-        "age_hours": 524.7,
-        "views_per_hour": 0.02,
-        "engagement_rate": 0.0,
-        "avg_view_percentage": null,
-        "subscribers_gained": 0,
-        "checked_at": "2026-12-25T13:44:57+00:00"
-      },
-      "performance_tier": "UNDERPERFORMING",
-      "metadata_revisions": 0,
-      "last_optimized_at": "",
-      "engagement_comment_posted": false,
-      "thumbnail_updated": false,
-      "actions_taken": []
-    },
     {
       "video_id": "tBTnamwy1gc",
       "format": "short",
@@ -12217,6 +12172,42 @@
       "quality_score": 100,
       "script_preview": "Did you know the biggest mystery in 'Once Upon a Time in Hollywood' was actually solved in a book? | Tarantino's new novel, 'Cliff Booth,' gives a raucous sequel twist, revealing why the old Hollywood legend finally says goodbye. | Inside the pages, we learn how Booth's last stand reshaped the film s infamous shootout, leaving audiences stunned.",
       "published_at": "2026-12-25T20:24:54+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "_oROEP0OF1g",
+      "format": "short",
+      "title": "From SNL to School Boards: AI's 2027 Reckoning #Shorts #Shorts",
+      "description": "Explore how 2027’s AI backlash—from Timothée Chalamet’s SNL plea to Google’s $1 billion settlement—signals a shift in public sentiment and regulatory pressure.\n\nAI Backlash Grows: From SNL to School Boards, 2027’s Reckoning\n\nExplore how 2027’s AI backlash—from Timothée Chalamet’s SNL plea to Google’s $1 billion settlement—signals a shift in public sentiment and regulatory pressure.\n\nRead the full story: https://gossiphubofficial.blogspot.com/2026/12/ai-backlash-grows-from-snl-to-school.html\n\n#GossipHub #EntertainmentNews #AI #Regulation #Education #TechEthics",
+      "tags": [
+        "shorts",
+        "gossiphub",
+        "entertainment",
+        "celebrity"
+      ],
+      "source_headline": "From SNL to School Boards: AI's 2027 Reckoning #Shorts",
+      "source_url": "",
+      "voice": "",
+      "hook_style": "",
+      "topic_keywords": [],
+      "duration_sec": 0.0,
+      "quality_score": 0,
+      "script_preview": "",
+      "published_at": "2026-12-25T20:48:54+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
