@@ -1,53 +1,8 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-25T13:45:14+00:00",
+  "last_updated_utc": "2026-12-25T14:31:06+00:00",
   "videos": [
-    {
-      "video_id": "vE3umd6MlWU",
-      "format": "short",
-      "title": "Mcbride Actor Known 📰🔥⚡ #News #Update #shorts #buzz #mustwatch #viralpost #update",
-      "description": "A cause of death was not immediately provided.\n\n#Viral #Trending #News #Update #shorts #buzz #mustwatch #viralpost",
-      "tags": [
-        "celebrity",
-        "entertainment",
-        "news",
-        "shorts",
-        "viral",
-        "ytshorts"
-      ],
-      "source_headline": "Mcbride Actor Known 📰🔥⚡ #News #Update #shorts #buzz #mustwatch #viralpost #update",
-      "source_url": "",
-      "voice": "",
-      "hook_style": "",
-      "topic_keywords": [
-        "mcbride",
-        "actor",
-        "known",
-        "news",
-        "update"
-      ],
-      "duration_sec": 24.0,
-      "quality_score": 0,
-      "published_at": "2026-12-04T02:09:44Z",
-      "metrics": {
-        "views": 341,
-        "likes": 3,
-        "comments": 2,
-        "age_hours": 515.6,
-        "views_per_hour": 0.66,
-        "engagement_rate": 0.0264,
-        "avg_view_percentage": null,
-        "subscribers_gained": 0,
-        "checked_at": "2026-12-25T13:44:57+00:00"
-      },
-      "performance_tier": "VIRAL_BREAKOUT",
-      "metadata_revisions": 0,
-      "last_optimized_at": "",
-      "engagement_comment_posted": false,
-      "thumbnail_updated": false,
-      "actions_taken": []
-    },
     {
       "video_id": "DcPjvtWWnF4",
       "format": "short",
@@ -12238,6 +12193,42 @@
         "2026-12-25T13:45:03+00:00: optimized metadata -> UC Settlement Could End Campus Violence—What’s Next?",
         "2026-12-25T13:45:06+00:00: updated custom thumbnail"
       ]
+    },
+    {
+      "video_id": "B6Xb3S9cVQM",
+      "format": "short",
+      "title": "Liquid Splash Turns Movie Theater into Crime Scene #Shorts #Shorts",
+      "description": "When a cup of liquid was thrown at patrons in Orland Park, two juveniles were charged. A mother insists it was urine, while police and the theater respond.\n\nLiquid Splash at Orland Park Movie Theater Sparks Charges\n\nWhen a cup of liquid was thrown at patrons in Orland Park, two juveniles were charged. A mother insists it was urine, while police and the theater respond.\n\nRead the full story: https://gossiphubofficial.blogspot.com/2026/12/liquid-splash-at-orland-park-movie.html\n\n#GossipHub #EntertainmentNews #MovieTheaterIncident #OrlandPark #PoliceCharges #PublicSafety",
+      "tags": [
+        "shorts",
+        "gossiphub",
+        "entertainment",
+        "celebrity"
+      ],
+      "source_headline": "Liquid Splash Turns Movie Theater into Crime Scene #Shorts",
+      "source_url": "",
+      "voice": "",
+      "hook_style": "",
+      "topic_keywords": [],
+      "duration_sec": 0.0,
+      "quality_score": 0,
+      "script_preview": "",
+      "published_at": "2026-12-25T14:31:06+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
     }
   ]
 }
