@@ -1,58 +1,8 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-24T23:24:03+00:00",
+  "last_updated_utc": "2026-12-25T01:13:20+00:00",
   "videos": [
-    {
-      "video_id": "uy_364NBjqM",
-      "format": "short",
-      "title": "Pink & Carey Hart Avoid Each Other at School Drop-Offs #Shorts",
-      "description": "Pink and former motocross star Carey Hart were seen separately at their kids' school drop‑offs this week—no wedding rings in sight. Find out what the couple’s recent public appearances could mean for their relationship. Full story: https://pagesix.com/2026/12/03/parents/pink-and-carey-hart-steer-clear-of-each-other-during-separate-school-drop-offs-after-ironing-out-divorce/?utm_source=yahoo&utm_campaign=pagesix&utm_medium=referral Subscribe for daily entertainment updates!\n\nWatch our trending story: https://www.youtube.com/watch?v=B4icWzPrhkY",
-      "tags": [
-        "Carey Hart",
-        "Pink",
-        "breakup",
-        "drama",
-        "exclusive",
-        "feud",
-        "reveal",
-        "shocking",
-        "viral"
-      ],
-      "source_headline": "Pink and Carey Hart steer clear of each other during separate school d - Entertainment News Update",
-      "source_url": "",
-      "voice": "",
-      "hook_style": "",
-      "topic_keywords": [
-        "pink",
-        "carey",
-        "hart",
-        "steer",
-        "clear"
-      ],
-      "duration_sec": 56.0,
-      "quality_score": 0,
-      "published_at": "2026-12-04T20:28:38Z",
-      "metrics": {
-        "views": 14,
-        "likes": 0,
-        "comments": 0,
-        "age_hours": 482.4,
-        "views_per_hour": 0.03,
-        "engagement_rate": 0.0,
-        "avg_view_percentage": null,
-        "subscribers_gained": 0,
-        "checked_at": "2026-12-24T22:53:12+00:00"
-      },
-      "performance_tier": "UNDERPERFORMING",
-      "metadata_revisions": 1,
-      "last_optimized_at": "2026-12-05T07:40:17+00:00",
-      "engagement_comment_posted": false,
-      "thumbnail_updated": false,
-      "actions_taken": [
-        "2026-12-05T07:40:17+00:00: optimized metadata -> Pink & Carey Hart Avoid Each Other at School Drop-Offs #Shorts"
-      ]
-    },
     {
       "video_id": "GLH91CEWr58",
       "format": "short",
@@ -12206,6 +12156,51 @@
       "quality_score": 100,
       "script_preview": "What if I told you Clint Eastwood s final breath was the ultimate secret to staying alive? | Eastwood s family confirmed he died of natural causes in Monterey County, and the coroner s office has verified it. | But why did the world wait weeks to hear? And what could the silent death reveal about Hollywood s aging legends?",
       "published_at": "2026-12-24T23:24:03+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "FcDXrGVldJw",
+      "format": "long",
+      "title": "Why 'Lime Chair Leisure' is the Art Piece Everyone's Talking About",
+      "description": "Discover the mesmerizing new oil painting 'Lime Chair Leisure' by Noah Parker, capturing a timeless moment of reading. See how AtelierOil brings this unique piece to life in 19 sizes. #NoahParker #AtelierOil #LimeChairLeisure #OilPainting\n\nWatch next: https://www.youtube.com/watch?v=BelUkYlhSNY\n\nSource: https://finance.yahoo.com/media-advertising/articles/atelieroil-introduces-lime-chair-leisure-130000735.html",
+      "tags": [
+        "NoahParker",
+        "AtelierOil",
+        "LimeChairLeisure",
+        "OilPainting",
+        "ArtRevolution",
+        "ModernPortrait",
+        "ReadingArt",
+        "HomeDecor"
+      ],
+      "source_headline": "AtelierOil Introduces ‘Lime Chair Leisure,’ a New Oil Painting by Noah Parker",
+      "source_url": "https://finance.yahoo.com/media-advertising/articles/atelieroil-introduces-lime-chair-leisure-130000735.html",
+      "voice": "en-US-BrianNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "impressionist",
+        "oil painting",
+        "atelieroil",
+        "noah parker"
+      ],
+      "duration_sec": 0.0,
+      "quality_score": 100,
+      "script_preview": "What if a single painting could capture the quiet rebellion of a woman in a lime green armchair, and suddenly every art lover's wish list is updated? AtelierOil has just dropped 'Lime Chair Leisure,' a stunning impressionist oil that turns a simple reading moment into a cultural moment. This is why you need to watch now. | Noah Parker, known for his luminous portraits of readers in red heels, step",
+      "published_at": "2026-12-25T01:13:20+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
