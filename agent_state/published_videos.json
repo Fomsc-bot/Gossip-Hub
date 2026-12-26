@@ -1,53 +1,8 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-26T21:49:24+00:00",
+  "last_updated_utc": "2026-12-26T22:41:26+00:00",
   "videos": [
-    {
-      "video_id": "oumwfXs8M5Y",
-      "format": "short",
-      "title": "Rick Reveals Surprise 🔥🎬✨ #shorts #trending #viral #fyp #youtubeshorts #Shorts",
-      "description": "Rick Fox admits a surprising fact about his ex-wife Vanessa Williams and thanks Tyra Banks for helping him speak out, as reported by TVInsider.\n\nRick Fox Reveals Surprise Confession About Vanessa Williams\n\nRick Fox admits a surprising fact about his ex-wife Vanessa Williams and thanks Tyra Banks for helping him speak out, as reported by TVInsider.\n\nRead the full story: https://gossiphubofficial.blogspot.com/2026/12/rick-fox-reveals-surprise-confession.html\n\n#GossipHub #EntertainmentNews #RickFox #VanessaWilliams #TyraBanks #Rick\n\n#Viral #Trending #shorts #trending #viral #fyp #youtubeshorts",
-      "tags": [
-        "celebrity",
-        "entertainment",
-        "news",
-        "shorts",
-        "viral",
-        "ytshorts"
-      ],
-      "source_headline": "Rick Reveals Surprise 🔥🎬✨ #shorts #trending #viral #fyp #youtubeshorts #Shorts",
-      "source_url": "",
-      "voice": "",
-      "hook_style": "",
-      "topic_keywords": [
-        "rick",
-        "reveals",
-        "surprise",
-        "shorts",
-        "trending"
-      ],
-      "duration_sec": 19.0,
-      "quality_score": 0,
-      "published_at": "2026-12-01T19:44:29Z",
-      "metrics": {
-        "views": 816,
-        "likes": 8,
-        "comments": 0,
-        "age_hours": 602.1,
-        "views_per_hour": 1.36,
-        "engagement_rate": 0.0098,
-        "avg_view_percentage": null,
-        "subscribers_gained": 0,
-        "checked_at": "2026-12-26T21:49:13+00:00"
-      },
-      "performance_tier": "VIRAL_BREAKOUT",
-      "metadata_revisions": 0,
-      "last_optimized_at": "",
-      "engagement_comment_posted": false,
-      "thumbnail_updated": false,
-      "actions_taken": []
-    },
     {
       "video_id": "P0X8bccSEB0",
       "format": "short",
@@ -12332,6 +12287,52 @@
       "actions_taken": [
         "2026-12-26T21:49:19+00:00: optimized metadata -> Yasminne Cheng’s Divorce: The Real Reason She Avoided Kids? #Shorts"
       ]
+    },
+    {
+      "video_id": "k9X6B-bSwdA",
+      "format": "short",
+      "title": "Wham! Claims UK & Ireland Christmas #1 Ten Years After George Michael #Shorts",
+      "description": "Wham! claims Christmas #1 in the UK and Ireland with 'Last Christmas', ten years after George Michael's death. Watch how this nostalgic hit tops the charts and why fans are talking. #Wham #LastChristmas #GeorgeMichael #ChristmasMusic\n\nWatch next: https://www.youtube.com/watch?v=BelUkYlhSNY\n\nSource: https://www.rte.ie/entertainment/music/2026/1226/1604053-wham-claim-uks-christmas-number-one-spot/",
+      "tags": [
+        "shorts",
+        "wham",
+        "last christmas",
+        "christmas number one",
+        "george michael",
+        "uk charts",
+        "ireland charts",
+        "music nostalgia",
+        "holiday hits"
+      ],
+      "source_headline": "Wham! claim Christmas number one in both Ireland and UK",
+      "source_url": "https://www.rte.ie/entertainment/music/2026/1226/1604053-wham-claim-uks-christmas-number-one-spot/",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "wham",
+        "last christmas",
+        "christmas number one",
+        "george michael"
+      ],
+      "duration_sec": 24.74,
+      "quality_score": 100,
+      "script_preview": "Did you know Wham! just stole the UK Christmas chart with a surprise that hit a decade after George Michael's passing? | The timeless hit 'Last Christmas' has topped the charts in both Ireland and the UK, marking a historic double win. | But what does this mean for the music scene and why are fans buzzing like never before?",
+      "published_at": "2026-12-26T22:41:26+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
     }
   ]
 }
