@@ -1,53 +1,8 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-26T17:28:14+00:00",
+  "last_updated_utc": "2026-12-26T17:50:12+00:00",
   "videos": [
-    {
-      "video_id": "1_X_2j5Dals",
-      "format": "short",
-      "title": "Pantone Colour Year 🔥🎬✨ #shorts #ytshorts #breakingnews #explore #entertainment",
-      "description": "Pantone has named Aqua Splash, a blue and green blend intended as an antidote to \"screen-based culture and AI \", its 2027 colour of the year.\n\n#News #Update #Breaking #Alert #shorts #ytshorts #breakingnews #explore",
-      "tags": [
-        "celebrity",
-        "entertainment",
-        "news",
-        "shorts",
-        "viral",
-        "ytshorts"
-      ],
-      "source_headline": "Pantone Colour Year 🔥🎬✨ #shorts #ytshorts #breakingnews #explore #entertainment",
-      "source_url": "",
-      "voice": "",
-      "hook_style": "",
-      "topic_keywords": [
-        "pantone",
-        "colour",
-        "year",
-        "shorts",
-        "ytshorts"
-      ],
-      "duration_sec": 31.0,
-      "quality_score": 0,
-      "published_at": "2026-12-02T15:32:19Z",
-      "metrics": {
-        "views": 72,
-        "likes": 0,
-        "comments": 0,
-        "age_hours": 573.5,
-        "views_per_hour": 0.13,
-        "engagement_rate": 0.0,
-        "avg_view_percentage": null,
-        "subscribers_gained": 0,
-        "checked_at": "2026-12-26T13:00:16+00:00"
-      },
-      "performance_tier": "UNDERPERFORMING",
-      "metadata_revisions": 0,
-      "last_optimized_at": "",
-      "engagement_comment_posted": false,
-      "thumbnail_updated": false,
-      "actions_taken": []
-    },
     {
       "video_id": "YczXWrhrH8M",
       "format": "short",
@@ -12287,6 +12242,51 @@
       "quality_score": 90,
       "script_preview": "Everyone is talking about this right now, and for good reason. Today on Gossip Hub, we are breaking down why Inside the Kardashian-Jenner family s lavish annual Christmas bash: Toy station, Starbucks café and more. | Khloé Kardashian recently compared their holiday parties to doing a wedding once a year. | Fans across social media immediately started connecting the dots, pointing out how fast this",
       "published_at": "2026-12-26T17:28:14+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "96MDEqiqHDM",
+      "format": "short",
+      "title": "Korean Pop Rankings Shock: Who Took the Crown? #Shorts",
+      "description": "The Korean Business Research Institute just released the latest singer brand reputation rankings. Find out who claims the top spot and why their brand is soaring. #KoreanPop #SingerRanking #BrandReputation\n\nWatch next: https://www.youtube.com/watch?v=BelUkYlhSNY\n\nSource: https://www.soompi.com/article/1900539wpp/december-singer-brand-reputation-rankings-announced-7",
+      "tags": [
+        "Korean pop",
+        "singer ranking",
+        "brand reputation",
+        "pop music",
+        "K-pop",
+        "music industry",
+        "viral",
+        "shorts"
+      ],
+      "source_headline": "December Singer Brand Reputation Rankings Announced",
+      "source_url": "https://www.soompi.com/article/1900539wpp/december-singer-brand-reputation-rankings-announced-7",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "singer",
+        "brand reputation",
+        "ranking",
+        "korean pop"
+      ],
+      "duration_sec": 27.14,
+      "quality_score": 100,
+      "script_preview": "What if your favorite singer s brand reputation just flipped the script ranking secrets revealed? | The Korean Business Research Institute pulled the curtain on this month s star rankings, and the top spot belongs to an unexpected name. | Why did this artist climb so fast? The secret? A viral campaign that turned fans into brand ambassadors.",
+      "published_at": "2026-12-26T17:50:12+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
