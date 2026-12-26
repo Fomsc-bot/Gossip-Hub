@@ -1,53 +1,8 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-25T23:21:55+00:00",
+  "last_updated_utc": "2026-12-26T00:55:21+00:00",
   "videos": [
-    {
-      "video_id": "B6_KeH_lq0k",
-      "format": "short",
-      "title": "Dwts Gleb Savchenko 🔥🎬✨ #shorts #reels #hotnews #trendingnow #viralvideo",
-      "description": "Dancing with the Stars\" pro Gleb Savchenko is asking a judge to toss out his ex-wife's contempt filing after she says he enrolled their daughter, Olivia, in an L.A. school without her permission ... TMZ has learned.\n\n#Viral #Trending #News #Update #shorts #reels #hotnews #trendingnow",
-      "tags": [
-        "celebrity",
-        "entertainment",
-        "news",
-        "shorts",
-        "viral",
-        "ytshorts"
-      ],
-      "source_headline": "Dwts Gleb Savchenko 🔥🎬✨ #shorts #reels #hotnews #trendingnow #viralvideo",
-      "source_url": "",
-      "voice": "",
-      "hook_style": "",
-      "topic_keywords": [
-        "dwts",
-        "gleb",
-        "savchenko",
-        "shorts",
-        "reels"
-      ],
-      "duration_sec": 35.0,
-      "quality_score": 0,
-      "published_at": "2026-12-03T15:14:23Z",
-      "metrics": {
-        "views": 223,
-        "likes": 0,
-        "comments": 0,
-        "age_hours": 535.7,
-        "views_per_hour": 0.42,
-        "engagement_rate": 0.0,
-        "avg_view_percentage": null,
-        "subscribers_gained": 0,
-        "checked_at": "2026-12-25T22:53:56+00:00"
-      },
-      "performance_tier": "OUTPERFORMING",
-      "metadata_revisions": 0,
-      "last_optimized_at": "",
-      "engagement_comment_posted": false,
-      "thumbnail_updated": false,
-      "actions_taken": []
-    },
     {
       "video_id": "HCOuwp6gvBE",
       "format": "short",
@@ -12247,6 +12202,56 @@
       "quality_score": 100,
       "script_preview": "Brooke Shields just posted a Christmas photo that s sparking a debate worldwide. | She shared a cozy picture with her daughters, yet her husband Chris Henchy was arrested for DWI just weeks ago, causing drama. | Fans are buzzing some say it's a bold move, others whisper about a possible split, leaving everyone guessing.",
       "published_at": "2026-12-25T23:21:55+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "QWRpEz98SDQ",
+      "format": "long",
+      "title": "What happened between Clint Eastwood and Sondra Locke? Inside the — The Untold Story",
+      "description": "What happened between Clint Eastwood and Sondra Locke? Inside their bitter Hollywood breakup\n\nClint Eastwood and Sondra Locke made six movies together and had a 13-year romance. But their bitter breakup led to two lawsuits, explosive allegations, and a Hollywood battle that followed Locke for decades.\nWatch our trending video: https://www.youtube.com/watch?v=BelUkYlhSNY\n\nSource: https://ew.com/what-happened-between-clint-eastwood-and-sondra-locke-12411431\n\n#GossipHub #CelebrityNews #EntertainmentNews #Hollywood",
+      "tags": [
+        "what",
+        "happened",
+        "between",
+        "clint",
+        "eastwood",
+        "sondra",
+        "gossip hub",
+        "celebrity news",
+        "entertainment",
+        "viral",
+        "news update"
+      ],
+      "source_headline": "What happened between Clint Eastwood and Sondra Locke? Inside their bitter Hollywood breakup - Entertainment Weekly",
+      "source_url": "https://ew.com/what-happened-between-clint-eastwood-and-sondra-locke-12411431",
+      "voice": "en-US-BrianNeural",
+      "hook_style": "contrarian_twist",
+      "topic_keywords": [
+        "What",
+        "happened",
+        "between",
+        "Clint",
+        "Eastwood",
+        "Sondra"
+      ],
+      "duration_sec": 0.0,
+      "quality_score": 100,
+      "script_preview": "Nobody saw this celebrity twist coming. Today on Gossip Hub, we are breaking down why What happened between Clint Eastwood and Sondra Locke? Inside their bitter Hollywood breakup. | Clint Eastwood and Sondra Locke made six movies together and had a 13-year romance. But their bitter breakup led to two lawsuits, explosive allegations, and a Hollywood battle that followed Locke for decades. | Fans ac",
+      "published_at": "2026-12-26T00:55:21+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
