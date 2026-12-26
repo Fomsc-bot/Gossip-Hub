@@ -1,53 +1,8 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-26T05:52:00+00:00",
+  "last_updated_utc": "2026-12-26T07:31:19+00:00",
   "videos": [
-    {
-      "video_id": "dmH633PSiz8",
-      "format": "short",
-      "title": "Haida Nation Wins 🔥🎬✨ #shorts #reels #hotnews #trendingnow #viralvideo #Shorts",
-      "description": "CBC reports that Geraldine Russ, a Haida Nation mother of 13, won MasterChef Canada Season 9, earning $100,000 and spotlighting Indigenous talent and a chance t\n\nHaida Nation Mom Wins $100,000 on MasterChef Canada\n\nCBC reports that Geraldine Russ, a Haida Nation mother of 13, won MasterChef Canada Season 9, earning $100,000 and spotlighting Indigenous talent and a chance t\n\nRead the full story: https://gossiphubofficial.blogspot.com/2026/12/haida-nation-mom-wins-100000-on.html\n\n#GossipHub #EntertainmentNews #Haida #Nation #Mom #Wins\n\n#Viral #Trending #News #Update #shorts #reels #hotnews #trendingnow",
-      "tags": [
-        "celebrity",
-        "entertainment",
-        "news",
-        "shorts",
-        "viral",
-        "ytshorts"
-      ],
-      "source_headline": "Haida Nation Wins 🔥🎬✨ #shorts #reels #hotnews #trendingnow #viralvideo #Shorts",
-      "source_url": "",
-      "voice": "",
-      "hook_style": "",
-      "topic_keywords": [
-        "haida",
-        "nation",
-        "wins",
-        "shorts",
-        "reels"
-      ],
-      "duration_sec": 19.0,
-      "quality_score": 0,
-      "published_at": "2026-12-03T08:35:30Z",
-      "metrics": {
-        "views": 272,
-        "likes": 0,
-        "comments": 0,
-        "age_hours": 549.3,
-        "views_per_hour": 0.5,
-        "engagement_rate": 0.0,
-        "avg_view_percentage": null,
-        "subscribers_gained": 0,
-        "checked_at": "2026-12-26T05:51:50+00:00"
-      },
-      "performance_tier": "OUTPERFORMING",
-      "metadata_revisions": 0,
-      "last_optimized_at": "",
-      "engagement_comment_posted": false,
-      "thumbnail_updated": false,
-      "actions_taken": []
-    },
     {
       "video_id": "pLvzix5Wswk",
       "format": "short",
@@ -12294,6 +12249,52 @@
       "actions_taken": [
         "2026-12-26T05:51:54+00:00: optimized metadata -> Why Fans Are Secretly Watching HBO's Harry Potter? #Shorts"
       ]
+    },
+    {
+      "video_id": "ppbh7HST-AE",
+      "format": "short",
+      "title": "Scott Eastwood Pays Tribute: Rare Photo with Clint Revealed #Shorts",
+      "description": "Scott Eastwood pays tribute to his late father Clint with a rare childhood photo that went viral. Watch the emotional moment that captured a family legacy. #ClintEastwood #ScottEastwood #Tribute #Family #Hollywood\n\nWatch next: https://www.youtube.com/watch?v=BelUkYlhSNY\n\nSource: https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/scott-eastwood-shares-rare-childhood-191533236.html",
+      "tags": [
+        "shorts",
+        "Clint Eastwood",
+        "Scott Eastwood",
+        "Hollywood",
+        "Tribute",
+        "Christmas",
+        "Family",
+        "Celebrity",
+        "Carmel"
+      ],
+      "source_headline": "Scott Eastwood Shares Rare Childhood Photo With Dad Clint in First Tribute Since His Death",
+      "source_url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/scott-eastwood-shares-rare-childhood-191533236.html",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "clint eastwood",
+        "scott eastwood",
+        "childhood photo",
+        "tribute"
+      ],
+      "duration_sec": 34.29,
+      "quality_score": 100,
+      "script_preview": "Did you ever imagine a hero's legacy could be captured in a single photo? | Scott Eastwood, 40, paid tribute to his late father, Clint Eastwood, by sharing a rare childhood picture of him perched on his dad s shoulders, posted on Instagram on Christmas Eve. | The photo shows a young Scott laughing, his eyes bright, with Clint's arm around him what does this reveal about their bond? And why did Sco",
+      "published_at": "2026-12-26T07:31:19+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
     }
   ]
 }
