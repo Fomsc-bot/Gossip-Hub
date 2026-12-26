@@ -1,53 +1,8 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-26T19:18:33+00:00",
+  "last_updated_utc": "2026-12-26T19:36:21+00:00",
   "videos": [
-    {
-      "video_id": "gIjQ0xCTpzU",
-      "format": "short",
-      "title": "Surprise Announcement Confirms 🔄📢✨ #shorts #ytshorts #breakingnews #explore #entertainment",
-      "description": "We just got a big announcement from Gavin Verhey about Commander bans, specifically when they're happening and how they are handling them going forward. But which cards are on the chopping block, and\n\n#News #Update #Breaking #Alert #shorts #ytshorts #breakingnews #explore",
-      "tags": [
-        "celebrity",
-        "entertainment",
-        "news",
-        "shorts",
-        "viral",
-        "ytshorts"
-      ],
-      "source_headline": "Surprise Announcement Confirms 🔄📢✨ #shorts #ytshorts #breakingnews #explore #entertainment",
-      "source_url": "",
-      "voice": "",
-      "hook_style": "",
-      "topic_keywords": [
-        "surprise",
-        "announcement",
-        "confirms",
-        "shorts",
-        "ytshorts"
-      ],
-      "duration_sec": 30.0,
-      "quality_score": 0,
-      "published_at": "2026-12-02T11:04:31Z",
-      "metrics": {
-        "views": 6,
-        "likes": 0,
-        "comments": 0,
-        "age_hours": 577.9,
-        "views_per_hour": 0.01,
-        "engagement_rate": 0.0,
-        "avg_view_percentage": null,
-        "subscribers_gained": 0,
-        "checked_at": "2026-12-26T13:00:16+00:00"
-      },
-      "performance_tier": "UNDERPERFORMING",
-      "metadata_revisions": 0,
-      "last_optimized_at": "",
-      "engagement_comment_posted": false,
-      "thumbnail_updated": false,
-      "actions_taken": []
-    },
     {
       "video_id": "a4CJw3DElp0",
       "format": "short",
@@ -12289,6 +12244,42 @@
       "quality_score": 100,
       "script_preview": "Scott Eastwood just revealed a secret about his dad that no one saw coming. | After Clint Eastwood s passing, the actor says the family can feel the love and support that surrounded him. | He s been in four of his dad s films From 'The Bridges of Madison County' to 'The Mule' and now he s sharing his personal tribute.",
       "published_at": "2026-12-26T19:18:33+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "iQ7jHmWTJo0",
+      "format": "short",
+      "title": "Netflix Pulls Controversial AI Montage From Fincher Film #Shorts #Shorts",
+      "description": "Netflix has deleted a mocked AI scene from David Fincher’s film, raising questions about AI in filmmaking. Learn why it matters and what’s still unclear.\n\nNetflix Removes Mocked AI Montage From David Fincher’s New Film\n\nNetflix has deleted a mocked AI scene from David Fincher’s film, raising questions about AI in filmmaking. Learn why it matters and what’s still unclear.\n\nRead the full story: https://gossiphubofficial.blogspot.com/2026/12/netflix-removes-mocked-ai-montage-from.html\n\n#GossipHub #EntertainmentNews #AIInFilm #DavidFincher #Netflix #GenerativeAI",
+      "tags": [
+        "shorts",
+        "gossiphub",
+        "entertainment",
+        "celebrity"
+      ],
+      "source_headline": "Netflix Pulls Controversial AI Montage From Fincher Film #Shorts",
+      "source_url": "",
+      "voice": "",
+      "hook_style": "",
+      "topic_keywords": [],
+      "duration_sec": 0.0,
+      "quality_score": 0,
+      "script_preview": "",
+      "published_at": "2026-12-26T19:36:21+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
