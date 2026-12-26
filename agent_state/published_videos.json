@@ -1,53 +1,8 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-26T17:50:12+00:00",
+  "last_updated_utc": "2026-12-26T19:18:33+00:00",
   "videos": [
-    {
-      "video_id": "YczXWrhrH8M",
-      "format": "short",
-      "title": "Rock Responds Criticism 🔥🎬✨ #shorts #ytshorts #breakingnews #explore #entertainment",
-      "description": "The Rock came to WWE Survivor Series to say \"thank you and I love you.\" He did exactly that to celebrate his 30th anniversary in WWE.\n\n#News #Update #Breaking #Alert #shorts #ytshorts #breakingnews #explore",
-      "tags": [
-        "celebrity",
-        "entertainment",
-        "news",
-        "shorts",
-        "viral",
-        "ytshorts"
-      ],
-      "source_headline": "Rock Responds Criticism 🔥🎬✨ #shorts #ytshorts #breakingnews #explore #entertainment",
-      "source_url": "",
-      "voice": "",
-      "hook_style": "",
-      "topic_keywords": [
-        "rock",
-        "responds",
-        "criticism",
-        "shorts",
-        "ytshorts"
-      ],
-      "duration_sec": 32.0,
-      "quality_score": 0,
-      "published_at": "2026-12-02T12:51:42Z",
-      "metrics": {
-        "views": 235,
-        "likes": 3,
-        "comments": 0,
-        "age_hours": 576.1,
-        "views_per_hour": 0.41,
-        "engagement_rate": 0.0128,
-        "avg_view_percentage": null,
-        "subscribers_gained": 0,
-        "checked_at": "2026-12-26T13:00:16+00:00"
-      },
-      "performance_tier": "OUTPERFORMING",
-      "metadata_revisions": 0,
-      "last_optimized_at": "",
-      "engagement_comment_posted": false,
-      "thumbnail_updated": false,
-      "actions_taken": []
-    },
     {
       "video_id": "gIjQ0xCTpzU",
       "format": "short",
@@ -12287,6 +12242,53 @@
       "quality_score": 100,
       "script_preview": "What if your favorite singer s brand reputation just flipped the script ranking secrets revealed? | The Korean Business Research Institute pulled the curtain on this month s star rankings, and the top spot belongs to an unexpected name. | Why did this artist climb so fast? The secret? A viral campaign that turned fans into brand ambassadors.",
       "published_at": "2026-12-26T17:50:12+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "3AmvONokMMY",
+      "format": "short",
+      "title": "What Scott Eastwood Says About Clint After His Death #Shorts",
+      "description": "Scott Eastwood pays heartfelt tribute to his late father, Clint Eastwood, after the legendary director's passing. He reveals how the family feels the love and support that surrounded him, and shares his personal memories from their collaborations. #ClintEastwood #ScottEastwood #HollywoodLegacy #FamilyLove #Shorts\n\nWatch next: https://www.youtube.com/watch?v=BelUkYlhSNY\n\nSource: http://www.hollywoodreporter.com/movies/movie-news/scott-eastwood-pays-tribute-father-clint-eastwood-death-1236782815/",
+      "tags": [
+        "ClintEastwood",
+        "ScottEastwood",
+        "HollywoodLegacy",
+        "FamilyLove",
+        "MovieTribute",
+        "EastwoodFamily",
+        "Shorts",
+        "HollywoodDrama"
+      ],
+      "source_headline": "Scott Eastwood Speaks Out After Father Clint Eastwood’s Death, Says “Family Can Feel” the “Love and Support” - The Hollywood Reporter",
+      "source_url": "http://www.hollywoodreporter.com/movies/movie-news/scott-eastwood-pays-tribute-father-clint-eastwood-death-1236782815/",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "clint",
+        "eastwood",
+        "scott",
+        "legacy",
+        "tribute",
+        "family"
+      ],
+      "duration_sec": 25.65,
+      "quality_score": 100,
+      "script_preview": "Scott Eastwood just revealed a secret about his dad that no one saw coming. | After Clint Eastwood s passing, the actor says the family can feel the love and support that surrounded him. | He s been in four of his dad s films From 'The Bridges of Madison County' to 'The Mule' and now he s sharing his personal tribute.",
+      "published_at": "2026-12-26T19:18:33+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
