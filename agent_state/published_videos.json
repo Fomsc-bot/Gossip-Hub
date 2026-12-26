@@ -1,53 +1,8 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-26T13:00:32+00:00",
+  "last_updated_utc": "2026-12-26T13:58:57+00:00",
   "videos": [
-    {
-      "video_id": "B4icWzPrhkY",
-      "format": "short",
-      "title": "Alicia Keys Announced 🔥🎬✨ #shorts #ytshorts #breakingnews #explore #entertainment",
-      "description": "The 17-time Grammy-winning artist will be the Super Bowl's opening act Feb. 14, 2027.\n\n#News #Update #Breaking #Alert #shorts #ytshorts #breakingnews #explore",
-      "tags": [
-        "celebrity",
-        "entertainment",
-        "news",
-        "shorts",
-        "viral",
-        "ytshorts"
-      ],
-      "source_headline": "Alicia Keys Announced 🔥🎬✨ #shorts #ytshorts #breakingnews #explore #entertainment",
-      "source_url": "",
-      "voice": "",
-      "hook_style": "",
-      "topic_keywords": [
-        "alicia",
-        "keys",
-        "announced",
-        "shorts",
-        "ytshorts"
-      ],
-      "duration_sec": 25.0,
-      "quality_score": 0,
-      "published_at": "2026-12-02T22:56:46Z",
-      "metrics": {
-        "views": 947,
-        "likes": 5,
-        "comments": 1,
-        "age_hours": 566.1,
-        "views_per_hour": 1.67,
-        "engagement_rate": 0.0084,
-        "avg_view_percentage": 35.91,
-        "subscribers_gained": 0,
-        "checked_at": "2026-12-26T13:00:16+00:00"
-      },
-      "performance_tier": "VIRAL_BREAKOUT",
-      "metadata_revisions": 0,
-      "last_optimized_at": "",
-      "engagement_comment_posted": false,
-      "thumbnail_updated": false,
-      "actions_taken": []
-    },
     {
       "video_id": "OP5o3WuFKUw",
       "format": "short",
@@ -12305,6 +12260,42 @@
       "actions_taken": [
         "2026-12-26T13:00:17+00:00: posted engagement comment"
       ]
+    },
+    {
+      "video_id": "WVt8vV3A6SE",
+      "format": "short",
+      "title": "Queen Camilla Skips Christmas Service—Flu Shock? #Shorts #Shorts",
+      "description": "Queen Camilla skips the Sandringham Christmas Day service due to flu, while King Charles III uses his speech to highlight compassion in a tech‑driven world.\n\nQueen Camilla Misses Sandringham Christmas Service Amid Flu\n\nQueen Camilla skips the Sandringham Christmas Day service due to flu, while King Charles III uses his speech to highlight compassion in a tech‑driven world.\n\nRead the full story: https://gossiphubofficial.blogspot.com/2026/12/queen-camilla-misses-sandringham.html\n\n#GossipHub #EntertainmentNews #Queen #Camilla #Misses #Sandringham",
+      "tags": [
+        "shorts",
+        "gossiphub",
+        "entertainment",
+        "celebrity"
+      ],
+      "source_headline": "Queen Camilla Skips Christmas Service—Flu Shock? #Shorts",
+      "source_url": "",
+      "voice": "",
+      "hook_style": "",
+      "topic_keywords": [],
+      "duration_sec": 0.0,
+      "quality_score": 0,
+      "script_preview": "",
+      "published_at": "2026-12-26T13:58:57+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
     }
   ]
 }
