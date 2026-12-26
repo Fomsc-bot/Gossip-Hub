@@ -1,52 +1,8 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-26T13:58:57+00:00",
+  "last_updated_utc": "2026-12-26T17:28:14+00:00",
   "videos": [
-    {
-      "video_id": "OP5o3WuFKUw",
-      "format": "short",
-      "title": "Nick Jonas marks 8th wedding anniversary with Priyanka Chopra; shares  - Entertainment News Update",
-      "description": "Nick Jonas and Priyanka Chopra are celebrating eight years of marriage, and the singer marked the occasion by taking a trip down memory lane.\n\nRead the full story here: https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/nick-jonas-marks-8th-wedding-anniversary-with-priyanka-chopra-shares-unseen-pics-from-first-date-and-engagement-trip/articleshow/136357362.cms\n\nSubscribe to Gossip Hub for daily entertainment updates!",
-      "tags": [
-        "celebrity gossip",
-        "entertainment",
-        "gossiphub",
-        "hollywood",
-        "news update"
-      ],
-      "source_headline": "Nick Jonas marks 8th wedding anniversary with Priyanka Chopra; shares  - Entertainment News Update",
-      "source_url": "",
-      "voice": "",
-      "hook_style": "",
-      "topic_keywords": [
-        "nick",
-        "jonas",
-        "marks",
-        "wedding",
-        "anniversary"
-      ],
-      "duration_sec": 58.0,
-      "quality_score": 0,
-      "published_at": "2026-12-02T16:41:15Z",
-      "metrics": {
-        "views": 6,
-        "likes": 0,
-        "comments": 0,
-        "age_hours": 572.3,
-        "views_per_hour": 0.01,
-        "engagement_rate": 0.0,
-        "avg_view_percentage": null,
-        "subscribers_gained": 0,
-        "checked_at": "2026-12-26T13:00:16+00:00"
-      },
-      "performance_tier": "UNDERPERFORMING",
-      "metadata_revisions": 0,
-      "last_optimized_at": "",
-      "engagement_comment_posted": false,
-      "thumbnail_updated": false,
-      "actions_taken": []
-    },
     {
       "video_id": "1_X_2j5Dals",
       "format": "short",
@@ -12281,6 +12237,56 @@
       "quality_score": 0,
       "script_preview": "",
       "published_at": "2026-12-26T13:58:57+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "6PRmdvqlW-0",
+      "format": "long",
+      "title": "Inside the Kardashian-Jenner family’s lavish annual Christmas bas — The Untold Story",
+      "description": "Inside the Kardashian-Jenner family’s lavish annual Christmas bash: Toy station, Starbucks café and more\n\nKhloé Kardashian recently compared their holiday parties to “doing a wedding once a year.”\nWatch our trending video: https://www.youtube.com/watch?v=BelUkYlhSNY\n\nSource: https://pagesix.com/2026/12/25/celebrity-news/kardashian-jenner-family-goes-all-out-for-annual-christmas-party/\n\n#GossipHub #CelebrityNews #EntertainmentNews #Hollywood",
+      "tags": [
+        "inside",
+        "kardashian",
+        "jenner",
+        "family",
+        "lavish",
+        "annual",
+        "gossip hub",
+        "celebrity news",
+        "entertainment",
+        "viral",
+        "news update"
+      ],
+      "source_headline": "Inside the Kardashian-Jenner family’s lavish annual Christmas bash: Toy station, Starbucks café and more - Page Six",
+      "source_url": "https://pagesix.com/2026/12/25/celebrity-news/kardashian-jenner-family-goes-all-out-for-annual-christmas-party/",
+      "voice": "en-US-BrianNeural",
+      "hook_style": "breaking_insider",
+      "topic_keywords": [
+        "Inside",
+        "Kardashian",
+        "Jenner",
+        "family",
+        "lavish",
+        "annual"
+      ],
+      "duration_sec": 0.0,
+      "quality_score": 90,
+      "script_preview": "Everyone is talking about this right now, and for good reason. Today on Gossip Hub, we are breaking down why Inside the Kardashian-Jenner family s lavish annual Christmas bash: Toy station, Starbucks café and more. | Khloé Kardashian recently compared their holiday parties to doing a wedding once a year. | Fans across social media immediately started connecting the dots, pointing out how fast this",
+      "published_at": "2026-12-26T17:28:14+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
