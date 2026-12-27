@@ -1,63 +1,8 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-27T13:15:12+00:00",
+  "last_updated_utc": "2026-12-27T14:12:30+00:00",
   "videos": [
-    {
-      "video_id": "W7WnkblOmLo",
-      "format": "long",
-      "title": "Meghan & Harry Share Cozy Fire‑Scene—What It Means for Their Future",
-      "description": "Meghan Markle and Prince Harry post a warm family photo by the fireplace in their new UK home, sparking fresh speculation about their future together. Watch the full reveal and join the conversation! Watch next: https://www.youtube.com/watch?v=B4icWzPrhkY #MeghanMarkle #PrinceHarry #RoyalFamily\n\nWatch our trending story: https://www.youtube.com/watch?v=B4icWzPrhkY",
-      "tags": [
-        "Family Photo",
-        "Fireplace",
-        "Meghan Markle",
-        "New Home",
-        "Prince Harry",
-        "Royal Family",
-        "Royal Family 2026",
-        "Royal Family 2027",
-        "Royal News",
-        "Royal Secrets",
-        "Royal Speculation",
-        "Royal Updates",
-        "UK"
-      ],
-      "source_headline": "Meghan Markle reveals sweet family photo sitting on her fireplace in new UK home with Prince Harry - Page Six",
-      "source_url": "https://pagesix.com/2026/12/03/royal-family/meghan-markle-reveals-sweet-family-photo-sitting-on-her-fireplace-in-new-uk-home-with-prince-harry/",
-      "voice": "en-US-AndrewMultilingualNeural",
-      "hook_style": "curiosity_gap",
-      "topic_keywords": [
-        "meghan",
-        "harry",
-        "royal",
-        "family photo"
-      ],
-      "duration_sec": 113.0,
-      "quality_score": 100,
-      "script_preview": "Picture this: Meghan Markle, the former Hollywood star, steps into the spotlight again this time, not with a charity gala but a cozy, intimate snapshot of her and Prince Harry lounging by a crackling fireplace in their newly minted UK home. Why does this matter now? Because every glance into that photo whispers a secret about the couple s private life, a narrative that could rewrite the royal saga",
-      "published_at": "2026-12-05T08:13:49Z",
-      "metrics": {
-        "views": 59,
-        "likes": 2,
-        "comments": 0,
-        "age_hours": 533.0,
-        "views_per_hour": 0.11,
-        "engagement_rate": 0.0339,
-        "avg_view_percentage": null,
-        "subscribers_gained": 0,
-        "checked_at": "2026-12-27T13:14:56+00:00"
-      },
-      "performance_tier": "UNDERPERFORMING",
-      "metadata_revisions": 1,
-      "last_optimized_at": "2026-12-05T20:28:56+00:00",
-      "engagement_comment_posted": false,
-      "thumbnail_updated": true,
-      "actions_taken": [
-        "2026-12-05T20:28:56+00:00: optimized metadata -> Meghan & Harry Share Cozy Fire‑Scene—What It Means for Their Future",
-        "2026-12-05T20:28:59+00:00: updated custom thumbnail"
-      ]
-    },
     {
       "video_id": "12xvxjjw95k",
       "format": "short",
@@ -12373,6 +12318,42 @@
         "2026-12-27T13:15:01+00:00: optimized metadata -> Pink’s Cosmic Message After Hart Split: What’s Really Ahead?",
         "2026-12-27T13:15:06+00:00: updated custom thumbnail"
       ]
+    },
+    {
+      "video_id": "zQvxXv63boM",
+      "format": "short",
+      "title": "Brooke Shields Shares Holiday Pics While Husband Arrested for DWI! #Shorts #Shorts",
+      "description": "Brooke Shields posted Christmas photos with her husband and daughters after Chris Henchy’s DWI arrest in Southampton. Here’s what the family shared and the case\n\nBrooke Shields Shares Holiday Photos Amid Husband’s DWI Arrest\n\nBrooke Shields posted Christmas photos with her husband and daughters after Chris Henchy’s DWI arrest in Southampton. Here’s what the family shared and the case\n\nRead the full story: https://gossiphubofficial.blogspot.com/2026/12/brooke-shields-shares-holiday-photos.html\n\n#GossipHub #EntertainmentNews #CelebrityNews #Entertainment #Family #LegalIssues",
+      "tags": [
+        "shorts",
+        "gossiphub",
+        "entertainment",
+        "celebrity"
+      ],
+      "source_headline": "Brooke Shields Shares Holiday Pics While Husband Arrested for DWI! #Shorts",
+      "source_url": "",
+      "voice": "",
+      "hook_style": "",
+      "topic_keywords": [],
+      "duration_sec": 0.0,
+      "quality_score": 0,
+      "script_preview": "",
+      "published_at": "2026-12-27T14:12:30+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
     }
   ]
 }
