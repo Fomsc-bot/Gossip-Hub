@@ -1,53 +1,8 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-26T22:41:26+00:00",
+  "last_updated_utc": "2026-12-27T00:27:13+00:00",
   "videos": [
-    {
-      "video_id": "P0X8bccSEB0",
-      "format": "short",
-      "title": "Observer Editor Chief 🔥🎬✨ #shorts #trending #viral #fyp #youtubeshorts",
-      "description": "The Observer's boss James Harding says an interview and podcast \"is no rehabilitation exercise\".\n\n#Viral #Trending #shorts #trending #viral #fyp #youtubeshorts",
-      "tags": [
-        "celebrity",
-        "entertainment",
-        "news",
-        "shorts",
-        "viral",
-        "ytshorts"
-      ],
-      "source_headline": "Observer Editor Chief 🔥🎬✨ #shorts #trending #viral #fyp #youtubeshorts",
-      "source_url": "",
-      "voice": "",
-      "hook_style": "",
-      "topic_keywords": [
-        "observer",
-        "editor",
-        "chief",
-        "shorts",
-        "trending"
-      ],
-      "duration_sec": 25.0,
-      "quality_score": 0,
-      "published_at": "2026-12-01T17:37:09Z",
-      "metrics": {
-        "views": 3,
-        "likes": 0,
-        "comments": 0,
-        "age_hours": 604.2,
-        "views_per_hour": 0.0,
-        "engagement_rate": 0.0,
-        "avg_view_percentage": null,
-        "subscribers_gained": 0,
-        "checked_at": "2026-12-26T21:49:13+00:00"
-      },
-      "performance_tier": "UNDERPERFORMING",
-      "metadata_revisions": 0,
-      "last_optimized_at": "",
-      "engagement_comment_posted": false,
-      "thumbnail_updated": false,
-      "actions_taken": []
-    },
     {
       "video_id": "2C7dwDUAgLI",
       "format": "short",
@@ -12318,6 +12273,51 @@
       "quality_score": 100,
       "script_preview": "Did you know Wham! just stole the UK Christmas chart with a surprise that hit a decade after George Michael's passing? | The timeless hit 'Last Christmas' has topped the charts in both Ireland and the UK, marking a historic double win. | But what does this mean for the music scene and why are fans buzzing like never before?",
       "published_at": "2026-12-26T22:41:26+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "wvm8jTh5G_8",
+      "format": "long",
+      "title": "Did Bel Powley & Daniel Rigby Actually Get Married on Set? | Harry Potter Wedding Reveal",
+      "description": "Bel Powley and Daniel Rigby say they had a full-on wedding while filming the new HBO Harry Potter series. Find out the details of this on-set romance and what it means for the Dursley family drama. #HarryPotter #BelPowley #DanielRigby #HBO\n\nWatch next: https://www.youtube.com/watch?v=BelUkYlhSNY\n\nSource: https://www.yahoo.com/entertainment/tv/articles/harry-potter-bel-powley-says-120000071.html",
+      "tags": [
+        "HarryPotter",
+        "BelPowley",
+        "DanielRigby",
+        "HBO",
+        "WizardWedding",
+        "Dursley",
+        "CoStarLove",
+        "HarryPotterSeries"
+      ],
+      "source_headline": "“Harry Potter”’s Bel Powley Says She and Daniel Rigby Had a ‘Full-on Wedding’ While Filming (Exclusive)",
+      "source_url": "https://www.yahoo.com/entertainment/tv/articles/harry-potter-bel-powley-says-120000071.html",
+      "voice": "en-US-BrianNeural",
+      "hook_style": "shock_reveal",
+      "topic_keywords": [
+        "harry potter",
+        "bel powley",
+        "daniel rigby",
+        "hbo"
+      ],
+      "duration_sec": 0.0,
+      "quality_score": 100,
+      "script_preview": "Just in: Bel Powley and Daniel Rigby reportedly had a full-on wedding while filming the new HBO Harry Potter series. Why does this matter now? Because the show premieres next month and fans are craving behind-the-scenes drama. | The Dursleys, the beloved parents of the wizard, are portrayed by these two actors. Their off-screen chemistry has sparked rumors, but the official storyline keeps them as",
+      "published_at": "2026-12-27T00:27:13+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
