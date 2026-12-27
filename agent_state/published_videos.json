@@ -1,54 +1,8 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-27T18:12:52+00:00",
+  "last_updated_utc": "2026-12-27T19:25:38+00:00",
   "videos": [
-    {
-      "video_id": "AFaMqYwpoEs",
-      "format": "short",
-      "title": "MS Now Workers Threaten Strike—Capitol Hill Stands Firm #Shorts",
-      "description": "MS Now employees threaten a Friday strike, yet Capitol Hill hosts refuse to cross picket lines. Will the show’s coverage suffer? Find out the full story here: https://gossiphubofficial.blogspot.com/2026/12/ms-now-workers-threaten-friday-strike.html\n\nWatch our trending story: https://www.youtube.com/watch?v=B4icWzPrhkY",
-      "tags": [
-        "Capitol Hill",
-        "MS Now",
-        "TV coverage",
-        "media strike",
-        "news",
-        "picket line",
-        "political coverage",
-        "strike",
-        "television news",
-        "workplace protest"
-      ],
-      "source_headline": "MS Now Workers Threaten Strike—Capitol Hill's Big Decision #Shorts",
-      "source_url": "",
-      "voice": "",
-      "hook_style": "",
-      "topic_keywords": [],
-      "duration_sec": 35.0,
-      "quality_score": 0,
-      "script_preview": "",
-      "published_at": "2026-12-05T11:03:53Z",
-      "metrics": {
-        "views": 0,
-        "likes": 0,
-        "comments": 0,
-        "age_hours": 530.2,
-        "views_per_hour": 0.0,
-        "engagement_rate": 0.0,
-        "avg_view_percentage": null,
-        "subscribers_gained": 0,
-        "checked_at": "2026-12-27T13:14:56+00:00"
-      },
-      "performance_tier": "UNDERPERFORMING",
-      "metadata_revisions": 1,
-      "last_optimized_at": "2026-12-05T20:28:52+00:00",
-      "engagement_comment_posted": false,
-      "thumbnail_updated": false,
-      "actions_taken": [
-        "2026-12-05T20:28:52+00:00: optimized metadata -> MS Now Workers Threaten Strike—Capitol Hill Stands Firm #Shorts"
-      ]
-    },
     {
       "video_id": "kp6vJY3OJqI",
       "format": "short",
@@ -12338,6 +12292,52 @@
       "quality_score": 100,
       "script_preview": "Dhanush just won Bigg Boss Kannada 13 according to a SCREEN poll that could change everything! | The unofficial poll shows Dhanush leading with 42% of votes, but the margin over runner-up was razor-thin. | Other finalists Anu, Shashank, Rishi, and Nandini split the rest, leaving fans debating if the poll is accurate.",
       "published_at": "2026-12-27T18:12:52+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "63CBNRY3HEw",
+      "format": "short",
+      "title": "Why JK Rowling Hates the First Harry Potter Film #Shorts",
+      "description": "JK Rowling slams the first Harry Potter film but praises the new HBO series. Find out why the blockbuster missed the mark and what she loves about the new show. #HarryPotter #JKRowling #HBO #MovieCritique\n\nWatch next: https://www.youtube.com/watch?v=BelUkYlhSNY\n\nSource: https://www.the-independent.com/arts-entertainment/tv/news/jk-rowling-harry-potter-series-hbo-daniel-radcliffe-b3108761.html",
+      "tags": [
+        "shorts",
+        "harry potter",
+        "jk rowling",
+        "hbo series",
+        "movie criticism",
+        "fantasy movies",
+        "book adaptations",
+        "wizarding world",
+        "film reviews"
+      ],
+      "source_headline": "JK Rowling criticises Harry Potter movie franchise while celebrating new series",
+      "source_url": "https://www.the-independent.com/arts-entertainment/tv/news/jk-rowling-harry-potter-series-hbo-daniel-radcliffe-b3108761.html",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "shock_reveal",
+      "topic_keywords": [
+        "harry potter",
+        "hbo",
+        "jk rowling",
+        "movie franchise"
+      ],
+      "duration_sec": 27.54,
+      "quality_score": 100,
+      "script_preview": "JK Rowling just slammed the first Harry Potter film she says it misses the magic. | She praised the new HBO series, calling it a \"true wizarding experience\" that finally captured the books' heart. | But why did the blockbuster flop in her eyes? Rumors point to casting choices, rushed scripts, and a lost sense of wonder.",
+      "published_at": "2026-12-27T19:25:38+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
