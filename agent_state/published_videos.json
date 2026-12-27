@@ -1,53 +1,8 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-27T17:57:05+00:00",
+  "last_updated_utc": "2026-12-27T18:12:52+00:00",
   "videos": [
-    {
-      "video_id": "m5GikcZrE4I",
-      "format": "short",
-      "title": "John Wayne Airport Dropped Overnight – What Happened? #Shorts",
-      "description": "Orange County’s iconic John Wayne Airport lost its name just two days after a Democratic vote to rename it—sparking a heated debate over timing and authority. Read the full story here: https://gossiphubofficial.blogspot.com/2026/12/john-wayne-airport-name-scraped-after.html #GossipHub #Shorts\n\nWatch our trending story: https://www.youtube.com/watch?v=B4icWzPrhkY",
-      "tags": [
-        "AirportNameChange",
-        "AirportRenaming",
-        "DemocraticVote",
-        "JohnWayneAirport",
-        "News",
-        "OrangeCounty",
-        "Politics",
-        "Shocking",
-        "Shorts"
-      ],
-      "source_headline": "Democrats Scrape John Wayne Airport Name – You Won't Believe Why #Shorts",
-      "source_url": "",
-      "voice": "",
-      "hook_style": "",
-      "topic_keywords": [],
-      "duration_sec": 31.0,
-      "quality_score": 0,
-      "script_preview": "",
-      "published_at": "2026-12-05T10:06:39Z",
-      "metrics": {
-        "views": 1,
-        "likes": 0,
-        "comments": 0,
-        "age_hours": 531.1,
-        "views_per_hour": 0.0,
-        "engagement_rate": 0.0,
-        "avg_view_percentage": null,
-        "subscribers_gained": 0,
-        "checked_at": "2026-12-27T13:14:56+00:00"
-      },
-      "performance_tier": "UNDERPERFORMING",
-      "metadata_revisions": 1,
-      "last_optimized_at": "2026-12-05T20:28:54+00:00",
-      "engagement_comment_posted": false,
-      "thumbnail_updated": false,
-      "actions_taken": [
-        "2026-12-05T20:28:54+00:00: optimized metadata -> John Wayne Airport Dropped Overnight – What Happened? #Shorts"
-      ]
-    },
     {
       "video_id": "AFaMqYwpoEs",
       "format": "short",
@@ -12337,6 +12292,52 @@
       "quality_score": 100,
       "script_preview": "Picture this: Pink, the pop icon who has stunned the world with her chart topping hits, shows up on live TV wearing a sparkling Christmas sweater, holding hands with her estranged husband, Carey Hart, and their kids. In a holiday season already full of surprises, this reunion feels like a plot twist that everyone wants the ending to. | Just hours before the reunion, Pink posted a cryptic Instagram",
       "published_at": "2026-12-27T17:57:05+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "AkeVrv12L6g",
+      "format": "short",
+      "title": "Dhanush Wins Bigg Boss Kannada 13? The Shocking SCREEN Poll Reveal #Shorts",
+      "description": "Find out why Dhanush is crowned Bigg Boss Kannada 13 winner according to a controversial SCREEN poll! We break down the vote split and why fans are buzzing. #BiggBossKannada #Dhanush #ScreenPoll #RealityTV\n\nWatch next: https://www.youtube.com/watch?v=BelUkYlhSNY\n\nSource: https://indianexpress.com/article/entertainment/regional/bigg-boss-kannada-13-winner-is-dhanush-reveals-screen-poll-11020002/",
+      "tags": [
+        "shorts",
+        "biggbosskannada",
+        "dhanush",
+        "screenpoll",
+        "fanpoll",
+        "realitytv",
+        "karnataka",
+        "entertainment",
+        "viralvideo"
+      ],
+      "source_headline": "Bigg Boss Kannada 13 Winner is Dhanush, reveals SCREEN poll",
+      "source_url": "https://indianexpress.com/article/entertainment/regional/bigg-boss-kannada-13-winner-is-dhanush-reveals-screen-poll-11020002/",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "shock_reveal",
+      "topic_keywords": [
+        "biggbosskannada",
+        "dhanush",
+        "screenpoll",
+        "fanpoll"
+      ],
+      "duration_sec": 27.9,
+      "quality_score": 100,
+      "script_preview": "Dhanush just won Bigg Boss Kannada 13 according to a SCREEN poll that could change everything! | The unofficial poll shows Dhanush leading with 42% of votes, but the margin over runner-up was razor-thin. | Other finalists Anu, Shashank, Rishi, and Nandini split the rest, leaving fans debating if the poll is accurate.",
+      "published_at": "2026-12-27T18:12:52+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
