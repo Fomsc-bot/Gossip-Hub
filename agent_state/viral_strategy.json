@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated_utc": "2026-12-27T13:15:12+00:00",
+  "last_updated_utc": "2026-12-27T22:15:53+00:00",
   "preferred_voices": {
     "short": [
       "en-US-AndrewMultilingualNeural",
@@ -19,42 +19,42 @@
   },
   "voice_performance": {
     "en-US-AndrewMultilingualNeural": {
-      "samples": 96,
-      "avg_score": 36.45
+      "samples": 95,
+      "avg_score": 37.47
     },
     "en-US-JennyNeural": {
-      "samples": 11,
-      "avg_score": 49.1
+      "samples": 12,
+      "avg_score": 45.02
     },
     "en-US-BrianNeural": {
       "samples": 15,
-      "avg_score": 98.18
+      "avg_score": 83.45
     },
     "en-US-GuyNeural": {
       "samples": 7,
-      "avg_score": 9.82
+      "avg_score": 9.02
     },
     "en-US-AriaNeural": {
       "samples": 7,
-      "avg_score": 16.05
+      "avg_score": 15.94
     }
   },
   "winning_keywords": [
-    "hart",
-    "airport",
     "sean duffy",
-    "carey",
-    "harry potter",
-    "bel powley",
-    "daniel rigby",
-    "between",
-    "sondra",
+    "airport",
+    "hart",
     "impressionist",
     "oil painting",
     "atelieroil",
     "noah parker",
     "jordan peele",
-    "horror comedy"
+    "horror comedy",
+    "michael crichton",
+    "carey",
+    "harry potter",
+    "bel powley",
+    "daniel rigby",
+    "between"
   ],
   "avoid_keywords": [],
   "winning_hook_styles": [
@@ -75,153 +75,153 @@
   },
   "queued_followups": [
     {
-      "id": "ab86d07f",
-      "topic": "Death Riders Almost Killed AEW—Then Saved It",
-      "reason": "VIRAL_BREAKOUT (573 views)",
-      "source_video_id": "A35_NAFPMn4",
+      "id": "a809b226",
+      "topic": "Pete Davidson's Shocking SNL Return Sparks Senate Chaos",
+      "reason": "VIRAL_BREAKOUT (331 views)",
+      "source_video_id": "wl9LU-jmgBE",
       "format": "long",
       "comments_hint": [],
-      "created_at": "2026-12-27T13:15:12+00:00",
+      "created_at": "2026-12-27T22:15:52+00:00",
       "consumed": false
     },
     {
-      "id": "5d998612",
-      "topic": "Did Avengers: Doomsday Break Every Record?",
-      "reason": "VIRAL_BREAKOUT (929 views)",
-      "source_video_id": "-GTnvGhGw7k",
+      "id": "d2975ecf",
+      "topic": "Royal Family’s Secret California Christmas Trip",
+      "reason": "VIRAL_BREAKOUT (989 views)",
+      "source_video_id": "T4nnIzu8re8",
       "format": "long",
       "comments_hint": [],
-      "created_at": "2026-12-27T13:15:12+00:00",
+      "created_at": "2026-12-27T22:15:52+00:00",
       "consumed": false
     },
     {
-      "id": "20fe9a6d",
-      "topic": "Michael Bolton’s Secret 3-Year Health Battle",
-      "reason": "VIRAL_BREAKOUT (834 views)",
-      "source_video_id": "i2UBCt31214",
+      "id": "ee4446c5",
+      "topic": "Jon Favreau Exposes Robert Downey Jr's Secret",
+      "reason": "VIRAL_BREAKOUT (967 views)",
+      "source_video_id": "RVSLUf8xeK8",
       "format": "long",
       "comments_hint": [],
-      "created_at": "2026-12-27T13:15:12+00:00",
+      "created_at": "2026-12-27T22:15:52+00:00",
       "consumed": false
     },
     {
-      "id": "bc2af49c",
-      "topic": "Nicky Hilton's Nanny Reveals Shocking Lobster Salad Cover-Up",
-      "reason": "VIRAL_BREAKOUT (786 views)",
-      "source_video_id": "VfYvUzkCtfg",
+      "id": "d392b42f",
+      "topic": "Avengers: Doomsday's Shocking Lowest Score – Fans React",
+      "reason": "VIRAL_BREAKOUT (787 views)",
+      "source_video_id": "lEmJv6aSaKY",
       "format": "long",
       "comments_hint": [],
-      "created_at": "2026-12-27T13:15:12+00:00",
+      "created_at": "2026-12-27T22:15:52+00:00",
       "consumed": false
     },
     {
-      "id": "f3500e24",
-      "topic": "Avengers' Secret Post-Credit Scene Now in All Theaters",
-      "reason": "VIRAL_BREAKOUT (415 views)",
-      "source_video_id": "pesWBeCYqGg",
+      "id": "08984342",
+      "topic": "Why Charlie Sheen Is Fleeing California",
+      "reason": "VIRAL_BREAKOUT (933 views)",
+      "source_video_id": "0yCk1koZ9gs",
       "format": "long",
       "comments_hint": [],
-      "created_at": "2026-12-27T13:15:12+00:00",
+      "created_at": "2026-12-27T22:15:52+00:00",
       "consumed": false
     },
     {
-      "id": "5c5b5e25",
-      "topic": "Why Radcliffe Won’t Return as Harry Potter?",
-      "reason": "VIRAL_BREAKOUT (842 views)",
-      "source_video_id": "xR6k8ZPj7fQ",
+      "id": "49899b85",
+      "topic": "Olivia Rodrigo Beats Taylor Swift: Billboard 200 Showdown!",
+      "reason": "VIRAL_BREAKOUT (881 views)",
+      "source_video_id": "PQWSECmFnWU",
       "format": "long",
       "comments_hint": [],
-      "created_at": "2026-12-27T13:15:12+00:00",
+      "created_at": "2026-12-27T22:15:52+00:00",
       "consumed": false
     },
     {
-      "id": "09f4598d",
-      "topic": "When Spielberg Honored Clint Eastwood – Hollywood Shaken Forever",
-      "reason": "VIRAL_BREAKOUT (338 views)",
-      "source_video_id": "UkHsGv6g0JA",
-      "format": "short",
+      "id": "0481acd2",
+      "topic": "Clint Eastwood's Final Secret: Natural Death Revealed",
+      "reason": "VIRAL_BREAKOUT (981 views)",
+      "source_video_id": "gD6Mbb6dbHQ",
+      "format": "long",
       "comments_hint": [],
-      "created_at": "2026-12-27T13:15:12+00:00",
+      "created_at": "2026-12-27T22:15:52+00:00",
       "consumed": false
     },
     {
-      "id": "eecb762b",
-      "topic": "Bunnie Xo Claims Divorce Order Silences Her – Shocking Truth!",
-      "reason": "VIRAL_BREAKOUT (972 views)",
-      "source_video_id": "2iL7SrYwplQ",
+      "id": "d89f36b2",
+      "topic": "The Book That Solved Hollywood’s Biggest Mystery",
+      "reason": "VIRAL_BREAKOUT (985 views)",
+      "source_video_id": "wdZN3RsQZzo",
       "format": "long",
       "comments_hint": [],
-      "created_at": "2026-12-27T13:15:12+00:00",
+      "created_at": "2026-12-27T22:15:52+00:00",
       "consumed": false
     },
     {
-      "id": "8727e3fa",
-      "topic": "Avengers Doomsday Shatters Tuesday Records?",
-      "reason": "VIRAL_BREAKOUT (916 views)",
-      "source_video_id": "1Iyf2cPzR7Y",
+      "id": "931790da",
+      "topic": "Scott Eastwood Pays Tribute: Rare Photo with Clint Revealed",
+      "reason": "VIRAL_BREAKOUT (1065 views)",
+      "source_video_id": "ppbh7HST-AE",
       "format": "long",
       "comments_hint": [],
-      "created_at": "2026-12-27T13:15:12+00:00",
+      "created_at": "2026-12-27T22:15:52+00:00",
       "consumed": false
     },
     {
-      "id": "07861367",
-      "topic": "Doctor Doom's Secret Stash Could Bring Tom Holland Back!",
-      "reason": "VIRAL_BREAKOUT (916 views)",
-      "source_video_id": "NWFrfsjFMhQ",
+      "id": "604b2c98",
+      "topic": "Wham! Claims UK & Ireland Christmas #1 Ten Years After George Michael",
+      "reason": "VIRAL_BREAKOUT (636 views)",
+      "source_video_id": "k9X6B-bSwdA",
       "format": "long",
       "comments_hint": [],
-      "created_at": "2026-12-27T13:15:12+00:00",
+      "created_at": "2026-12-27T22:15:52+00:00",
       "consumed": false
     },
     {
-      "id": "85b89cbb",
-      "topic": "Why Eastwood Died? The Real Cause Revealed",
-      "reason": "VIRAL_BREAKOUT (996 views)",
-      "source_video_id": "SlaSV8ATfeA",
+      "id": "4cb8f061",
+      "topic": "Charlie Willett's Christmas Divorce Shock",
+      "reason": "VIRAL_BREAKOUT (249 views)",
+      "source_video_id": "1-HjGBD0Uyg",
       "format": "long",
       "comments_hint": [],
-      "created_at": "2026-12-27T13:15:12+00:00",
+      "created_at": "2026-12-27T22:15:52+00:00",
       "consumed": false
     },
     {
-      "id": "da0b4944",
-      "topic": "Brooke Shields' Christmas Photo Sparks a Scandal",
-      "reason": "VIRAL_BREAKOUT (979 views)",
-      "source_video_id": "ljg48OesQpI",
+      "id": "2a48fc82",
+      "topic": "Dhanush Wins Bigg Boss Kannada 13? The Shocking SCREEN Poll Reveal",
+      "reason": "VIRAL_BREAKOUT (90 views)",
+      "source_video_id": "AkeVrv12L6g",
       "format": "long",
       "comments_hint": [],
-      "created_at": "2026-12-27T13:15:12+00:00",
+      "created_at": "2026-12-27T22:15:52+00:00",
       "consumed": false
     },
     {
-      "id": "038e2aba",
-      "topic": "What Scott Eastwood Says About Clint After His Death",
-      "reason": "VIRAL_BREAKOUT (945 views)",
-      "source_video_id": "3AmvONokMMY",
+      "id": "2002cefd",
+      "topic": "Why JK Rowling Hates the First Harry Potter Film",
+      "reason": "VIRAL_BREAKOUT (228 views)",
+      "source_video_id": "63CBNRY3HEw",
       "format": "long",
       "comments_hint": [],
-      "created_at": "2026-12-27T13:15:12+00:00",
+      "created_at": "2026-12-27T22:15:52+00:00",
       "consumed": false
     },
     {
-      "id": "ef0e676d",
-      "topic": "Justin Timberlake Declines NSync Reunion—What Happens Next?",
-      "reason": "VIRAL_BREAKOUT (356 views)",
-      "source_video_id": "d3pUMm1xkzM",
+      "id": "a33d1172",
+      "topic": "Clint Eastwood's Kids Reveal a Shocking Tribute",
+      "reason": "VIRAL_BREAKOUT (290 views)",
+      "source_video_id": "mcCtRPDRwOQ",
       "format": "long",
       "comments_hint": [],
-      "created_at": "2026-12-27T13:15:12+00:00",
+      "created_at": "2026-12-27T22:15:52+00:00",
       "consumed": false
     },
     {
-      "id": "3a036b75",
-      "topic": "Hilary Swank’s Christmas Eve Baby Surprise",
-      "reason": "VIRAL_BREAKOUT (101 views)",
-      "source_video_id": "nhWEmcBPArE",
+      "id": "121cf834",
+      "topic": "How Cheers Star Ted Danson Rewired His Life",
+      "reason": "VIRAL_BREAKOUT (60 views)",
+      "source_video_id": "fm6-tWD2bVs",
       "format": "long",
       "comments_hint": [],
-      "created_at": "2026-12-27T13:15:12+00:00",
+      "created_at": "2026-12-27T22:15:52+00:00",
       "consumed": false
     }
   ],
@@ -231,11 +231,11 @@
     15,
     21
   ],
-  "last_bonus_dispatch_utc": "2026-12-27T05:44:05+00:00",
+  "last_bonus_dispatch_utc": "2026-12-27T22:15:53+00:00",
   "channel_summary": {
     "total_tracked": 251,
-    "median_views": 74,
-    "median_views_per_hour": 0.38,
+    "median_views": 81,
+    "median_views_per_hour": 0.4,
     "top_video_id": "BelUkYlhSNY",
     "top_video_title": "Florence Aquino's Sudden Death: What We Know #Shorts"
   }
