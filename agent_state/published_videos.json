@@ -1,52 +1,8 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-27T05:44:05+00:00",
+  "last_updated_utc": "2026-12-27T07:31:03+00:00",
   "videos": [
-    {
-      "video_id": "2C7dwDUAgLI",
-      "format": "short",
-      "title": "5 Best Guest Stars On The Love Boat, Ranked - TVLine - Entertainment News Update",
-      "description": "With celebs popping by on the Pacific Princess pretty frequently, the competition for best guest stars on The Love Boat got pretty intense.\n\nRead the full story here: https://www.tvline.com/2326797/the-love-boat-best-guest-stars-ranked/\n\nSubscribe to Gossip Hub for daily entertainment updates!",
-      "tags": [
-        "celebrity gossip",
-        "entertainment",
-        "gossiphub",
-        "hollywood",
-        "news update"
-      ],
-      "source_headline": "5 Best Guest Stars On The Love Boat, Ranked - TVLine - Entertainment News Update",
-      "source_url": "",
-      "voice": "",
-      "hook_style": "",
-      "topic_keywords": [
-        "best",
-        "guest",
-        "stars",
-        "love",
-        "boat"
-      ],
-      "duration_sec": 54.0,
-      "quality_score": 0,
-      "published_at": "2026-12-01T09:47:09Z",
-      "metrics": {
-        "views": 15,
-        "likes": 0,
-        "comments": 0,
-        "age_hours": 619.9,
-        "views_per_hour": 0.02,
-        "engagement_rate": 0.0,
-        "avg_view_percentage": null,
-        "subscribers_gained": 0,
-        "checked_at": "2026-12-27T05:43:53+00:00"
-      },
-      "performance_tier": "UNDERPERFORMING",
-      "metadata_revisions": 0,
-      "last_optimized_at": "",
-      "engagement_comment_posted": false,
-      "thumbnail_updated": false,
-      "actions_taken": []
-    },
     {
       "video_id": "xDG9OnYw0MM",
       "format": "long",
@@ -12359,6 +12315,52 @@
       "actions_taken": [
         "2026-12-27T05:43:54+00:00: posted engagement comment"
       ]
+    },
+    {
+      "video_id": "1-HjGBD0Uyg",
+      "format": "short",
+      "title": "Charlie Willett's Christmas Divorce Shock #Shorts",
+      "description": "Charlie Willett announces her divorce in a shocking Christmas post, leaving fans stunned. Watch the full story and share your thoughts. #CharlieWillett #Divorce #HolidayDrama\n\nWatch next: https://www.youtube.com/watch?v=BelUkYlhSNY\n\nSource: https://www.yahoo.com/entertainment/celebrity/articles/sports-star-announces-split-husband-192242730.html",
+      "tags": [
+        "shorts",
+        "Charlie Willett",
+        "Alex Holland",
+        "Divorce",
+        "Sports Star",
+        "Holiday Drama",
+        "Celebrity News",
+        "Breaking News",
+        "YouTube Shorts"
+      ],
+      "source_headline": "Sports Star Announces Split from Husband Through Holiday Social Media Post: ‘Merry Christmas, I’m Getting Divorced’",
+      "source_url": "https://www.yahoo.com/entertainment/celebrity/articles/sports-star-announces-split-husband-192242730.html",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "shock_reveal",
+      "topic_keywords": [
+        "charlie willett",
+        "alex holland",
+        "divorce",
+        "holiday"
+      ],
+      "duration_sec": 29.25,
+      "quality_score": 100,
+      "script_preview": "She just posted a holiday selfie and it s not about the presents it's about a split. | Charlie Willett, the star of the basketball world, announced she s divorcing her husband Alex Holland in a Christmas message that stunned fans. | Months after their July wedding, the couple s post marriage life has been a rollercoaster, with rumors of infighting and secret trips.",
+      "published_at": "2026-12-27T07:31:03+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
     }
   ]
 }
