@@ -1,65 +1,8 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-27T22:15:53+00:00",
+  "last_updated_utc": "2026-12-27T22:49:57+00:00",
   "videos": [
-    {
-      "video_id": "7Z7cN8rkaU4",
-      "format": "long",
-      "title": "Pink & Carey Hart: Inside Their Family Secrets Before the Split",
-      "description": "Discover how Pink and Carey Hart navigated an unconventional family life, the secrets that kept them apart, and what led to their highly public split. Exclusive insights from a trusted source, with behind‑the‑scenes details no one else has revealed.\nSource: https://pagesix.com/2026/12/04/parents/pink-and-carey-harts-unusual-family-dynamic-leading-up-to-their-split-revealed/\n\nWatch our trending story: https://www.youtube.com/watch?v=lYWP6TSJgME",
-      "tags": [
-        "Carey Hart",
-        "Celebrity Family",
-        "Entertainment News",
-        "Exclusive",
-        "Family Secrets",
-        "Hollywood Gossip",
-        "Music Celebrity",
-        "Pink",
-        "Pink Carey Hart",
-        "Pink Carey Split",
-        "Pink Hart Family",
-        "Pink and Carey",
-        "Unusual Family"
-      ],
-      "source_headline": "Exclusive | Pink and Carey Hart’s unusual family dynamic leading up to their split revealed - Page Six",
-      "source_url": "https://pagesix.com/2026/12/04/parents/pink-and-carey-harts-unusual-family-dynamic-leading-up-to-their-split-revealed/",
-      "voice": "en-US-AndrewMultilingualNeural",
-      "hook_style": "contrarian_twist",
-      "topic_keywords": [
-        "Exclusive",
-        "Pink",
-        "Carey",
-        "Hart",
-        "unusual",
-        "family"
-      ],
-      "duration_sec": 48.0,
-      "quality_score": 90,
-      "script_preview": "Nobody saw this celebrity twist coming. Today on Gossip Hub, we are breaking down why Exclusive Pink and Carey Hart s unusual family dynamic leading up to their split revealed. | Their whole lives the kids have been used to Pink and Carey living very independently from one another, a source exclusively told Page Six. | Fans across social media immediately started connecting the dots, pointing out ",
-      "published_at": "2026-12-05T20:00:24Z",
-      "metrics": {
-        "views": 3,
-        "likes": 0,
-        "comments": 1,
-        "age_hours": 530.3,
-        "views_per_hour": 0.01,
-        "engagement_rate": 1.0,
-        "avg_view_percentage": null,
-        "subscribers_gained": 0,
-        "checked_at": "2026-12-27T22:15:41+00:00"
-      },
-      "performance_tier": "UNDERPERFORMING",
-      "metadata_revisions": 1,
-      "last_optimized_at": "2026-12-06T20:30:43+00:00",
-      "engagement_comment_posted": true,
-      "thumbnail_updated": false,
-      "actions_taken": [
-        "2026-12-05T20:28:49+00:00: posted engagement comment",
-        "2026-12-06T20:30:43+00:00: optimized metadata -> Pink & Carey Hart: Inside Their Family Secrets Before the Split"
-      ]
-    },
     {
       "video_id": "R1kzcoCtSbg",
       "format": "short",
@@ -12376,6 +12319,53 @@
         "checked_at": "2026-12-27T22:15:41+00:00"
       },
       "performance_tier": "VIRAL_BREAKOUT",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "gPxQjZkSfeU",
+      "format": "short",
+      "title": "Broke, Truck, Moon Landing: Shatner's Shocking Tale #Shorts",
+      "description": "Discover how William Shatner survived the Star Trek cancellation, lived in a truck, and watched Neil Armstrong’s moon landing. This jaw‑dropping story shows that fame doesn’t always mean wealth. #WilliamShatner #StarTrek #MoonLanding #NASA #BrokeLife\n\nWatch next: https://www.youtube.com/watch?v=BelUkYlhSNY\n\nSource: https://www.foxnews.com/entertainment/star-trek-william-shatner-broke-living-truck-shows-cancellation",
+      "tags": [
+        "shorts",
+        "William Shatner",
+        "Star Trek",
+        "Moon Landing",
+        "NASA",
+        "Broke",
+        "Truck",
+        "Celebrity Stories",
+        "Unbelievable"
+      ],
+      "source_headline": "‘Star Trek’ icon William Shatner says he was broke and living in a truck after show’s cancellation - Fox News",
+      "source_url": "https://www.foxnews.com/entertainment/star-trek-william-shatner-broke-living-truck-shows-cancellation",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "william shatner",
+        "moon landing",
+        "truck",
+        "broke",
+        "nasa"
+      ],
+      "duration_sec": 25.7,
+      "quality_score": 100,
+      "script_preview": "Imagine watching the moon landing from a truck while your bank account is zero. | That s exactly what William Shatner did after his Star Trek show was canceled and his divorce left him broke. | Months later, he signed a Starship Enterprise model for NASA, yet he was still living in a truck watching Armstrong.",
+      "published_at": "2026-12-27T22:49:57+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
       "metadata_revisions": 0,
       "last_optimized_at": "",
       "engagement_comment_posted": false,
