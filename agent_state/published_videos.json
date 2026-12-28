@@ -1,54 +1,8 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-28T08:28:08+00:00",
+  "last_updated_utc": "2026-12-28T10:11:09+00:00",
   "videos": [
-    {
-      "video_id": "bLWITr72h4E",
-      "format": "short",
-      "title": "Chi McBride's Sudden Death: The Truth Uncovered #Shorts",
-      "description": "Actor Chi McBride, known for 'Boston Public' and 'Hawaii Five-0', passed away at 65. Industry sources confirm the death, but details remain limited. Full story: https://gossiphubofficial.blogspot.com/2026/12/actor-chi-mcbride-known-for-boston.html #Shorts #Entertainment\n\nWatch our trending story: https://www.youtube.com/watch?v=OMklWesA1to",
-      "tags": [
-        "Boston Public",
-        "Chi McBride",
-        "Chi McBride death",
-        "Hawaii Five-0",
-        "Hollywood actor",
-        "actor death",
-        "entertainment news",
-        "gossip",
-        "shorts",
-        "shorts entertainment"
-      ],
-      "source_headline": "Chi McBride’s Sudden Death: What Really Happened? #Shorts",
-      "source_url": "",
-      "voice": "",
-      "hook_style": "",
-      "topic_keywords": [],
-      "duration_sec": 30.0,
-      "quality_score": 0,
-      "script_preview": "",
-      "published_at": "2026-12-05T22:29:39Z",
-      "metrics": {
-        "views": 3,
-        "likes": 0,
-        "comments": 0,
-        "age_hours": 536.0,
-        "views_per_hour": 0.01,
-        "engagement_rate": 0.0,
-        "avg_view_percentage": null,
-        "subscribers_gained": 0,
-        "checked_at": "2026-12-28T06:29:02+00:00"
-      },
-      "performance_tier": "UNDERPERFORMING",
-      "metadata_revisions": 1,
-      "last_optimized_at": "2026-12-06T07:30:25+00:00",
-      "engagement_comment_posted": false,
-      "thumbnail_updated": false,
-      "actions_taken": [
-        "2026-12-06T07:30:25+00:00: optimized metadata -> Chi McBride's Sudden Death: The Truth Uncovered #Shorts"
-      ]
-    },
     {
       "video_id": "FICI95vuxds",
       "format": "short",
@@ -12380,6 +12334,42 @@
       "quality_score": 100,
       "script_preview": "What happened to the Shazam star who died at 79? The answer will blow your mind. | Michael Gray, the actor who brought Billy Batson to life, died in December 2026, but the real reason behind his death has only just surfaced. | Sources say a silent illness took him, but the details remain hush hushed do you think it was a hidden heart condition or something else?",
       "published_at": "2026-12-28T08:28:08+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "jx43u8DNqHY",
+      "format": "short",
+      "title": "Emma Watson’s Shocking New Poetry Empire #Shorts #Shorts",
+      "description": "Emma Watson graduates from Oxford with a Master’s in Creative Writing, launches a Substack poetry newsletter, and reflects on her acting career and new writing\n\nEmma Watson Earns Oxford Master’s, Launches Poetry Substack\n\nEmma Watson graduates from Oxford with a Master’s in Creative Writing, launches a Substack poetry newsletter, and reflects on her acting career and new writing\n\nRead the full story: https://gossiphubofficial.blogspot.com/2026/12/emma-watson-earns-oxford-masters.html\n\n#GossipHub #EntertainmentNews #EmmaWatson #CreativeWriting #Substack #Oxford",
+      "tags": [
+        "shorts",
+        "gossiphub",
+        "entertainment",
+        "celebrity"
+      ],
+      "source_headline": "Emma Watson’s Shocking New Poetry Empire #Shorts",
+      "source_url": "",
+      "voice": "",
+      "hook_style": "",
+      "topic_keywords": [],
+      "duration_sec": 0.0,
+      "quality_score": 0,
+      "script_preview": "",
+      "published_at": "2026-12-28T10:11:09+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
