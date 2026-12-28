@@ -1,55 +1,8 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-28T06:29:13+00:00",
+  "last_updated_utc": "2026-12-28T08:28:08+00:00",
   "videos": [
-    {
-      "video_id": "rBQIQNoSK1k",
-      "format": "short",
-      "title": "New York or UK? The Sussexes' Next Move Revealed #Shorts",
-      "description": "Meghan Markle and Prince Harry are at a crossroads: New York or back to the UK? Watch the latest drama unfold in just 20 seconds. #Sussexes #RoyalNews #NewYork #UK #Shorts\n\nWatch next: https://www.youtube.com/watch?v=B4icWzPrhkY\n\nSource: https://cwibc.co.id/en/sussexes-uk-future-new-york\n\n#shorts #news #media #currentevents #popculture",
-      "tags": [
-        "MeghanMarkle",
-        "NewYork",
-        "PrinceHarry",
-        "RoyalFamily",
-        "RoyalNews",
-        "Shorts",
-        "Sussexes",
-        "UK"
-      ],
-      "source_headline": "Sussexes Face Uncertain UK Future as New York Emerges",
-      "source_url": "https://cwibc.co.id/en/sussexes-uk-future-new-york",
-      "voice": "en-US-AndrewMultilingualNeural",
-      "hook_style": "curiosity_gap",
-      "topic_keywords": [
-        "meghan",
-        "harry",
-        "sussexes",
-        "newyork"
-      ],
-      "duration_sec": 25.0,
-      "quality_score": 100,
-      "script_preview": "The royal couple's next home? New York or back to Buckingham? Find out! | Meghan and Harry are torn: Meghan wants a quiet life in the U.S., while Harry says the UK still matters. | Their family and fans are watching, and the royal press is buzzing will the Sussexes finally cross the Atlantic?",
-      "published_at": "2026-12-05T22:10:50Z",
-      "metrics": {
-        "views": 958,
-        "likes": 9,
-        "comments": 0,
-        "age_hours": 536.3,
-        "views_per_hour": 1.79,
-        "engagement_rate": 0.0094,
-        "avg_view_percentage": 45.02,
-        "subscribers_gained": 0,
-        "checked_at": "2026-12-28T06:29:02+00:00"
-      },
-      "performance_tier": "VIRAL_BREAKOUT",
-      "metadata_revisions": 0,
-      "last_optimized_at": "",
-      "engagement_comment_posted": false,
-      "thumbnail_updated": false,
-      "actions_taken": []
-    },
     {
       "video_id": "bLWITr72h4E",
       "format": "short",
@@ -12397,6 +12350,51 @@
         "2026-12-28T06:29:08+00:00: optimized metadata -> MrBeast's $3.7M Squid Game Earnings: How the Numbers Add Up",
         "2026-12-28T06:29:11+00:00: updated custom thumbnail"
       ]
+    },
+    {
+      "video_id": "qF6k3bF70JQ",
+      "format": "short",
+      "title": "Shazam Star's 2-Month-After Death: Shocking Cause #Shorts",
+      "description": "TV legend Michael Gray, known for his iconic role as Billy Batson in the 70s live‑action Shazam series, passed away at 79. Two months later, the shocking cause of death is finally revealed. Find out what happened! #Shazam #MichaelGray #CelebrityNews #Shorts\n\nWatch next: https://www.youtube.com/watch?v=BelUkYlhSNY\n\nSource: https://pagesix.com/2026/12/26/celebrity-news/shazam-actor-michael-grays-cause-of-death-revealed/",
+      "tags": [
+        "Shazam",
+        "MichaelGray",
+        "TVLegends",
+        "CelebrityNews",
+        "CauseOfDeath",
+        "LiveAction",
+        "70sTV",
+        "Shorts"
+      ],
+      "source_headline": "TV legend’s cause of death revealed 2 months after he died at 79 - Page Six",
+      "source_url": "https://pagesix.com/2026/12/26/celebrity-news/shazam-actor-michael-grays-cause-of-death-revealed/",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "shazam",
+        "michael gray",
+        "cause of death",
+        "tv legend"
+      ],
+      "duration_sec": 33.0,
+      "quality_score": 100,
+      "script_preview": "What happened to the Shazam star who died at 79? The answer will blow your mind. | Michael Gray, the actor who brought Billy Batson to life, died in December 2026, but the real reason behind his death has only just surfaced. | Sources say a silent illness took him, but the details remain hush hushed do you think it was a hidden heart condition or something else?",
+      "published_at": "2026-12-28T08:28:08+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
     }
   ]
 }
