@@ -1,60 +1,8 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-28T10:11:09+00:00",
+  "last_updated_utc": "2026-12-28T17:29:58+00:00",
   "videos": [
-    {
-      "video_id": "FICI95vuxds",
-      "format": "short",
-      "title": "FAA Holds John Wayne Airport Name Amid Orange County Vote #Shorts",
-      "description": "The FAA just confirmed John Wayne Airport’s name on all charts, sparking a clash with Orange County voters who voted to remove it over racist remarks. Transportation Secretary Sean Duffy’s decision has flipped the debate—what does it mean for the region?  \n\n🔔 Watch next: https://www.youtube.com/watch?v=B4icWzPrhkY\n\n#JohnWayneAirport #FAA #SeanDuffy #OrangeCounty #AirportPolitics #Racism #Shorts\n\nWatch our trending story: https://www.youtube.com/watch?v=OMklWesA1to",
-      "tags": [
-        "AirportPolitics",
-        "Election",
-        "FAA",
-        "JohnWayneAirport",
-        "NameChange",
-        "OrangeCounty",
-        "Racism",
-        "SeanDuffy",
-        "Shorts",
-        "Transportation"
-      ],
-      "source_headline": "Duffy to keep John Wayne Airport’s name in FAA’s system despite removal vote - The Hill",
-      "source_url": "https://thehill.com/homenews/state-watch/6260138-duffy-keeps-john-wayne-airport/",
-      "voice": "en-US-AndrewMultilingualNeural",
-      "hook_style": "shock_reveal",
-      "topic_keywords": [
-        "airport",
-        "john wayne",
-        "faa",
-        "sean duffy"
-      ],
-      "duration_sec": 25.0,
-      "quality_score": 100,
-      "script_preview": "What if your favorite airport's name was about to disappear overnight? | Transportation Secretary Sean Duffy just told the FAA to lock in John Wayne Airport's name on all charts. | Orange County voters voted to strip the name over past racist comments, but the federal guard rails have changed.",
-      "published_at": "2026-12-06T00:52:04Z",
-      "metrics": {
-        "views": 2,
-        "likes": 0,
-        "comments": 1,
-        "age_hours": 533.6,
-        "views_per_hour": 0.0,
-        "engagement_rate": 1.5,
-        "avg_view_percentage": null,
-        "subscribers_gained": 0,
-        "checked_at": "2026-12-28T06:29:02+00:00"
-      },
-      "performance_tier": "UNDERPERFORMING",
-      "metadata_revisions": 1,
-      "last_optimized_at": "2026-12-06T07:30:21+00:00",
-      "engagement_comment_posted": true,
-      "thumbnail_updated": false,
-      "actions_taken": [
-        "2026-12-06T07:30:21+00:00: optimized metadata -> FAA Holds John Wayne Airport Name Amid Orange County Vote #Shorts",
-        "2026-12-06T07:30:22+00:00: posted engagement comment"
-      ]
-    },
     {
       "video_id": "Xit-iHUNmTI",
       "format": "long",
@@ -12370,6 +12318,42 @@
       "quality_score": 0,
       "script_preview": "",
       "published_at": "2026-12-28T10:11:09+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "M7u3zWwC8Gs",
+      "format": "short",
+      "title": "HBO's New Hermione Faces Silence From Emma Watson! #Shorts #Shorts",
+      "description": "HBO’s new Hermione, Arabella Stanton, hasn't heard from Emma Watson, igniting fan backlash. Explore the silence, original stars’ outreach, and the broader debat\n\nHBO’s New Hermione Faces Silence From Emma Watson, Fans React\n\nHBO’s new Hermione, Arabella Stanton, hasn't heard from Emma Watson, igniting fan backlash. Explore the silence, original stars’ outreach, and the broader debat\n\nRead the full story: https://gossiphubofficial.blogspot.com/2026/12/hbos-new-hermione-faces-silence-from.html\n\n#GossipHub #EntertainmentNews #HarryPotter #HBO #EmmaWatson #FanReaction",
+      "tags": [
+        "shorts",
+        "gossiphub",
+        "entertainment",
+        "celebrity"
+      ],
+      "source_headline": "HBO's New Hermione Faces Silence From Emma Watson! #Shorts",
+      "source_url": "",
+      "voice": "",
+      "hook_style": "",
+      "topic_keywords": [],
+      "duration_sec": 0.0,
+      "quality_score": 0,
+      "script_preview": "",
+      "published_at": "2026-12-28T17:29:58+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
