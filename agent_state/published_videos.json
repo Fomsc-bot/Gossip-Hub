@@ -1,60 +1,8 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-28T22:27:43+00:00",
+  "last_updated_utc": "2026-12-28T22:53:15+00:00",
   "videos": [
-    {
-      "video_id": "aJfkibQ66KE",
-      "format": "long",
-      "title": "Sussex Royals: Why They’re Still in the UK After Security Denial",
-      "description": "Prince Harry and Meghan Markle’s request for additional security was turned down, yet reports say the couple will remain in the UK. In this video we break down the facts behind the decision, explore what the plan could mean for the royal family, and discuss the broader implications for public safety and media coverage.  Source: https://www.instyle.com/prince-harry-meghan-markle-stay-uk-after-security-denied-12337090\n\n#PrinceHarry #MeghanMarkle #Sussex #UKSecurity #RoyalFamily\n\nWatch our trending story: https://www.youtube.com/watch?v=OMklWesA1to",
-      "tags": [
-        "British monarchy",
-        "Meghan Markle",
-        "Prince Harry",
-        "Sussex",
-        "UK security",
-        "public safety",
-        "royal family",
-        "royal family updates",
-        "royal news",
-        "royal residence"
-      ],
-      "source_headline": "Security Denied, But The Sussex Are Still in the UK? The Hidden Plan Revealed!",
-      "source_url": "",
-      "voice": "",
-      "hook_style": "",
-      "topic_keywords": [
-        "security",
-        "denied",
-        "sussex",
-        "still",
-        "hidden"
-      ],
-      "duration_sec": 98.0,
-      "quality_score": 0,
-      "published_at": "2026-12-05T20:40:36Z",
-      "metrics": {
-        "views": 28,
-        "likes": 0,
-        "comments": 1,
-        "age_hours": 553.8,
-        "views_per_hour": 0.05,
-        "engagement_rate": 0.1071,
-        "avg_view_percentage": null,
-        "subscribers_gained": 0,
-        "checked_at": "2026-12-28T22:27:31+00:00"
-      },
-      "performance_tier": "UNDERPERFORMING",
-      "metadata_revisions": 1,
-      "last_optimized_at": "2026-12-06T07:30:26+00:00",
-      "engagement_comment_posted": false,
-      "thumbnail_updated": true,
-      "actions_taken": [
-        "2026-12-06T07:30:26+00:00: optimized metadata -> Sussex Royals: Why They’re Still in the UK After Security Denial",
-        "2026-12-06T07:30:30+00:00: updated custom thumbnail"
-      ]
-    },
     {
       "video_id": "rC-Gh_XyHnk",
       "format": "short",
@@ -12389,6 +12337,52 @@
       "actions_taken": [
         "2026-12-28T22:27:32+00:00: posted engagement comment"
       ]
+    },
+    {
+      "video_id": "JzO4h5Slxak",
+      "format": "short",
+      "title": "HBO’s Harry Potter Bombshell: Rowling, Lockhart & Bond #Shorts",
+      "description": "HBO’s new Harry Potter season has sparked a fierce debate as Timothy Harington discusses J.K. Rowling’s anti‑trans stance and hints at a potential crossover with Robert Pattinson’s Bond. Find out how the drama could reshape both universes. #HarryPotter #JKRowling #TimothyHarington #RobertPattinson #HBO #Bond #Shorts\n\nWatch next: https://www.youtube.com/watch?v=BelUkYlhSNY\n\nSource: https://www.hollywoodreporter.com/tv/tv-news/harry-potter-kit-harington-lockhart-jk-rowling-views-bond-1236786337/",
+      "tags": [
+        "Harry Potter",
+        "J.K. Rowling",
+        "Timothy Harington",
+        "Robert Pattinson",
+        "HBO",
+        "Bond",
+        "Controversy",
+        "Shorts"
+      ],
+      "source_headline": "J.K. Rowling Controversy Requires Nuance",
+      "source_url": "https://www.hollywoodreporter.com/tv/tv-news/harry-potter-kit-harington-lockhart-jk-rowling-views-bond-1236786337/",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "harry potter",
+        "j.k. rowling",
+        "timothy harington",
+        "robert pattinson",
+        "hbo"
+      ],
+      "duration_sec": 32.06,
+      "quality_score": 100,
+      "script_preview": "HBO s new Harry Potter season just dropped a bomb about J.K. Rowling here s what the cast really thinks. | Timothy Harington, now set to portray the charmingly clueless Lockhart, admits he s no stranger to Rowling s anti trans comments. | But it s not just about Hogwarts he also hints that the same drama could spill into the Bond universe, with Robert Pattinson s Bond rumored to be in the mix.",
+      "published_at": "2026-12-28T22:53:15+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
     }
   ]
 }
