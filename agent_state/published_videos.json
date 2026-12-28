@@ -1,55 +1,8 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-27T22:49:57+00:00",
+  "last_updated_utc": "2026-12-28T00:39:48+00:00",
   "videos": [
-    {
-      "video_id": "R1kzcoCtSbg",
-      "format": "short",
-      "title": "Lisa Maxwell’s Daughter’s Mysterious Death: The Shocking Truth Revealed!",
-      "description": "The heartbreaking death of Lisa Maxwell’s daughter Beau has shocked fans worldwide. Discover the hidden struggles behind the tragedy and how it’s sparking a national conversation on mental health. #LisaMaxwell #BeauMaxwell #EatingDisorder #CelebrityNews #MentalHealthAwareness\n\nWatch next: https://www.youtube.com/watch?v=oqFVgLPDeGE\n\nSource: https://www.independent.co.uk/news/uk/home-news/lisa-maxwell-daughter-beau-jessup-eating-disorder-b3097108.html",
-      "tags": [
-        "Beau Maxwell",
-        "Celebrity News",
-        "Eating Disorder",
-        "Exclusive",
-        "Lisa Maxwell",
-        "Mental Health",
-        "NYC Students",
-        "Tragedy"
-      ],
-      "source_headline": "Lisa Maxwell’s Daughter’s Mysterious Death: The Shocking Truth Revealed!",
-      "source_url": "",
-      "voice": "",
-      "hook_style": "",
-      "topic_keywords": [
-        "lisa",
-        "maxwell",
-        "daughter",
-        "mysterious",
-        "death"
-      ],
-      "duration_sec": 60.0,
-      "quality_score": 0,
-      "published_at": "2026-12-05T07:45:54Z",
-      "metrics": {
-        "views": 1,
-        "likes": 0,
-        "comments": 0,
-        "age_hours": 542.5,
-        "views_per_hour": 0.0,
-        "engagement_rate": 0.0,
-        "avg_view_percentage": null,
-        "subscribers_gained": 0,
-        "checked_at": "2026-12-27T22:15:41+00:00"
-      },
-      "performance_tier": "UNDERPERFORMING",
-      "metadata_revisions": 0,
-      "last_optimized_at": "",
-      "engagement_comment_posted": false,
-      "thumbnail_updated": false,
-      "actions_taken": []
-    },
     {
       "video_id": "mw_eUrShbLg",
       "format": "short",
@@ -12356,6 +12309,51 @@
       "quality_score": 100,
       "script_preview": "Imagine watching the moon landing from a truck while your bank account is zero. | That s exactly what William Shatner did after his Star Trek show was canceled and his divorce left him broke. | Months later, he signed a Starship Enterprise model for NASA, yet he was still living in a truck watching Armstrong.",
       "published_at": "2026-12-27T22:49:57+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "-wGpqBKkuOw",
+      "format": "long",
+      "title": "Avengers: Secret Wars Rumor Leaks Massive MCU Debut!",
+      "description": "A massive new Avengers: Secret Wars rumor reveals an upcoming MCU debut and a long-awaited big screen return for a familiar character. What does this mean for the Multiverse Saga finale? Like and subscribe for more daily gossip!\n\nWatch next: https://www.youtube.com/watch?v=BelUkYlhSNY\n\nSource: https://comicbookmovie.com/avengers/avengers-secret-wars/rumor-avengers-secret-wars-will-feature-spoilers-mcu-debut-and-spoilers-big-screen-return-a231709",
+      "tags": [
+        "Avengers Secret Wars",
+        "MCU",
+        "Marvel rumors",
+        "Secret Wars leaks",
+        "Multiverse Saga",
+        "Marvel cinematic universe",
+        "superhero gossip",
+        "film news"
+      ],
+      "source_headline": "Rumor: Avengers: Secret Wars Will Feature [Spoiler]'s MCU Debut And [Spoiler]'s Big Screen Return",
+      "source_url": "https://comicbookmovie.com/avengers/avengers-secret-wars/rumor-avengers-secret-wars-will-feature-spoilers-mcu-debut-and-spoilers-big-screen-return-a231709",
+      "voice": "en-US-BrianNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "avengers secret wars",
+        "mcu debut",
+        "multiverse saga",
+        "marvel rumor"
+      ],
+      "duration_sec": 0.0,
+      "quality_score": 100,
+      "script_preview": "Everything we thought we knew about the end of the Multiverse Saga is about to completely change. A massive new rumor for Avengers: Secret Wars has just dropped, and it points to an earth-shattering MCU debut alongside a major character's long-awaited return to the big screen. | For months, fans have been desperately guessing how Marvel plans to top Endgame. Insiders are now whispering that the fi",
+      "published_at": "2026-12-28T00:39:48+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
