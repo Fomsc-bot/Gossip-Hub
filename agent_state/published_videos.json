@@ -1,66 +1,8 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-28T17:29:58+00:00",
+  "last_updated_utc": "2026-12-28T22:09:16+00:00",
   "videos": [
-    {
-      "video_id": "Xit-iHUNmTI",
-      "format": "long",
-      "title": "Lisa Maxwell Reveals the Unexpected Cause Behind Beau Jessup’s Death",
-      "description": "When Lisa Maxwell finally shares the shocking truth behind her daughter Beau Jessup’s death, viewers are left stunned. Discover the genetic factor that led to the tragedy, why early screenings could save lives, and how this story is sparking a broader conversation about health awareness. #LisaMaxwell #BeauJessup #HealthAwareness\n\nSource: https://people.com/lisa-maxwell-daughter-beau-jessup-cause-of-death-revealed-12338305\n\nWatch next: https://www.youtube.com/watch?v=B4icWzPrhkY\n\nWatch our trending story: https://www.youtube.com/watch?v=lYWP6TSJgME",
-      "tags": [
-        "Beau Jessup",
-        "Lisa Maxwell",
-        "People.com",
-        "carey",
-        "cause of death",
-        "celebrity tragedy",
-        "exclusive",
-        "family",
-        "genetic risk",
-        "hart",
-        "health awareness",
-        "health screening",
-        "pink",
-        "unexpected death",
-        "unusual"
-      ],
-      "source_headline": "British Actress Lisa Maxwell Reveals Cause of Death for 27-Year-Old Daughter Beau Jessup - Yahoo News Canada",
-      "source_url": "https://people.com/lisa-maxwell-daughter-beau-jessup-cause-of-death-revealed-12338305",
-      "voice": "en-US-JennyNeural",
-      "hook_style": "curiosity_gap",
-      "topic_keywords": [
-        "celebrity",
-        "health",
-        "genetic",
-        "tragedy"
-      ],
-      "duration_sec": 93.0,
-      "quality_score": 100,
-      "script_preview": "In a world where celebrity tragedies feel like distant news, the death of Lisa Maxwell's 27 year old daughter, Beau Jessup, has just taken a shocking turn. The cause of death, long shrouded in silence, was revealed today changing the narrative forever. | Lisa Maxwell, known for her roles in indie dramas, faced a heartbreak that echoed across the globe. Beau, a rising star in the theatre scene, dis",
-      "published_at": "2026-12-06T02:09:09Z",
-      "metrics": {
-        "views": 24,
-        "likes": 0,
-        "comments": 1,
-        "age_hours": 532.3,
-        "views_per_hour": 0.05,
-        "engagement_rate": 0.125,
-        "avg_view_percentage": null,
-        "subscribers_gained": 0,
-        "checked_at": "2026-12-28T06:29:02+00:00"
-      },
-      "performance_tier": "UNDERPERFORMING",
-      "metadata_revisions": 1,
-      "last_optimized_at": "2026-12-06T20:30:37+00:00",
-      "engagement_comment_posted": true,
-      "thumbnail_updated": true,
-      "actions_taken": [
-        "2026-12-06T07:30:20+00:00: posted engagement comment",
-        "2026-12-06T20:30:37+00:00: optimized metadata -> Lisa Maxwell Reveals the Unexpected Cause Behind Beau Jessup’s Death",
-        "2026-12-06T20:30:41+00:00: updated custom thumbnail"
-      ]
-    },
     {
       "video_id": "aJfkibQ66KE",
       "format": "long",
@@ -12354,6 +12296,51 @@
       "quality_score": 0,
       "script_preview": "",
       "published_at": "2026-12-28T17:29:58+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "wLXfS9VZalw",
+      "format": "long",
+      "title": "Billie Lourd's 10-Year Tribute to Carrie Fisher: The Secret Message Revealed!",
+      "description": "A decade after Carrie Fisher’s death, her daughter Billie Lourd delivers a heartfelt tribute that has fans talking. Discover how her words reveal a new side of the beloved actress and why her legacy still resonates. #CarrieFisher #BillieLourd #Hollywood\n\nWatch next: https://www.youtube.com/watch?v=BelUkYlhSNY\n\nSource: http://deadline.com/2026/12/billie-lourd-remembers-carrie-fisher-10-years-after-death-1237259025/",
+      "tags": [
+        "BillieLourd",
+        "CarrieFisher",
+        "Legacy",
+        "StarWars",
+        "Hollywood",
+        "MentalHealth",
+        "CelebrityTribute",
+        "FanReaction"
+      ],
+      "source_headline": "Billie Lourd Remembers Mom Carrie Fisher 10 Years After Her Death: “My Momby’s Love Was Perfect” - Deadline",
+      "source_url": "http://deadline.com/2026/12/billie-lourd-remembers-carrie-fisher-10-years-after-death-1237259025/",
+      "voice": "en-US-BrianNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "billie lourd",
+        "carrie fisher",
+        "legacy",
+        "hollywood"
+      ],
+      "duration_sec": 0.0,
+      "quality_score": 100,
+      "script_preview": "Ten years after Carrie Fisher's untimely death, her daughter Billie Lourd stepped onto the stage to honor a legacy that still feels fresh and fierce. But why is this tribute making headlines again? Because it reveals a side of the beloved actress that fans never saw. | Billie shared the words that made fans swoon: 'My Momby's love was perfect.' The phrase, coined in a heartfelt Instagram post, cap",
+      "published_at": "2026-12-28T22:09:16+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
