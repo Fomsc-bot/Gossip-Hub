@@ -1,58 +1,8 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-29T09:55:33+00:00",
+  "last_updated_utc": "2026-12-29T15:35:19+00:00",
   "videos": [
-    {
-      "video_id": "XNJNU0_ofsI",
-      "format": "short",
-      "title": "Chef Park's Shocking Pregnancy Reveal! #Shorts",
-      "description": "Chef Park Eun-young, the 'Chinese Cuisine Goddess', just announced she's expecting a baby due April 2027, only seven months after her wedding. Watch the full reveal and find out why fans are buzzing. #ChefPark #Pregnancy #CelebrityBaby #JTBC #Shorts\n\nWatch next: https://www.youtube.com/watch?v=lYWP6TSJgME\n\nSource: https://www.mk.co.kr/en/hot-issues/12227339\n\n#shorts #ytshorts #breakingnews #explore #entertainment",
-      "tags": [
-        "ChefPark",
-        "ChineseCuisine",
-        "JTBC",
-        "Shorts",
-        "celebritybaby",
-        "foodgossip",
-        "news",
-        "pregnancy"
-      ],
-      "source_headline": "young Announces Pregnancy: Son Due April 2027, Seven Months After Wedding",
-      "source_url": "https://www.mk.co.kr/en/hot-issues/12227339",
-      "voice": "en-US-AndrewMultilingualNeural",
-      "hook_style": "shock_reveal",
-      "topic_keywords": [
-        "chef",
-        "pregnancy",
-        "celebrity baby",
-        "jtbc",
-        "chinese cuisine"
-      ],
-      "duration_sec": 35.0,
-      "quality_score": 100,
-      "script_preview": "What if a top chef's secret baby reveal turns the internet upside down? | Chef Park Eun-young, the famed 'Chinese Cuisine Goddess', stunned fans on JTBC s Please Take Care of Me when she announced she's expecting a baby due April 2027, just seven months after tying the knot. | The couple, who celebrated a quiet wedding last year, kept the pregnancy a secret, but now the world is buzzing. Will her ",
-      "published_at": "2026-12-07T01:04:19Z",
-      "metrics": {
-        "views": 838,
-        "likes": 2,
-        "comments": 1,
-        "age_hours": 534.0,
-        "views_per_hour": 1.57,
-        "engagement_rate": 0.006,
-        "avg_view_percentage": null,
-        "subscribers_gained": 0,
-        "checked_at": "2026-12-29T07:05:22+00:00"
-      },
-      "performance_tier": "VIRAL_BREAKOUT",
-      "metadata_revisions": 0,
-      "last_optimized_at": "",
-      "engagement_comment_posted": true,
-      "thumbnail_updated": false,
-      "actions_taken": [
-        "2026-12-07T08:08:00+00:00: posted engagement comment"
-      ]
-    },
     {
       "video_id": "pZ2G1XINv0o",
       "format": "long",
@@ -12375,6 +12325,42 @@
       "quality_score": 0,
       "script_preview": "",
       "published_at": "2026-12-29T09:55:33+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "SV3V4FEf6-I",
+      "format": "short",
+      "title": "WWE Raw 12/28: Bloodline Fallout & Marvel Twist #Shorts #Shorts",
+      "description": "On Dec 28, WWE Raw delivered 946’s tag title win, a tense Bloodline showdown, and Jacob Fatu’s surprise assault on Seth Rollins—key moments that shape 2026’s wr\n\nWWE Raw December 28: 946 Wins Tag Titles, Bloodline Faces Fallout\n\nOn Dec 28, WWE Raw delivered 946’s tag title win, a tense Bloodline showdown, and Jacob Fatu’s surprise assault on Seth Rollins—key moments that shape 2026’s wr\n\nRead the full story: https://gossiphubofficial.blogspot.com/2026/12/wwe-raw-december-28-946-wins-tag-titles.html\n\n#GossipHub #EntertainmentNews #WWE #Raw #Bloodline #TagTeam",
+      "tags": [
+        "shorts",
+        "gossiphub",
+        "entertainment",
+        "celebrity"
+      ],
+      "source_headline": "WWE Raw 12/28: Bloodline Fallout & Marvel Twist #Shorts",
+      "source_url": "",
+      "voice": "",
+      "hook_style": "",
+      "topic_keywords": [],
+      "duration_sec": 0.0,
+      "quality_score": 0,
+      "script_preview": "",
+      "published_at": "2026-12-29T15:35:19+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
