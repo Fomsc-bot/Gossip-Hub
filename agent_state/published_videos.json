@@ -1,50 +1,8 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-29T00:20:14+00:00",
+  "last_updated_utc": "2026-12-29T02:14:37+00:00",
   "videos": [
-    {
-      "video_id": "DTZUMwl_GVs",
-      "format": "short",
-      "title": "Mckenna Grace’s 2‑Year Chase for Daphne: The Untold Scooby‑Doo Drama #Shorts #Shorts",
-      "description": "Mckenna Grace discusses her two-year pursuit of the Daphne Blake role in the new Scooby‑Doo series and how she was told she was too old.\n\nMckenna Grace’s Two-Year Chase for Daphne in Scooby‑Doo\n\nMckenna Grace discusses her two-year pursuit of the Daphne Blake role in the new Scooby‑Doo series and how she was told she was too old.\n\nRead the full story: https://gossiphubofficial.blogspot.com/2026/12/mckenna-graces-two-year-chase-for.html\n\n#GossipHub #EntertainmentNews #MckennaGrace #ScoobyDoo #CastingChallenges #Mckenna\n\n#shorts #trending #viral #fyp #youtubeshorts",
-      "tags": [
-        "celebrity",
-        "entertainment",
-        "news",
-        "shorts",
-        "viral",
-        "ytshorts"
-      ],
-      "source_headline": "Mckenna Grace’s 2‑Year Chase for Daphne: The Untold Scooby‑Doo Drama #Shorts",
-      "source_url": "",
-      "voice": "",
-      "hook_style": "",
-      "topic_keywords": [],
-      "duration_sec": 40.0,
-      "quality_score": 0,
-      "script_preview": "",
-      "published_at": "2026-12-06T16:08:46Z",
-      "metrics": {
-        "views": 952,
-        "likes": 18,
-        "comments": 1,
-        "age_hours": 534.3,
-        "views_per_hour": 1.78,
-        "engagement_rate": 0.0221,
-        "avg_view_percentage": null,
-        "subscribers_gained": 0,
-        "checked_at": "2026-12-28T22:27:31+00:00"
-      },
-      "performance_tier": "VIRAL_BREAKOUT",
-      "metadata_revisions": 0,
-      "last_optimized_at": "",
-      "engagement_comment_posted": true,
-      "thumbnail_updated": false,
-      "actions_taken": [
-        "2026-12-06T20:30:33+00:00: posted engagement comment"
-      ]
-    },
     {
       "video_id": "C09L-SguVRo",
       "format": "long",
@@ -12360,6 +12318,52 @@
       "quality_score": 0,
       "script_preview": "",
       "published_at": "2026-12-29T00:20:14+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "Y2kfwMxC9yQ",
+      "format": "short",
+      "title": "Why Did Denosh Bennett Hide Her Cancer? #Shorts",
+      "description": "Denosh Bennett, star of 'Making the Band', dies at 50. Her husband reveals the truth in a heartfelt Instagram tribute. Find out why the 50‑year‑old singer kept her battle secret. #DenoshBennett #MakingTheBand #CelebrityDeath #CancerAwareness\n\nWatch next: https://www.youtube.com/watch?v=BelUkYlhSNY\n\nSource: https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/27/denosh-bennett-making-the-band-death/93389145007/",
+      "tags": [
+        "shorts",
+        "DenoshBennett",
+        "MakingTheBand",
+        "CelebrityCancer",
+        "InstagramTribute",
+        "CelebrityDeaths",
+        "MusicIndustry",
+        "CancerAwareness",
+        "2026"
+      ],
+      "source_headline": "Denosh Bennett, 'Making the Band' star, dies on Christmas at 50 - USA Today",
+      "source_url": "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/27/denosh-bennett-making-the-band-death/93389145007/",
+      "voice": "en-US-AriaNeural",
+      "hook_style": "shock_reveal",
+      "topic_keywords": [
+        "denosh bennett",
+        "making the band",
+        "celebrity cancer",
+        "instagram tribute"
+      ],
+      "duration_sec": 30.34,
+      "quality_score": 100,
+      "script_preview": "Denosh Bennett, the 'Making the Band' star, just died on Christmas find out why her death shocked everyone. | Her husband posted a tearful Instagram tribute, confirming Denosh succumbed to cancer on December 25. | But why did a 50 year old star hide her battle? The clues are chilling.",
+      "published_at": "2026-12-29T02:14:37+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
