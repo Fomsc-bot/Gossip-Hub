@@ -1,58 +1,8 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-28T22:53:15+00:00",
+  "last_updated_utc": "2026-12-29T00:06:09+00:00",
   "videos": [
-    {
-      "video_id": "rC-Gh_XyHnk",
-      "format": "short",
-      "title": "James Tobin's 19-Year Sunrise Exit: The Shocking Reason #Shorts",
-      "description": "After nearly two decades on Australian morning TV, James Tobin is stepping down from Sunrise. Find out the surprising personal reason behind his departure and how it could reshape the show. #JamesTobin #Sunrise #Weather #Family\n\nWatch our trending story: https://www.youtube.com/watch?v=lYWP6TSJgME",
-      "tags": [
-        "19 Years",
-        "Australian TV",
-        "Career Change",
-        "Exclusive",
-        "Family",
-        "James Tobin",
-        "Sunrise",
-        "TV Presenter",
-        "Weather"
-      ],
-      "source_headline": "Sunrise weather presenter James Tobin quits role after 19 years on-air",
-      "source_url": "https://www.news.com.au/entertainment/tv/sunrise-weather-presenter-james-tobin-quits-role-after-19-years-onair/news-story/622bfe892dad3c758172ea6814793378",
-      "voice": "en-US-AndrewMultilingualNeural",
-      "hook_style": "curiosity_gap",
-      "topic_keywords": [
-        "family",
-        "exclusive",
-        "sunrise",
-        "weather"
-      ],
-      "duration_sec": 28.0,
-      "quality_score": 100,
-      "script_preview": "He just walked off the set after 19 years why did he do it? | James Tobin, the familiar face of Weekend Sunrise's weather, announced on-air this weekend that he's stepping down to focus on family. | But the real reason behind his surprise exit? Rumors say a secret family crisis and a shocking new opportunity might be involved.",
-      "published_at": "2026-12-06T09:05:15Z",
-      "metrics": {
-        "views": 15,
-        "likes": 0,
-        "comments": 0,
-        "age_hours": 541.4,
-        "views_per_hour": 0.03,
-        "engagement_rate": 0.0,
-        "avg_view_percentage": null,
-        "subscribers_gained": 0,
-        "checked_at": "2026-12-28T22:27:31+00:00"
-      },
-      "performance_tier": "UNDERPERFORMING",
-      "metadata_revisions": 1,
-      "last_optimized_at": "2026-12-06T20:30:34+00:00",
-      "engagement_comment_posted": false,
-      "thumbnail_updated": false,
-      "actions_taken": [
-        "2026-12-06T20:30:34+00:00: optimized metadata -> James Tobin's 19-Year Sunrise Exit: The Shocking Reason #Shorts"
-      ]
-    },
     {
       "video_id": "IQ2JRo__uy0",
       "format": "short",
@@ -12368,6 +12318,52 @@
       "quality_score": 100,
       "script_preview": "HBO s new Harry Potter season just dropped a bomb about J.K. Rowling here s what the cast really thinks. | Timothy Harington, now set to portray the charmingly clueless Lockhart, admits he s no stranger to Rowling s anti trans comments. | But it s not just about Hogwarts he also hints that the same drama could spill into the Bond universe, with Robert Pattinson s Bond rumored to be in the mix.",
       "published_at": "2026-12-28T22:53:15+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "BFPgqPHSFhU",
+      "format": "short",
+      "title": "Did Emma Watson Earn a Master’s While Watching Her Own 'Harry Potter' Series? #Shorts",
+      "description": "Emma Watson earns a Master’s in Creative Writing from Oxford on the same day HBO’s new 'HarryPotter' series premieres. Watch the surprising overlap between academia and wizardry! #EmmaWatson #HarryPotter #HBO #Oxford\n\nWatch next: https://www.youtube.com/watch?v=BelUkYlhSNY\n\nSource: https://variety.com/2026/film/news/emma-watson-masters-degree-oxford-harry-potter-premieres-1236984775/",
+      "tags": [
+        "shorts",
+        "EmmaWatson",
+        "HarryPotter",
+        "HBO",
+        "MastersDegree",
+        "OxfordUniversity",
+        "CelebrityNews",
+        "Entertainment",
+        "SeriesPremiere"
+      ],
+      "source_headline": "Emma Watson Earns a Masters Degree as 'Harry Potter' Series Premieres - Variety",
+      "source_url": "https://variety.com/2026/film/news/emma-watson-masters-degree-oxford-harry-potter-premieres-1236984775/",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "shock_reveal",
+      "topic_keywords": [
+        "harrypotter",
+        "emmawatson",
+        "hboseries",
+        "oxford"
+      ],
+      "duration_sec": 35.3,
+      "quality_score": 100,
+      "script_preview": "Emma Watson earned a Master s in Creative Writing from Oxford on the very day HBO s new 'Harry Potter' series premiered. | She juggled late-night study sessions and binge-watching the new series, proving that magic can happen outside Hogwarts. | The show, featuring fresh takes on the wizarding world, debuted just hours after her graduation ceremony, creating a bizarre, almost cinematic overlap.",
+      "published_at": "2026-12-29T00:06:09+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
