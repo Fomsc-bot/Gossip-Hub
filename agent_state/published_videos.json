@@ -1,65 +1,8 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-29T02:14:37+00:00",
+  "last_updated_utc": "2026-12-29T03:34:28+00:00",
   "videos": [
-    {
-      "video_id": "C09L-SguVRo",
-      "format": "long",
-      "title": "Ella Langley Drops Bold New Haircut—Is It the 2000s Ashlee Simpson Comeback?",
-      "description": "Ella Langley shocked the internet with a daring new haircut that’s been compared to a 2000s Ashlee Simpson revival. In this video we reveal the stylist behind the transformation, the inspiration behind the look, and why fans are debating whether this is the ultimate throwback or a fresh new direction. Watch the full reveal and join the conversation! #EllaLangley #Haircut #PopCulture #CelebrityHair\n\nWatch our trending story: https://www.youtube.com/watch?v=lYWP6TSJgME",
-      "tags": [
-        "2000s",
-        "Ashlee Simpson",
-        "Beauty",
-        "Celebrity Hair",
-        "Ella Langley",
-        "Hair Transformation",
-        "Haircut",
-        "Pop Culture",
-        "Stylist",
-        "Trend",
-        "airport",
-        "carey",
-        "john wayne",
-        "sean duffy",
-        "unusual"
-      ],
-      "source_headline": "Ella Langley reveals dramatic new haircut – and it's giving '00s Ashlee Simpson - USA Today",
-      "source_url": "https://www.usatoday.com/story/entertainment/style/2026/12/05/ella-langley-new-haircut-photo-reactions/93099399007/",
-      "voice": "en-US-AndrewMultilingualNeural",
-      "hook_style": "curiosity_gap",
-      "topic_keywords": [
-        "exclusive",
-        "unusual",
-        "family",
-        "pink"
-      ],
-      "duration_sec": 68.0,
-      "quality_score": 100,
-      "script_preview": "If you thought Ella Langley's 00s pop style was the last word in hair trends, think again today she drops a jaw dropping cut that s already blowing up the internet. | The singer went from her signature layered waves to a razor sharp bob that screams 2000s nostalgia, a look straight out of Ashlee Simpson s era. The move is more than a style shift; it s a statement. | Behind the transformation is st",
-      "published_at": "2026-12-06T20:01:05Z",
-      "metrics": {
-        "views": 32,
-        "likes": 0,
-        "comments": 1,
-        "age_hours": 530.4,
-        "views_per_hour": 0.06,
-        "engagement_rate": 0.0938,
-        "avg_view_percentage": null,
-        "subscribers_gained": 0,
-        "checked_at": "2026-12-28T22:27:31+00:00"
-      },
-      "performance_tier": "UNDERPERFORMING",
-      "metadata_revisions": 1,
-      "last_optimized_at": "2026-12-07T08:08:10+00:00",
-      "engagement_comment_posted": true,
-      "thumbnail_updated": false,
-      "actions_taken": [
-        "2026-12-06T20:30:31+00:00: posted engagement comment",
-        "2026-12-07T08:08:10+00:00: optimized metadata -> Ella Langley Drops Bold New Haircut—Is It the 2000s Ashlee Simpson Comeback?"
-      ]
-    },
     {
       "video_id": "VPg38oDvs1I",
       "format": "short",
@@ -12364,6 +12307,52 @@
       "quality_score": 100,
       "script_preview": "Denosh Bennett, the 'Making the Band' star, just died on Christmas find out why her death shocked everyone. | Her husband posted a tearful Instagram tribute, confirming Denosh succumbed to cancer on December 25. | But why did a 50 year old star hide her battle? The clues are chilling.",
       "published_at": "2026-12-29T02:14:37+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "dAjALxNx_Y8",
+      "format": "long",
+      "title": "Cindy & Rande’s Secret Getaway: First Family Holiday Since Presley’s Passing",
+      "description": "Cindy Crawford, Rande Gerber, and Kaia Gerber hit the beach for the first family vacation since the heartbreaking loss of Presley Gerber. Watch how the iconic family navigates grief, glamour, and a stunning escape. #CindyCrawford #KaiaGerber #LosCabos\n\nWatch next: https://www.youtube.com/watch?v=BelUkYlhSNY\n\nSource: https://www.tmz.com/2026/12/27/cindy-crawford-rande-kaia-gerber-vacation-after-presley-death/",
+      "tags": [
+        "Cindy Crawford",
+        "Kaia Gerber",
+        "Rande Gerber",
+        "Los Cabos",
+        "Presley Gerber",
+        "family vacation",
+        "celebrity travel",
+        "grief healing"
+      ],
+      "source_headline": "Cindy Crawford, Rande & Kaia Gerber On First Holiday Vacation Since Presley’s Death - TMZ",
+      "source_url": "https://www.tmz.com/2026/12/27/cindy-crawford-rande-kaia-gerber-vacation-after-presley-death/",
+      "voice": "en-US-BrianNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "cindy crawford",
+        "kaia gerber",
+        "los cabos",
+        "presley gerber",
+        "holiday vacation"
+      ],
+      "duration_sec": 0.0,
+      "quality_score": 100,
+      "script_preview": "The world s most iconic family just stepped off a private jet into the turquoise waters of Los Cabos, but why is everyone buzzing? Because it s the first holiday since the sudden death of their youngest son, Presley. This is more than a vacation it s a statement of resilience. | Cindy Crawford, the ageless supermodel, is seen in a sleek, off the rack ensemble, while Rande Gerber her husband and co",
+      "published_at": "2026-12-29T03:34:28+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
