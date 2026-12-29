@@ -1,64 +1,8 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-29T20:17:36+00:00",
+  "last_updated_utc": "2026-12-29T21:45:13+00:00",
   "videos": [
-    {
-      "video_id": "ePpgoOQ_FAE",
-      "format": "short",
-      "title": "Beverly Hills Hotel’s Hidden Speakeasy—What’s Inside? #Shorts",
-      "description": "Step behind the velvet ropes of Beverly Hills’ most iconic hotel and uncover a secret speakeasy guarded by a tattoo‑laden bartender. Why do the elevator doors pause at a mysterious arm? Discover the hidden bar that keeps celebrities coming back. #BeverlyHills #Speakeasy #HiddenBar #CelebrityHotspot\n\nWatch our trending story: https://www.youtube.com/watch?v=lYWP6TSJgME",
-      "tags": [
-        "Airport",
-        "Beverly Hills",
-        "Beverly Hills Hotel",
-        "Beverly Hills Secrets",
-        "Carey",
-        "Celebrity Hotspot",
-        "Exclusive",
-        "Hidden Bar",
-        "John Wayne",
-        "Mystery",
-        "Pink",
-        "Sean Duffy",
-        "Secret Bar",
-        "Speakeasy",
-        "Tattooed Bartender"
-      ],
-      "source_headline": "Incredible secret bar buried within celebrity-adored Beverly Hills hotel: ‘Untouched’",
-      "source_url": "https://www.news.com.au/travel/travel-stories/incredible-secret-bar-buried-within-celebrityadored-beverly-hills-hotel-untouched/news-story/8ddfb0735e08ddd8b4cf8309dc08150a",
-      "voice": "en-US-AndrewMultilingualNeural",
-      "hook_style": "curiosity_gap",
-      "topic_keywords": [
-        "exclusive",
-        "unusual",
-        "celebrity",
-        "speakeasy"
-      ],
-      "duration_sec": 31.0,
-      "quality_score": 100,
-      "script_preview": "Picture a hidden speakeasy under a Beverly Hills hotel only the bravest dare enter. | Inside, guests sip cocktails in candlelit rooms, guarded by a tattooed bartender who never leaves the door. But when the elevator doors close, one arm shoots out, stopping the descent why? | Rumor says the bar was built by a famed Hollywood icon, and only those with the right tattoos get in.",
-      "published_at": "2026-12-07T10:05:45Z",
-      "metrics": {
-        "views": 1,
-        "likes": 0,
-        "comments": 0,
-        "age_hours": 537.9,
-        "views_per_hour": 0.0,
-        "engagement_rate": 0.0,
-        "avg_view_percentage": null,
-        "subscribers_gained": 0,
-        "checked_at": "2026-12-29T19:57:02+00:00"
-      },
-      "performance_tier": "UNDERPERFORMING",
-      "metadata_revisions": 1,
-      "last_optimized_at": "2026-12-08T01:59:17+00:00",
-      "engagement_comment_posted": false,
-      "thumbnail_updated": false,
-      "actions_taken": [
-        "2026-12-08T01:59:17+00:00: optimized metadata -> Beverly Hills Hotel’s Hidden Speakeasy—What’s Inside? #Shorts"
-      ]
-    },
     {
       "video_id": "AsSUeBAU_fw",
       "format": "short",
@@ -12384,6 +12328,53 @@
       "quality_score": 100,
       "script_preview": "Zac Brown and Kendra Scott's 7 month marriage ended did the wedding ceremony hide a secret? | The duo tied the knot in Los Cabos, but rumors of a backstage rift surfaced just weeks later, leaving fans stunned. | Sources say a sudden disagreement over the honeymoon budget blew up, and a private lawyer filed a separation notice before the wedding photos were posted.",
       "published_at": "2026-12-29T20:17:36+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "42Kmv7YZyOM",
+      "format": "short",
+      "title": "Why Mick Jagger Hates the Latest Wellness Trend #Shorts",
+      "description": "Mick Jagger spills his 83‑year secret to staying young and reveals the wellness trend he can’t stand. Dive into the rock legend’s daily routine and discover what truly keeps him alive. #MickJagger #Rockstar #Wellness #Longevity\n\nWatch next: https://www.youtube.com/watch?v=BelUkYlhSNY\n\nSource: https://nypost.com/2026/12/28/health/mick-jagger-shares-his-longevity-secrets-wellness-trend-he-cant-stand/",
+      "tags": [
+        "shorts",
+        "Mick Jagger",
+        "Longevity",
+        "Wellness",
+        "Rockstar",
+        "Health",
+        "Age 83",
+        "Rock music",
+        "Celebrity secrets"
+      ],
+      "source_headline": "Mick Jagger, 83, shares his secrets to longevity — and the wellness trend he ‘can’t stand’ - New York Post",
+      "source_url": "https://nypost.com/2026/12/28/health/mick-jagger-shares-his-longevity-secrets-wellness-trend-he-cant-stand/",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "legacy",
+        "hollywood",
+        "wellness",
+        "rockstar",
+        "age"
+      ],
+      "duration_sec": 27.27,
+      "quality_score": 100,
+      "script_preview": "Mick Jagger just spilled the secret to staying rock star hot at 83. | He swears by daily cardio, a protein rich diet, and a strict no sleep over 80 rule, every day. | But one modern wellness craze? He says it s a total disappointment.",
+      "published_at": "2026-12-29T21:45:13+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
