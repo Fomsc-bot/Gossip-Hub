@@ -1,54 +1,8 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-29T21:45:13+00:00",
+  "last_updated_utc": "2026-12-29T21:57:47+00:00",
   "videos": [
-    {
-      "video_id": "AsSUeBAU_fw",
-      "format": "short",
-      "title": "GTA 6 Flag Sparks Global Gamer Outcry #Shorts",
-      "description": "When a Taiwanese flag appears in GTA 6, gamers worldwide react. Dive into the debate over political symbolism in gaming and see how it ignites a global discussion. Full story: https://gossiphubofficial.blogspot.com/2026/12/taiwanese-flag-in-gta-6-sparks-online.html #GTA6 #Gaming #Politics\n\nWatch our trending story: https://www.youtube.com/watch?v=lYWP6TSJgME",
-      "tags": [
-        "GTA 6",
-        "GTA 6 update",
-        "Gamer reaction",
-        "Gaming controversy",
-        "Global outcry",
-        "Online debate",
-        "Political symbolism",
-        "Red vs Blue",
-        "Taiwan flag",
-        "Video game politics"
-      ],
-      "source_headline": "GTA 6's Taiwanese Flag Sparks Worldwide Outcry #Shorts",
-      "source_url": "",
-      "voice": "",
-      "hook_style": "",
-      "topic_keywords": [],
-      "duration_sec": 35.0,
-      "quality_score": 0,
-      "script_preview": "",
-      "published_at": "2026-12-07T11:56:54Z",
-      "metrics": {
-        "views": 45,
-        "likes": 0,
-        "comments": 0,
-        "age_hours": 536.0,
-        "views_per_hour": 0.08,
-        "engagement_rate": 0.0,
-        "avg_view_percentage": null,
-        "subscribers_gained": 0,
-        "checked_at": "2026-12-29T19:57:02+00:00"
-      },
-      "performance_tier": "UNDERPERFORMING",
-      "metadata_revisions": 1,
-      "last_optimized_at": "2026-12-08T01:59:15+00:00",
-      "engagement_comment_posted": false,
-      "thumbnail_updated": false,
-      "actions_taken": [
-        "2026-12-08T01:59:15+00:00: optimized metadata -> GTA 6 Flag Sparks Global Gamer Outcry #Shorts"
-      ]
-    },
     {
       "video_id": "74-6WcvC8Ts",
       "format": "short",
@@ -12375,6 +12329,42 @@
       "quality_score": 100,
       "script_preview": "Mick Jagger just spilled the secret to staying rock star hot at 83. | He swears by daily cardio, a protein rich diet, and a strict no sleep over 80 rule, every day. | But one modern wellness craze? He says it s a total disappointment.",
       "published_at": "2026-12-29T21:45:13+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "v4c0r0w5-Tg",
+      "format": "short",
+      "title": "The 83-Year-Old Rock Legend’s Midnight Dance Routine #Shorts #Shorts",
+      "description": "At 83, Mick Jagger explains his fitness routine, the old rock‑and‑roll lifestyle he’s left behind, and why he rejects ice baths as a wellness fad.\n\nMick Jagger Reveals 83‑Year‑Old Secrets to Staying Fit\n\nAt 83, Mick Jagger explains his fitness routine, the old rock‑and‑roll lifestyle he’s left behind, and why he rejects ice baths as a wellness fad.\n\nRead the full story: https://gossiphubofficial.blogspot.com/2026/12/mick-jagger-reveals-83yearold-secrets.html\n\n#GossipHub #EntertainmentNews #MickJagger #Longevity #Wellness #Music",
+      "tags": [
+        "shorts",
+        "gossiphub",
+        "entertainment",
+        "celebrity"
+      ],
+      "source_headline": "The 83-Year-Old Rock Legend’s Midnight Dance Routine #Shorts",
+      "source_url": "",
+      "voice": "",
+      "hook_style": "",
+      "topic_keywords": [],
+      "duration_sec": 0.0,
+      "quality_score": 0,
+      "script_preview": "",
+      "published_at": "2026-12-29T21:57:47+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
