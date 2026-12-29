@@ -1,65 +1,8 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-29T15:35:19+00:00",
+  "last_updated_utc": "2026-12-29T19:48:00+00:00",
   "videos": [
-    {
-      "video_id": "pZ2G1XINv0o",
-      "format": "long",
-      "title": "Harrison Ford Confirms 16‑Year Marriage to Calista Flockhart at 84",
-      "description": "In a rare interview, Harrison Ford finally opens up about his 16‑year marriage to Calista Flockhart, revealing the highs, challenges, and private moments of their Hollywood life. Hear why this candid conversation matters now and what it could mean for Ford’s legacy. Watch the full interview and uncover the details behind the couple’s private life. Watch next: https://www.youtube.com/watch?v=lYWP6TSJgME #HarrisonFord #CalistaFlockhart #CelebritySecrets\n\nWatch our trending story: https://www.youtube.com/watch?v=lYWP6TSJgME",
-      "tags": [
-        "16-year marriage",
-        "84-year-old",
-        "Airport",
-        "Calista Flockhart",
-        "Carey",
-        "Celebrity secrets",
-        "Harrison Ford",
-        "Hart",
-        "Hollywood marriage",
-        "John Wayne",
-        "Pink",
-        "Sean Duffy",
-        "Unusual",
-        "exclusive interview"
-      ],
-      "source_headline": "Harrison Ford, 84, makes rare admission about his 16-year marriage to Calista Flockhart, 62 - Page Six",
-      "source_url": "https://pagesix.com/2026/12/05/celebrity-news/harrison-ford-84-makes-rare-admission-about-his-16-year-marriage-to-calista-flockhart-62/",
-      "voice": "en-US-AndrewMultilingualNeural",
-      "hook_style": "curiosity_gap",
-      "topic_keywords": [
-        "harrison ford",
-        "calista flockhart",
-        "celebrity marriage",
-        "family"
-      ],
-      "duration_sec": 93.0,
-      "quality_score": 100,
-      "script_preview": "Did you know the legendary Harrison Ford just broke his silence after 16 years of marriage? In a surprise interview, the 84 year old actor revealed the hidden truth about his life with Calista Flockhart, and why it matters now. | Ford and Flockhart tied the knot in June 2010, a union that seemed Hollywood perfect. They adopted Liam, now 25, who has been the center of their private world. Their mar",
-      "published_at": "2026-12-07T02:25:28Z",
-      "metrics": {
-        "views": 22,
-        "likes": 0,
-        "comments": 1,
-        "age_hours": 532.7,
-        "views_per_hour": 0.04,
-        "engagement_rate": 0.1364,
-        "avg_view_percentage": null,
-        "subscribers_gained": 0,
-        "checked_at": "2026-12-29T07:05:22+00:00"
-      },
-      "performance_tier": "UNDERPERFORMING",
-      "metadata_revisions": 1,
-      "last_optimized_at": "2026-12-08T01:59:19+00:00",
-      "engagement_comment_posted": true,
-      "thumbnail_updated": true,
-      "actions_taken": [
-        "2026-12-07T08:07:59+00:00: posted engagement comment",
-        "2026-12-08T01:59:19+00:00: optimized metadata -> Harrison Ford Confirms 16‑Year Marriage to Calista Flockhart at 84",
-        "2026-12-08T01:59:22+00:00: updated custom thumbnail"
-      ]
-    },
     {
       "video_id": "Hp_jkz-TeMo",
       "format": "long",
@@ -12361,6 +12304,52 @@
       "quality_score": 0,
       "script_preview": "",
       "published_at": "2026-12-29T15:35:19+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "Yj0_SyHm0uA",
+      "format": "long",
+      "title": "K‑Stars' Dark Secret: Suzy & Kim Seon Ho Were Vampire Hunters?",
+      "description": "Discover the hidden vampire hunter past of Suzy and Kim Seon Ho in Disney+'s 'Portraits of Delusion'. Get the latest stills and behind‑the‑scenes insights from the webtoon adaptation. #VampireHunter #PortraitsOfDelusion #KDrama #DisneyPlus\n\nWatch next: https://www.youtube.com/watch?v=BelUkYlhSNY\n\nSource: https://www.soompi.com/article/1901174wpp/suzy-and-kim-seon-ho-were-once-members-of-a-secret-vampire-hunter-group-in-new-drama-portraits-of-delusion",
+      "tags": [
+        "Portraits of Delusion",
+        "Suzy",
+        "Kim Seon Ho",
+        "Vampire Hunter",
+        "Disney Plus",
+        "Kdrama",
+        "Webtoon Adaptation",
+        "Mystery"
+      ],
+      "source_headline": "Suzy And Kim Seon Ho Were Once Members Of A Secret Vampire Hunter Group In New Drama \"Portraits Of Delusion",
+      "source_url": "https://www.soompi.com/article/1901174wpp/suzy-and-kim-seon-ho-were-once-members-of-a-secret-vampire-hunter-group-in-new-drama-portraits-of-delusion",
+      "voice": "en-US-BrianNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "vampire hunter",
+        "portraits of delusion",
+        "disney+",
+        "k‑drama",
+        "webtoon adaptation"
+      ],
+      "duration_sec": 0.0,
+      "quality_score": 100,
+      "script_preview": "Did you know that two of your favorite K stars were once part of a clandestine vampire hunter squad? Disney 's new drama 'Portraits of Delusion' just dropped stills that reveal a shocking secret one that could rewrite the myth of the webtoon it s based on. | The webtoon, a fan favorite, chronicles a hidden order that hunts vampires in the shadows of Seoul. In the adaptation, that order s members a",
+      "published_at": "2026-12-29T19:48:00+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
