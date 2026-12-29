@@ -1,58 +1,8 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-29T07:05:34+00:00",
+  "last_updated_utc": "2026-12-29T08:34:47+00:00",
   "videos": [
-    {
-      "video_id": "IwxS8H2slKc",
-      "format": "short",
-      "title": "Prime Video's 2026 King: Off Campus dethrones Reacher! #Shorts",
-      "description": "Prime Video's 2026 crown has shifted from Alan Ritchson's Reacher to the unexpected Off Campus. Find out how this surprise hit climbed to #1 and what it means for streaming fans. Watch the full breakdown and join the debate! #PrimeVideo #Reacher #OffCampus #Streaming\n\nWatch next: https://www.youtube.com/watch?v=lYWP6TSJgME\n\nSource: https://collider.com/alan-ritchson-reacher-off-campus-prime-video-streaming-success/\n\n#shorts #trending #viral #fyp #youtubeshorts",
-      "tags": [
-        "Exclusive",
-        "Family",
-        "John Wayne",
-        "Off Campus",
-        "Prime Video",
-        "Reacher",
-        "Streaming",
-        "Unusual",
-        "shorts"
-      ],
-      "source_headline": "Alan Ritchson’s ‘Reacher’ Officially Dethroned as Prime Video’s Biggest Series of 2026",
-      "source_url": "https://collider.com/alan-ritchson-reacher-off-campus-prime-video-streaming-success/",
-      "voice": "en-US-AndrewMultilingualNeural",
-      "hook_style": "curiosity_gap",
-      "topic_keywords": [
-        "reacher",
-        "prime video",
-        "off campus",
-        "streaming",
-        "john wayne",
-        "exclusive"
-      ],
-      "duration_sec": 25.0,
-      "quality_score": 100,
-      "script_preview": "What if the show that everyone thought would be Prime Video's biggest hit just got dethroned? | Alan Ritchson's 'Reacher' was the star of 2026, but a surprise newcomer has taken the crown. | Off Campus has surged to number one globally, leaving fans stunned and critics scrambling.",
-      "published_at": "2026-12-06T22:16:36Z",
-      "metrics": {
-        "views": 835,
-        "likes": 6,
-        "comments": 0,
-        "age_hours": 536.8,
-        "views_per_hour": 1.56,
-        "engagement_rate": 0.0072,
-        "avg_view_percentage": null,
-        "subscribers_gained": 0,
-        "checked_at": "2026-12-29T07:05:22+00:00"
-      },
-      "performance_tier": "VIRAL_BREAKOUT",
-      "metadata_revisions": 0,
-      "last_optimized_at": "",
-      "engagement_comment_posted": false,
-      "thumbnail_updated": false,
-      "actions_taken": []
-    },
     {
       "video_id": "oc12bzbAawQ",
       "format": "short",
@@ -12407,6 +12357,51 @@
         "2026-12-29T07:05:29+00:00: optimized metadata -> Andy Lau & JJ Lin Share Unexpected Family Connection During Live Duet",
         "2026-12-29T07:05:32+00:00: updated custom thumbnail"
       ]
+    },
+    {
+      "video_id": "IHotJusy5Hk",
+      "format": "short",
+      "title": "Zac Brown & Kendra Scott Split? 7 Months After Wedding! #Shorts",
+      "description": "Zac Brown and Kendra Scott called it quits after just 7 months of marriage. Find out why the couple called it quits so soon after their Greek wedding. #ZacBrown #KendraScott #CelebrityBreakup\n\nWatch next: https://www.youtube.com/watch?v=BelUkYlhSNY\n\nSource: https://www.usatoday.com/story/entertainment/music/2026/12/28/zac-brown-kendra-scott-split-marriages-divorces/93399756007/",
+      "tags": [
+        "ZacBrown",
+        "KendraScott",
+        "CelebrityBreakup",
+        "MusicStars",
+        "GreekWedding",
+        "HollywoodDrama",
+        "CelebrityNews",
+        "Shorts"
+      ],
+      "source_headline": "Zac Brown and Kendra Scott split 7 months after wedding",
+      "source_url": "https://www.usatoday.com/story/entertainment/music/2026/12/28/zac-brown-kendra-scott-split-marriages-divorces/93399756007/",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "shock_reveal",
+      "topic_keywords": [
+        "zac brown",
+        "kendra scott",
+        "celebrity breakup",
+        "music stars"
+      ],
+      "duration_sec": 23.94,
+      "quality_score": 100,
+      "script_preview": "Zac Brown and Kendra Scott called it quits after just 7 months why? | They tied the knot in a dreamy Greek ceremony, but the honeymoon was cut short. | Sources say the couple faced creative differences and a clash of lifestyles, sparking a quiet split.",
+      "published_at": "2026-12-29T08:34:47+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
     }
   ]
 }
