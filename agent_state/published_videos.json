@@ -1,65 +1,8 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-29T19:57:16+00:00",
+  "last_updated_utc": "2026-12-29T20:17:36+00:00",
   "videos": [
-    {
-      "video_id": "Hp_jkz-TeMo",
-      "format": "long",
-      "title": "Roger Waters vs David Gilmour: The Untold Story of Pink Floyd's Rift",
-      "description": "Explore the hidden tensions that split Pink Floyd’s legends Roger Waters and David Gilmour. From early clashes to quiet reconciliations, uncover the real reasons behind the feud and its impact on the band’s legacy. #PinkFloyd #RogerWaters #DavidGilmour\n\nWatch our trending story: https://www.youtube.com/watch?v=lYWP6TSJgME",
-      "tags": [
-        "Airport",
-        "Band rivalry",
-        "Classic rock",
-        "David Gilmour",
-        "John Wayne",
-        "Music drama",
-        "Music legacy",
-        "Pink Floyd",
-        "Pink Floyd feud",
-        "Reconciliation",
-        "Rock history",
-        "Rock legends",
-        "Roger Waters",
-        "Sean Duffy",
-        "Unusual"
-      ],
-      "source_headline": "Roger Waters vs David Gilmour: The Ultimate Rock Showdown!",
-      "source_url": "",
-      "voice": "",
-      "hook_style": "",
-      "topic_keywords": [
-        "roger",
-        "waters",
-        "david",
-        "gilmour",
-        "ultimate"
-      ],
-      "duration_sec": 119.0,
-      "quality_score": 0,
-      "published_at": "2026-12-06T20:47:51Z",
-      "metrics": {
-        "views": 34,
-        "likes": 0,
-        "comments": 0,
-        "age_hours": 551.2,
-        "views_per_hour": 0.06,
-        "engagement_rate": 0.0,
-        "avg_view_percentage": null,
-        "subscribers_gained": 0,
-        "checked_at": "2026-12-29T19:57:02+00:00"
-      },
-      "performance_tier": "UNDERPERFORMING",
-      "metadata_revisions": 1,
-      "last_optimized_at": "2026-12-07T08:08:03+00:00",
-      "engagement_comment_posted": false,
-      "thumbnail_updated": true,
-      "actions_taken": [
-        "2026-12-07T08:08:03+00:00: optimized metadata -> Roger Waters vs David Gilmour: The Untold Story of Pink Floyd's Rift",
-        "2026-12-07T08:08:09+00:00: updated custom thumbnail"
-      ]
-    },
     {
       "video_id": "ePpgoOQ_FAE",
       "format": "short",
@@ -12410,6 +12353,52 @@
       "actions_taken": [
         "2026-12-29T19:57:03+00:00: posted engagement comment"
       ]
+    },
+    {
+      "video_id": "McqoW_4vXig",
+      "format": "short",
+      "title": "Zac Brown & Kendra Scott Split After 7 Months—What Went Wrong? #Shorts",
+      "description": "Zac Brown and Kendra Scott's whirlwind romance ended in just 7 months. Find out what happened behind the scenes of their Los Cabos wedding. #ZacBrown #KendraScott #CelebrityBreakup #Hollywood #LosCabos\n\nWatch next: https://www.youtube.com/watch?v=BelUkYlhSNY\n\nSource: https://people.com/zac-brown-kendra-scott-split-12182085",
+      "tags": [
+        "shorts",
+        "ZacBrown",
+        "KendraScott",
+        "CelebrityBreakup",
+        "Hollywood",
+        "LosCabos",
+        "WeddingDrama",
+        "Separation",
+        "MusicNews"
+      ],
+      "source_headline": "Zac Brown and Kendra Scott Split 7 Months After Their Wedding Ceremony - Yahoo News Singapore",
+      "source_url": "https://people.com/zac-brown-kendra-scott-split-12182085",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "los cabos",
+        "holiday vacation",
+        "billie lourd",
+        "cindy crawford"
+      ],
+      "duration_sec": 28.77,
+      "quality_score": 100,
+      "script_preview": "Zac Brown and Kendra Scott's 7 month marriage ended did the wedding ceremony hide a secret? | The duo tied the knot in Los Cabos, but rumors of a backstage rift surfaced just weeks later, leaving fans stunned. | Sources say a sudden disagreement over the honeymoon budget blew up, and a private lawyer filed a separation notice before the wedding photos were posted.",
+      "published_at": "2026-12-29T20:17:36+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
     }
   ]
 }
