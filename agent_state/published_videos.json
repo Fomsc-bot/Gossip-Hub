@@ -1,55 +1,8 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-30T06:23:24+00:00",
+  "last_updated_utc": "2026-12-30T08:09:49+00:00",
   "videos": [
-    {
-      "video_id": "v5qcgbtXts0",
-      "format": "short",
-      "title": "Did Banksy Just Honor Sir Michael Caine? #Shorts",
-      "description": "Discover how Banksy honored Sir Michael Caine with a hidden mural on Whitehall. Watch the reveal and share your thoughts! #Banksy #SirMichaelCaine #StreetArt\n\nWatch next: https://www.youtube.com/watch?v=lYWP6TSJgME\n\nSource: https://www.aol.co.uk/articles/banksy-pays-tribute-sir-michael-155152000.html\n\n#shorts #reels #hotnews #trendingnow #viralvideo",
-      "tags": [
-        "Banksy",
-        "London",
-        "Sir Michael Caine",
-        "shorts",
-        "streetart",
-        "tribute",
-        "viral",
-        "wallart"
-      ],
-      "source_headline": "Banksy pays tribute to Sir Michael Caine with artwork on London wall",
-      "source_url": "https://www.aol.co.uk/articles/banksy-pays-tribute-sir-michael-155152000.html",
-      "voice": "en-US-AndrewMultilingualNeural",
-      "hook_style": "curiosity_gap",
-      "topic_keywords": [
-        "banksy",
-        "sir michael caine",
-        "tribute",
-        "london wall"
-      ],
-      "duration_sec": 34.0,
-      "quality_score": 100,
-      "script_preview": "Banksy just unveiled a secret tribute to Sir Michael Caine did he paint his face? | After the legendary actor s passing, the elusive street artist claimed to have sprayed a nose and grin on a Whitehall wall, hidden under CCTV. | The mural, located at Gwydyr House, eerily mirrors Caine s iconic smile, sparking a frenzy of speculation was it a genuine homage or a clever stunt?",
-      "published_at": "2026-12-08T04:00:21Z",
-      "metrics": {
-        "views": 822,
-        "likes": 11,
-        "comments": 0,
-        "age_hours": 530.4,
-        "views_per_hour": 1.55,
-        "engagement_rate": 0.0134,
-        "avg_view_percentage": null,
-        "subscribers_gained": 0,
-        "checked_at": "2026-12-30T06:23:10+00:00"
-      },
-      "performance_tier": "VIRAL_BREAKOUT",
-      "metadata_revisions": 0,
-      "last_optimized_at": "",
-      "engagement_comment_posted": false,
-      "thumbnail_updated": false,
-      "actions_taken": []
-    },
     {
       "video_id": "14g_vEco2Uk",
       "format": "short",
@@ -12419,6 +12372,52 @@
         "2026-12-30T06:23:20+00:00: optimized metadata -> Zac Brown & Kendra Scott’s 7‑Month Marriage: What Triggered the Sudden Split?",
         "2026-12-30T06:23:24+00:00: updated custom thumbnail"
       ]
+    },
+    {
+      "video_id": "KruVMe0ge_8",
+      "format": "short",
+      "title": "Francesca Eastwood Reveals Clint's Final Secret Photo #Shorts",
+      "description": "Francesca Eastwood shares a rare, emotional photo of her late father, Clint Eastwood, in a heartfelt tribute that fans never saw before. Discover the hidden story behind the image and why it may change the way we view the legendary actor. #ClintEastwood #FrancescaEastwood #HollywoodLegacy #CelebrityNews\n\nWatch next: https://www.youtube.com/watch?v=BelUkYlhSNY\n\nSource: https://parade.com/news/clint-eastwoods-daughter-shares-rare-glimpse-of-his-personal-life-the-last-photo-i-took",
+      "tags": [
+        "shorts",
+        "ClintEastwood",
+        "FrancescaEastwood",
+        "HollywoodSecrets",
+        "LastPhoto",
+        "Tribute",
+        "CelebrityNews",
+        "Exclusive",
+        "Legacy"
+      ],
+      "source_headline": "Francesca Eastwood Shares Emotional Last Photo of Clint Eastwood and Tribute to His Legacy - Yahoo",
+      "source_url": "https://parade.com/news/clint-eastwoods-daughter-shares-rare-glimpse-of-his-personal-life-the-last-photo-i-took",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "shock_reveal",
+      "topic_keywords": [
+        "clinteastwood",
+        "francescaeastwood",
+        "hollywoodlegacy",
+        "celebritytribute"
+      ],
+      "duration_sec": 25.53,
+      "quality_score": 100,
+      "script_preview": "She just posted the last photo of her dad that will change how we see Clint Eastwood forever. | In the photo, the legendary actor looks older, but there's a hidden smile that hints at something he never told. | Francesca wrote, 'We never said goodbye,' revealing a private moment that fans never saw, leaving a mystery.",
+      "published_at": "2026-12-30T08:09:49+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
     }
   ]
 }
