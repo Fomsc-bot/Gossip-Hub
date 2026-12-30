@@ -1,50 +1,8 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-29T21:57:47+00:00",
+  "last_updated_utc": "2026-12-30T00:13:01+00:00",
   "videos": [
-    {
-      "video_id": "74-6WcvC8Ts",
-      "format": "short",
-      "title": "Brock Purdy's Baby Surprise: How Family Is Changing the NFL #Shorts #Shorts",
-      "description": "Discover how Brock Purdy and Jenna Brandt are navigating family life while he builds his NFL legacy, with a new baby on the way.\n\nBrock Purdy and Jenna Brandt: Growing Family Amid NFL Rise\n\nDiscover how Brock Purdy and Jenna Brandt are navigating family life while he builds his NFL legacy, with a new baby on the way.\n\nRead the full story: https://gossiphubofficial.blogspot.com/2026/12/brock-purdy-and-jenna-brandt-growing.html\n\n#GossipHub #EntertainmentNews #NFL #Family #Sports #Lifestyle\n\n#shorts #ytshorts #breakingnews #explore #entertainment",
-      "tags": [
-        "celebrity",
-        "entertainment",
-        "news",
-        "shorts",
-        "viral",
-        "ytshorts"
-      ],
-      "source_headline": "Brock Purdy's Baby Surprise: How Family Is Changing the NFL #Shorts",
-      "source_url": "",
-      "voice": "",
-      "hook_style": "",
-      "topic_keywords": [],
-      "duration_sec": 36.0,
-      "quality_score": 0,
-      "script_preview": "",
-      "published_at": "2026-12-07T20:28:46Z",
-      "metrics": {
-        "views": 185,
-        "likes": 1,
-        "comments": 1,
-        "age_hours": 527.5,
-        "views_per_hour": 0.35,
-        "engagement_rate": 0.0216,
-        "avg_view_percentage": null,
-        "subscribers_gained": 0,
-        "checked_at": "2026-12-29T19:57:02+00:00"
-      },
-      "performance_tier": "OUTPERFORMING",
-      "metadata_revisions": 0,
-      "last_optimized_at": "",
-      "engagement_comment_posted": true,
-      "thumbnail_updated": false,
-      "actions_taken": [
-        "2026-12-08T01:59:13+00:00: posted engagement comment"
-      ]
-    },
     {
       "video_id": "9hbSGawda8I",
       "format": "long",
@@ -12365,6 +12323,51 @@
       "quality_score": 0,
       "script_preview": "",
       "published_at": "2026-12-29T21:57:47+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "W_RZzEd6Ies",
+      "format": "short",
+      "title": "Nick Cannon’s $10M Tax Debt Exposed: 12 Kids, 6 Women #Shorts",
+      "description": "Nick Cannon faces a multi‑million dollar tax debt while juggling 12 kids and 6 women. Find out the shocking IRS notice and what could happen next. #NickCannon #TaxDebt #CelebrityScandal #IRS #Shorts\n\nWatch next: https://www.youtube.com/watch?v=BelUkYlhSNY\n\nSource: https://pagesix.com/2026/12/28/celebrity-news/nick-cannons-multimillion-dollar-tax-debt-revealed-as-he-juggles-12-kids-with-6-women/",
+      "tags": [
+        "Nick Cannon",
+        "IRS",
+        "tax debt",
+        "celebrity scandal",
+        "12 kids",
+        "6 women",
+        "shorts",
+        "news"
+      ],
+      "source_headline": "Exclusive | Nick Cannon’s multimillion-dollar tax debt revealed as he juggles 12 kids with 6 women - Page Six",
+      "source_url": "https://pagesix.com/2026/12/28/celebrity-news/nick-cannons-multimillion-dollar-tax-debt-revealed-as-he-juggles-12-kids-with-6-women/",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "shock_reveal",
+      "topic_keywords": [
+        "nick cannon",
+        "irs",
+        "tax debt",
+        "celebrity scandal"
+      ],
+      "duration_sec": 29.67,
+      "quality_score": 100,
+      "script_preview": "Nick Cannon s tax debt is literally a multi million dollar nightmare that could end his empire. | The IRS claims he owes millions, yet his bank statements show zero payments. | He s juggling 12 kids with six women can he afford the bill or will the taxman win?",
+      "published_at": "2026-12-30T00:13:01+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
