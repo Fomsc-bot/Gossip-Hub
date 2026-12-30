@@ -1,64 +1,8 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-30T19:54:03+00:00",
+  "last_updated_utc": "2026-12-30T21:02:53+00:00",
   "videos": [
-    {
-      "video_id": "EqQeiawVkCk",
-      "format": "long",
-      "title": "Pink's Husband Leaves NYC Home for Las Vegas: What Really Triggered the Split?",
-      "description": "Pink's superstar marriage takes an unexpected turn as Carey Hart abandons their NYC home for Las Vegas. What prompted the move? We uncover the facts behind the split and why fans and the media are talking. From a sudden departure to behind-the-scenes insights, this video breaks down the real story. Watch now for the full scoop, and stay tuned for more updates on Pink's personal life. #CareyHart #Pink #CelebrityDrama #LasVegas\n\nWatch our trending story: https://www.youtube.com/watch?v=25_wd47L1Mc",
-      "tags": [
-        "Carey",
-        "Carey Hart",
-        "Celebrity drama",
-        "Celebrity news",
-        "Family",
-        "Hart",
-        "Las Vegas",
-        "NYC",
-        "Pink",
-        "Pink and Carey",
-        "Pink marriage",
-        "Pink news",
-        "Pop star breakup",
-        "Pop star marriage"
-      ],
-      "source_headline": "Pink's husband Carey Hart leaves family home behind amid split reports: 'Knew that was gonna happen",
-      "source_url": "https://www.yahoo.com/entertainment/celebrity/articles/pinks-husband-carey-hart-leaves-184737875.html",
-      "voice": "en-US-BrianNeural",
-      "hook_style": "curiosity_gap",
-      "topic_keywords": [
-        "carey hart",
-        "pink",
-        "las vegas",
-        "family"
-      ],
-      "duration_sec": 63.0,
-      "quality_score": 100,
-      "script_preview": "If you re a Pink fan, you ll want to know why her husband s sudden move from New York City to Las Vegas is shaking the pop world right now. | Carey Hart, the famed motocross champion, has been a pillar of Pink s personal and public life. Together they built a high profile household in Manhattan, but that s all about to change. | Sources say Hart left the family home behind amid rumors of a split. ",
-      "published_at": "2026-12-08T07:08:01Z",
-      "metrics": {
-        "views": 17,
-        "likes": 0,
-        "comments": 0,
-        "age_hours": 540.4,
-        "views_per_hour": 0.03,
-        "engagement_rate": 0.0,
-        "avg_view_percentage": null,
-        "subscribers_gained": 0,
-        "checked_at": "2026-12-30T19:30:28+00:00"
-      },
-      "performance_tier": "UNDERPERFORMING",
-      "metadata_revisions": 1,
-      "last_optimized_at": "2026-12-08T18:23:52+00:00",
-      "engagement_comment_posted": false,
-      "thumbnail_updated": true,
-      "actions_taken": [
-        "2026-12-08T18:23:52+00:00: optimized metadata -> Pink's Husband Leaves NYC Home for Las Vegas: What Really Triggered the Split?",
-        "2026-12-08T18:23:57+00:00: updated custom thumbnail"
-      ]
-    },
     {
       "video_id": "YTQl8BSSfoU",
       "format": "short",
@@ -12424,6 +12368,52 @@
       "quality_score": 0,
       "script_preview": "",
       "published_at": "2026-12-30T19:54:03+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "7iGV3kPOa8A",
+      "format": "short",
+      "title": "The Russo Brothers' Secret 'Thank-You' Track Revealed! #Shorts",
+      "description": "Discover the hidden 'thank-you' track the Russo brothers added to Avengers: Doomsday and what it could mean for the MCU. Watch the short reveal and join the conversation! #Avengers #DoM #RussoBrothers #MCU #SecretTrack\n\nWatch next: https://www.youtube.com/watch?v=BelUkYlhSNY\n\nSource: http://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-directors-commentary-1236786538/",
+      "tags": [
+        "shorts",
+        "Avengers",
+        "DoM",
+        "RussoBrothers",
+        "MCU",
+        "SecretTrack",
+        "FilmProduction",
+        "Hollywood",
+        "EasterEgg"
+      ],
+      "source_headline": "‘Avengers: Doomsday’ Directors’ Commentary Coming to Theaters (Exclusive) - The Hollywood Reporter",
+      "source_url": "http://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-directors-commentary-1236786538/",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "filmproduction",
+        "hollywood",
+        "legacy",
+        "mcu"
+      ],
+      "duration_sec": 26.22,
+      "quality_score": 100,
+      "script_preview": "Ever wondered why the Russo brothers added a secret track to 'Avengers: Doomsday'? | They say it's a 'thank-you' to fans, but the real reason might shock you. | Inside the commentary, the brothers hint at a hidden Easter egg that could change the MCU narrative. If you catch the subtle nod, you'll see a link to a lost scene.",
+      "published_at": "2026-12-30T21:02:53+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
