@@ -1,57 +1,8 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-30T00:13:01+00:00",
+  "last_updated_utc": "2026-12-30T02:00:13+00:00",
   "videos": [
-    {
-      "video_id": "9hbSGawda8I",
-      "format": "long",
-      "title": "Gayle King’s Heart‑Wrenching Return to CBS Mornings",
-      "description": "Gayle King’s return to CBS Mornings after her son‑in‑law’s sudden death stunned viewers. Find out what happened behind the scenes and why this moment matters now. #CBSMornings #GayleKing #CelebrityNews\n\nWatch next: https://www.youtube.com/watch?v=lYWP6TSJgME\n\nSource: https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/07/gayle-king-cbs-mornings-return-virgil-miller-death/93056735007/",
-      "tags": [
-        "Breaking News",
-        "CBS Mornings",
-        "Celebrity News",
-        "Entertainment",
-        "Gayle King",
-        "Morning Show",
-        "TV News",
-        "Virgil Miller"
-      ],
-      "source_headline": "Gayle King 'CBS Mornings' return after son in law Virgil Miller death",
-      "source_url": "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/07/gayle-king-cbs-mornings-return-virgil-miller-death/93056735007/",
-      "voice": "en-US-AndrewMultilingualNeural",
-      "hook_style": "curiosity_gap",
-      "topic_keywords": [
-        "gayle king",
-        "cbs mornings",
-        "virgil miller",
-        "return"
-      ],
-      "duration_sec": 59.0,
-      "quality_score": 100,
-      "script_preview": "Imagine the newsroom lights dimming, a silence hanging like a curtain CBS Mornings paused, but why? Gayle King s return after her son in law s death shocked fans worldwide. | Virgil Miller, the charismatic husband of Gayle s daughter, died unexpectedly last month. The news hit the network like a thunderclap, leaving the studio in a stunned hush. | Gayle took a week off, stepping away from the came",
-      "published_at": "2026-12-08T01:26:41Z",
-      "metrics": {
-        "views": 18,
-        "likes": 0,
-        "comments": 1,
-        "age_hours": 522.5,
-        "views_per_hour": 0.03,
-        "engagement_rate": 0.1667,
-        "avg_view_percentage": null,
-        "subscribers_gained": 0,
-        "checked_at": "2026-12-29T19:57:02+00:00"
-      },
-      "performance_tier": "UNDERPERFORMING",
-      "metadata_revisions": 0,
-      "last_optimized_at": "",
-      "engagement_comment_posted": true,
-      "thumbnail_updated": false,
-      "actions_taken": [
-        "2026-12-08T01:59:12+00:00: posted engagement comment"
-      ]
-    },
     {
       "video_id": "BmgyP695ekU",
       "format": "short",
@@ -12368,6 +12319,51 @@
       "quality_score": 100,
       "script_preview": "Nick Cannon s tax debt is literally a multi million dollar nightmare that could end his empire. | The IRS claims he owes millions, yet his bank statements show zero payments. | He s juggling 12 kids with six women can he afford the bill or will the taxman win?",
       "published_at": "2026-12-30T00:13:01+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "8OQY1WS5gtA",
+      "format": "long",
+      "title": "Clint Eastwood’s Final Film? How a New Writer Got Inside His Legacy",
+      "description": "Discover how a rookie screenwriter landed a credit on Clint Eastwood’s last film and what it taught about legacy, partnership, and boldness in Hollywood. #Eastwood #Juror2 #Hollywood\n\nWatch next: https://www.youtube.com/watch?v=BelUkYlhSNY\n\nSource: http://www.hollywoodreporter.com/movies/movie-news/clint-eastwood-film-juror-2-jonathan-abrams-column-1236786440/",
+      "tags": [
+        "ClintEastwood",
+        "Juror2",
+        "Hollywood",
+        "FilmProduction",
+        "Screenwriter",
+        "BehindTheScenes",
+        "EastwoodLegacy",
+        "2024Movies"
+      ],
+      "source_headline": "My First Produced Film Credit Was Clint Eastwood’s Last: How ‘Juror #2’ Ended Up in His Hands - The Hollywood Reporter",
+      "source_url": "http://www.hollywoodreporter.com/movies/movie-news/clint-eastwood-film-juror-2-jonathan-abrams-column-1236786440/",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "legacy",
+        "hollywood",
+        "filmproduction",
+        "courtroom"
+      ],
+      "duration_sec": 0.0,
+      "quality_score": 100,
+      "script_preview": "Imagine a screenwriter s first big break landing in the hands of Clint Eastwood s final film. Why does that matter today? It shows how legacy, partnership, and boldness can rewrite Hollywood s rules. Even the most seasoned studios will pause, but a single voice can steer a film into history. | Eastwood, known for his rugged grit, had one last script in 2024: 'Juror 2.' The screenwriter, fresh off ",
+      "published_at": "2026-12-30T02:00:13+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
