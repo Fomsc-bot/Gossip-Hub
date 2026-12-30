@@ -1,54 +1,8 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-30T19:30:45+00:00",
+  "last_updated_utc": "2026-12-30T19:49:28+00:00",
   "videos": [
-    {
-      "video_id": "qMxC-SDvk5c",
-      "format": "short",
-      "title": "What Made 'Effi O Blaenau' Win BIFA 2026 Best Film? #Shorts",
-      "description": "Discover why 'Effi O Blaenau' captured the Best British Independent Film at BIFA 2026. Dive into the film’s standout moments and the buzz it sparked. Full coverage: https://gossiphubofficial.blogspot.com/2026/12/bifa-2026-winners-announced-effi-o.html\n\nWatch our trending story: https://www.youtube.com/watch?v=25_wd47L1Mc",
-      "tags": [
-        "BIFA 2026",
-        "BIFA winners",
-        "Best British Independent Film",
-        "British cinema",
-        "Effi O Blaenau",
-        "John Wayne",
-        "film analysis",
-        "film awards",
-        "movie buzz",
-        "short film"
-      ],
-      "source_headline": "Why 'Effi O Blaenau' Won BIFA 2026 Over John Wayne? #Shorts",
-      "source_url": "",
-      "voice": "",
-      "hook_style": "",
-      "topic_keywords": [],
-      "duration_sec": 36.0,
-      "quality_score": 0,
-      "script_preview": "",
-      "published_at": "2026-12-08T05:32:23Z",
-      "metrics": {
-        "views": 61,
-        "likes": 0,
-        "comments": 0,
-        "age_hours": 542.0,
-        "views_per_hour": 0.11,
-        "engagement_rate": 0.0,
-        "avg_view_percentage": null,
-        "subscribers_gained": 0,
-        "checked_at": "2026-12-30T19:30:28+00:00"
-      },
-      "performance_tier": "UNDERPERFORMING",
-      "metadata_revisions": 1,
-      "last_optimized_at": "2026-12-08T18:23:59+00:00",
-      "engagement_comment_posted": false,
-      "thumbnail_updated": false,
-      "actions_taken": [
-        "2026-12-08T18:23:59+00:00: optimized metadata -> What Made 'Effi O Blaenau' Win BIFA 2026 Best Film? #Shorts"
-      ]
-    },
     {
       "video_id": "GH1n5eEYaD0",
       "format": "short",
@@ -12451,6 +12405,51 @@
       "actions_taken": [
         "2026-12-30T19:30:30+00:00: posted engagement comment"
       ]
+    },
+    {
+      "video_id": "FKdsjfkYfhI",
+      "format": "short",
+      "title": "Brian Austin Green & Sharna Burgess Reveal They're Still Together? #Shorts",
+      "description": "Rumors of a split between Brian Austin Green and Sharna Burgess are swirling, but the couple just dropped a surprising statement. Find out what they really said about their future together. #BrianAustinGreen #SharnaBurgess #CelebrityRumors #Hollywood #Shorts\n\nWatch next: https://www.youtube.com/watch?v=BelUkYlhSNY\n\nSource: https://pagesix.com/2026/12/29/celebrity-news/brian-austin-green-and-sharna-burgess-make-bold-statement-about-romance-amid-split-speculation/",
+      "tags": [
+        "BrianAustinGreen",
+        "SharnaBurgess",
+        "DancingWithTheStars",
+        "BeverlyHills90210",
+        "CelebrityRumors",
+        "RelationshipUpdate",
+        "Shorts",
+        "HollywoodNews"
+      ],
+      "source_headline": "Brian Austin Green and Sharna Burgess make bold statement about romance amid split speculation - Page Six",
+      "source_url": "https://pagesix.com/2026/12/29/celebrity-news/brian-austin-green-and-sharna-burgess-make-bold-statement-about-romance-amid-split-speculation/",
+      "voice": "en-US-AriaNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "hollywood",
+        "dancingwiththestars",
+        "90210",
+        "romance"
+      ],
+      "duration_sec": 30.71,
+      "quality_score": 100,
+      "script_preview": "Beverly Hills 90210 star and Dancing With the Stars pro just dropped a bombshell about their love life! | Rumors had been swirling that Brian Austin Green and Sharna Burgess were on the brink of a breakup, but the pair just set the record straight. | In a candid interview, they said they're 'still together' but didn't confirm what the future holds. Will their love story survive the spotlight?",
+      "published_at": "2026-12-30T19:49:28+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
     }
   ]
 }
