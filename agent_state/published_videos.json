@@ -1,65 +1,8 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-31T20:04:39+00:00",
+  "last_updated_utc": "2026-12-31T21:13:28+00:00",
   "videos": [
-    {
-      "video_id": "EJ3FQcJefrs",
-      "format": "long",
-      "title": "Pink & Carey Hart End 21-Year Marriage: Inside the Split",
-      "description": "Pink reveals her split from longtime partner Carey Hart after 21 years of marriage. This video breaks down the announcement, explores the impact on their two children, and discusses how this change could influence Pink’s upcoming music projects. Stay tuned for expert commentary and exclusive behind‑the‑scenes details. Source: The Independent – https://www.the-independent.com/life-style/pink-carey-hart-divorce-b3099029.html\n\nWatch our trending story: https://www.youtube.com/watch?v=25_wd47L1Mc",
-      "tags": [
-        "2026",
-        "Carey Hart",
-        "Carey Hart divorce",
-        "Pink",
-        "Pink breakup",
-        "Pink career",
-        "Pink music",
-        "celebrity news",
-        "celebrity split",
-        "divorce",
-        "family",
-        "music",
-        "pop music news",
-        "pop star",
-        "relationship"
-      ],
-      "source_headline": "Pink files for divorce from husband Carey Hart after 21 years of marriage: ‘This wasn’t sudden’",
-      "source_url": "https://www.the-independent.com/life-style/pink-carey-hart-divorce-b3099029.html",
-      "voice": "en-US-AndrewMultilingualNeural",
-      "hook_style": "curiosity_gap",
-      "topic_keywords": [
-        "pink divorce",
-        "carey hart",
-        "family drama",
-        "exclusive"
-      ],
-      "duration_sec": 93.0,
-      "quality_score": 100,
-      "script_preview": "In a shock that rattled the music world, Pink announced she is filing for divorce from her husband of 21 years, Carey Hart. If you thought their love story was forever, think again. This split could reshape the lives of their two children, and maybe even the future of their music collaborations. | Carey Hart, known for his fearless motocross career, has been a pillar of Pink s personal and profess",
-      "published_at": "2026-12-09T05:30:01Z",
-      "metrics": {
-        "views": 22,
-        "likes": 0,
-        "comments": 1,
-        "age_hours": 542.3,
-        "views_per_hour": 0.04,
-        "engagement_rate": 0.1364,
-        "avg_view_percentage": null,
-        "subscribers_gained": 0,
-        "checked_at": "2026-12-31T19:50:13+00:00"
-      },
-      "performance_tier": "UNDERPERFORMING",
-      "metadata_revisions": 1,
-      "last_optimized_at": "2026-12-10T03:00:31+00:00",
-      "engagement_comment_posted": true,
-      "thumbnail_updated": false,
-      "actions_taken": [
-        "2026-12-09T11:20:07+00:00: posted engagement comment",
-        "2026-12-10T03:00:31+00:00: optimized metadata -> Pink & Carey Hart End 21-Year Marriage: Inside the Split"
-      ]
-    },
     {
       "video_id": "pCykcEVPufg",
       "format": "short",
@@ -12410,6 +12353,51 @@
       "quality_score": 100,
       "script_preview": "What if your landlord turns your home into a nightmare and then drains your security deposit? | Brandi Glanville says the toilets and showers have been backed up for weeks, yet her landlord keeps ignoring the mess. | She s filing a lawsuit now, claiming harassment and that the landlord is siphoning her money like a drain.",
       "published_at": "2026-12-31T20:04:39+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "zz2tjvMbYvI",
+      "format": "short",
+      "title": "Kid Director Shocks Hollywood – 2026's Top 10 Genre Hits #Shorts",
+      "description": "Heat Vision’s 2026 Top 10 movies reveal a year of genre-shattering surprises—from a courtroom drama starring a law roach mastermind to a Disney+ vampire hunter and a teen director’s breakout hit. Dive into the list and see why Hollywood’s biggest names are being challenged by fresh voices. #2026Movies #Hollywood #FilmAnalysis #Shorts\n\nWatch next: https://www.youtube.com/watch?v=BelUkYlhSNY\n\nSource: http://www.hollywoodreporter.com/lists/heat-vision-top-10-movies-of-2026/",
+      "tags": [
+        "2026Movies",
+        "HeatVision",
+        "Hollywood",
+        "FilmAnalysis",
+        "Shorts",
+        "GenreMovies",
+        "TeenDirectors",
+        "VampireHunter"
+      ],
+      "source_headline": "Heat Vision’s Top 10 Movies of 2026 - The Hollywood Reporter",
+      "source_url": "http://www.hollywoodreporter.com/lists/heat-vision-top-10-movies-of-2026/",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "law roach",
+        "zendaya",
+        "courtroom",
+        "vampire hunter"
+      ],
+      "duration_sec": 33.69,
+      "quality_score": 100,
+      "script_preview": "What if the hottest 2026 films were made by kids, outsiders, and old-timers all at once? | Heat Vision just dropped its Top 10, and the lineup shatters expectations think a courtroom drama starring a Roach like mastermind, a Disney vampire hunter, and a Zendaya led indie thriller. | But the real shock? A film by a 14 year old director that tops the list, and a classic auteur's return that rewrites",
+      "published_at": "2026-12-31T21:13:28+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
