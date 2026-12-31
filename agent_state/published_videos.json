@@ -1,60 +1,8 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-30T21:02:53+00:00",
+  "last_updated_utc": "2026-12-31T00:24:07+00:00",
   "videos": [
-    {
-      "video_id": "YTQl8BSSfoU",
-      "format": "short",
-      "title": "Mike Love's Final Docs Expose a Hidden Battle #Shorts",
-      "description": "Discover the surprising truth behind Mike Love's death certificate—bladder cancer and a silent heart condition—and how it shaped his final years. Watch the full story and learn how these health struggles impacted the legendary musician. #MikeLove #DeathCertificate #HealthSecrets #MusicHistory\n\nWatch next: https://www.youtube.com/watch?v=lYWP6TSJgME\n\nSource: https://www.usatoday.com/story/entertainment/music/2026/12/07/mike-love-death-certificate-bladder-cancer/93011210007/\n\nWatch our trending story: https://www.youtube.com/watch?v=25_wd47L1Mc",
-      "tags": [
-        "BladderCancer",
-        "CelebrityHealth",
-        "DeathCertificate",
-        "HealthSecrets",
-        "HeartCondition",
-        "MikeLove",
-        "MusicHistory",
-        "MusicLegends",
-        "Shorts",
-        "TheBeachBoys"
-      ],
-      "source_headline": "Mike Love death certificate",
-      "source_url": "https://www.usatoday.com/story/entertainment/music/2026/12/07/mike-love-death-certificate-bladder-cancer/93011210007/",
-      "voice": "en-US-AndrewMultilingualNeural",
-      "hook_style": "curiosity_gap",
-      "topic_keywords": [
-        "mike love",
-        "death certificate",
-        "bladder cancer",
-        "cardiac arrest"
-      ],
-      "duration_sec": 32.0,
-      "quality_score": 100,
-      "script_preview": "Did you know the truth behind Mike Love s death certificate could change how we view aging? | The certificate reveals he battled bladder cancer and a silent heart condition for years, yet his public image remained that of a rock legend. | Despite the diagnosis, he kept touring until 2024, hiding the pain behind a smile. What secret did he keep from fans?",
-      "published_at": "2026-12-08T12:01:35Z",
-      "metrics": {
-        "views": 48,
-        "likes": 0,
-        "comments": 1,
-        "age_hours": 535.5,
-        "views_per_hour": 0.09,
-        "engagement_rate": 0.0625,
-        "avg_view_percentage": null,
-        "subscribers_gained": 0,
-        "checked_at": "2026-12-30T19:30:28+00:00"
-      },
-      "performance_tier": "UNDERPERFORMING",
-      "metadata_revisions": 1,
-      "last_optimized_at": "2026-12-08T18:23:48+00:00",
-      "engagement_comment_posted": true,
-      "thumbnail_updated": false,
-      "actions_taken": [
-        "2026-12-08T18:23:48+00:00: optimized metadata -> Mike Love's Final Docs Expose a Hidden Battle #Shorts",
-        "2026-12-08T18:23:49+00:00: posted engagement comment"
-      ]
-    },
     {
       "video_id": "GrRHuk-CRlw",
       "format": "short",
@@ -12414,6 +12362,53 @@
       "quality_score": 100,
       "script_preview": "Ever wondered why the Russo brothers added a secret track to 'Avengers: Doomsday'? | They say it's a 'thank-you' to fans, but the real reason might shock you. | Inside the commentary, the brothers hint at a hidden Easter egg that could change the MCU narrative. If you catch the subtle nod, you'll see a link to a lost scene.",
       "published_at": "2026-12-30T21:02:53+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "HjM_aLmElHQ",
+      "format": "short",
+      "title": "What Did Scott Swift Hand Travis Kelce? Shocking Christmas Reveal #Shorts",
+      "description": "In the latest episode of New Heights, Travis Kelce reveals a surprising Christmas gift from Taylor Swift’s dad, Scott Swift, and how he’s decorating his garage with vintage signs. Watch the full reveal and find out what makes this gift so special. #TravisKelce #TaylorSwift #ScottSwift #ChristmasGift #NewHeights\n\nWatch next: https://www.youtube.com/watch?v=BelUkYlhSNY\n\nSource: https://sports.yahoo.com/nfl/articles/taylor-swift-dad-won-christmas-120543405.html",
+      "tags": [
+        "shorts",
+        "Travis Kelce",
+        "Taylor Swift",
+        "Scott Swift",
+        "New Heights",
+        "Christmas Gift",
+        "NFL",
+        "Celebrity Gifts",
+        "Garage Decor"
+      ],
+      "source_headline": "Taylor Swift’s dad won Christmas, giving Travis Kelce the ‘best’ gift",
+      "source_url": "https://sports.yahoo.com/nfl/articles/taylor-swift-dad-won-christmas-120543405.html",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "travis kelce",
+        "taylor swift",
+        "scott swift",
+        "new heights",
+        "christmas gift"
+      ],
+      "duration_sec": 26.3,
+      "quality_score": 100,
+      "script_preview": "Did you know Taylor Swift s dad just gave Travis Kelce the ultimate Christmas gift? | On 'New Heights', Travis Kelce reveals he s decking his garage with vintage signs, and his father in law, Scott Swift, drops a surprise gift. | But what is the gift? Scott handed him a custom made... something that could change the game. Stay tuned.",
+      "published_at": "2026-12-31T00:24:07+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
