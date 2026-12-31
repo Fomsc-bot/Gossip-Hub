@@ -1,66 +1,8 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-31T19:50:28+00:00",
+  "last_updated_utc": "2026-12-31T20:04:39+00:00",
   "videos": [
-    {
-      "video_id": "GfqqgKYtYdA",
-      "format": "short",
-      "title": "Music Turns into Film’s Secret Script—DP Damián García Reveals #Shorts",
-      "description": "Ever wondered how a film’s soundtrack can rewrite the story? DP Damián García reveals how music became the hidden script in Tony Gilroy’s drama. Inside scoop on turning sound into narrative. #MusicInFilm #BehindTheScenes\n\nWatch our trending story: https://www.youtube.com/watch?v=25_wd47L1Mc",
-      "tags": [
-        "BehindTheScenes",
-        "CinematicMusic",
-        "CreativeProcess",
-        "DP",
-        "Damián García",
-        "FilmNews",
-        "FilmProduction",
-        "FilmScore",
-        "MovieMaking",
-        "MusicInFilm",
-        "ShortFilm",
-        "Shorts",
-        "Soundtrack",
-        "Storytelling",
-        "Tony Gilroy"
-      ],
-      "source_headline": "Behemoth!\" DP Damián García on Letting Music Become the Film’s “Second Script”",
-      "source_url": "https://www.motionpictures.org/2026/12/behemoth-dp-damian-garcia-on-letting-music-become-the-films-second-script/",
-      "voice": "en-US-AndrewMultilingualNeural",
-      "hook_style": "curiosity_gap",
-      "topic_keywords": [
-        "music",
-        "film score",
-        "tony gilroy",
-        "dp",
-        "second script"
-      ],
-      "duration_sec": 29.0,
-      "quality_score": 100,
-      "script_preview": "Ever wonder how a film's soundtrack can rewrite the story and become a silent director? | DP Damián García says music became Tony Gilroy's drama's second script, guiding every cut and framing each beat. | He explains how the score nudged actors, set the pace, and even altered plot beats, turning silence into dialogue.",
-      "published_at": "2026-12-09T04:03:51Z",
-      "metrics": {
-        "views": 32,
-        "likes": 0,
-        "comments": 1,
-        "age_hours": 543.8,
-        "views_per_hour": 0.06,
-        "engagement_rate": 0.0938,
-        "avg_view_percentage": null,
-        "subscribers_gained": 0,
-        "checked_at": "2026-12-31T19:50:13+00:00"
-      },
-      "performance_tier": "UNDERPERFORMING",
-      "metadata_revisions": 1,
-      "last_optimized_at": "2026-12-09T11:20:09+00:00",
-      "engagement_comment_posted": true,
-      "thumbnail_updated": false,
-      "actions_taken": [
-        "2026-12-09T11:20:09+00:00: optimized metadata -> Music Turns into Film’s Secret Script—DP Damián García Reveals #Shorts",
-        "2026-12-09T11:20:10+00:00: posted engagement comment"
-      ]
-    },
     {
       "video_id": "EJ3FQcJefrs",
       "format": "long",
@@ -12437,6 +12379,52 @@
       "actions_taken": [
         "2026-12-31T19:50:14+00:00: posted engagement comment"
       ]
+    },
+    {
+      "video_id": "JqMVNttEi0w",
+      "format": "short",
+      "title": "Landlord Drain: Brandi Glanville's Lawsuit Exposed #Shorts",
+      "description": "Brandi Glanville takes on her landlord in a shocking lawsuit over backed-up toilets, ignored repairs, and a drained security deposit. Watch how the drama unfolds and what it means for tenants everywhere. #BrandiGlanville #LandlordHarassment #LegalDrama #RealEstate #TMZ\n\nWatch next: https://www.youtube.com/watch?v=BelUkYlhSNY\n\nSource: https://www.tmz.com/2026/12/30/brandi-glanville-sues-landlord-claiming-tenant-harassment/",
+      "tags": [
+        "shorts",
+        "brandi glanville",
+        "landlord harassment",
+        "lawsuit",
+        "real estate drama",
+        "legal drama",
+        "TMZ",
+        "tenant rights",
+        "deposit dispute"
+      ],
+      "source_headline": "Brandi Glanville Files Lawsuit Against Landlord Claiming Tenant Harassment - TMZ",
+      "source_url": "https://www.tmz.com/2026/12/30/brandi-glanville-sues-landlord-claiming-tenant-harassment/",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "law",
+        "courtroom",
+        "filmproduction",
+        "disney+"
+      ],
+      "duration_sec": 25.89,
+      "quality_score": 100,
+      "script_preview": "What if your landlord turns your home into a nightmare and then drains your security deposit? | Brandi Glanville says the toilets and showers have been backed up for weeks, yet her landlord keeps ignoring the mess. | She s filing a lawsuit now, claiming harassment and that the landlord is siphoning her money like a drain.",
+      "published_at": "2026-12-31T20:04:39+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
     }
   ]
 }
