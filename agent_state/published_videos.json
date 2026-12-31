@@ -1,57 +1,8 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-31T15:02:27+00:00",
+  "last_updated_utc": "2026-12-31T19:39:42+00:00",
   "videos": [
-    {
-      "video_id": "oSz4Jf37ALI",
-      "format": "short",
-      "title": "Seven-Figure Netflix Deal? Sofia Franklyn's 'Daddy Issues' Shocks Hollywood #Shorts",
-      "description": "Netflix just made a seven-figure deal for Sofia Franklyn's provocative manuscript 'Daddy Issues'—the first film purchase of its kind. Find out what this means for the future of controversial stories on streaming. #Netflix #SofiaFranklyn #DaddyIssues #SevenFigureDeal #FilmIndustry\n\nWatch next: https://www.youtube.com/watch?v=25_wd47L1Mc\n\nSource: https://deadline.com/2026/12/sofia-franklyn-daddy-issues-netflix-de-luca-abdy-1237241778/\n\n#shorts #buzz #mustwatch #viralpost #update",
-      "tags": [
-        "ControversialStories",
-        "DaddyIssues",
-        "Exclusive",
-        "FilmIndustry",
-        "Netflix",
-        "SevenFigureDeal",
-        "SofiaFranklyn",
-        "Streaming",
-        "shorts"
-      ],
-      "source_headline": "Sofia Franklyn's 'Daddy Issues' Nabbed By Netflix For Film (Exclusive)",
-      "source_url": "https://deadline.com/2026/12/sofia-franklyn-daddy-issues-netflix-de-luca-abdy-1237241778/",
-      "voice": "en-US-AndrewMultilingualNeural",
-      "hook_style": "curiosity_gap",
-      "topic_keywords": [
-        "netflix",
-        "sofia franklyn",
-        "seven-figure",
-        "daddy issues",
-        "exclusive"
-      ],
-      "duration_sec": 33.0,
-      "quality_score": 100,
-      "script_preview": "What if your next Netflix blockbuster starts with a seven-figure deal and a scandalous title? | Sofia Franklyn's provocative manuscript 'Daddy Issues' just got snapped up by Michael De Luca and Pam Abdy for Netflix. | The deal is rumored to be a seven-figure sum, the first of its kind Netflix has ever paid for a film.",
-      "published_at": "2026-12-09T01:10:23Z",
-      "metrics": {
-        "views": 113,
-        "likes": 0,
-        "comments": 0,
-        "age_hours": 533.1,
-        "views_per_hour": 0.21,
-        "engagement_rate": 0.0,
-        "avg_view_percentage": null,
-        "subscribers_gained": 0,
-        "checked_at": "2026-12-31T06:19:03+00:00"
-      },
-      "performance_tier": "STEADY",
-      "metadata_revisions": 0,
-      "last_optimized_at": "",
-      "engagement_comment_posted": false,
-      "thumbnail_updated": false,
-      "actions_taken": []
-    },
     {
       "video_id": "GfqqgKYtYdA",
       "format": "short",
@@ -12404,6 +12355,51 @@
       "quality_score": 0,
       "script_preview": "",
       "published_at": "2026-12-31T15:02:27+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "lQERD_SMLI4",
+      "format": "long",
+      "title": "Ronda Rousey’s Shocking Baby News: First Son Revealed!",
+      "description": "Former UFC champ Ronda Rousey announces she's expecting her third child, and the twist: it's her first son! Watch the full story and find out what this means for her career and family. #RondaRousey #UFC #Pregnancy\n\nWatch next: https://www.youtube.com/watch?v=BelUkYlhSNY\n\nSource: https://www.usatoday.com/story/sports/ufc/2026/12/30/ronda-rousey-pregnant-third-child-travis-browne/93421538007/",
+      "tags": [
+        "Ronda Rousey",
+        "UFC champion",
+        "pregnancy news",
+        "baby announcement",
+        "Travis Browne",
+        "sports celebrity",
+        "first son",
+        "celebrity baby"
+      ],
+      "source_headline": "Ronda Rousey announces baby No. 3, reveals she's expecting her first son - USA Today",
+      "source_url": "https://www.usatoday.com/story/sports/ufc/2026/12/30/ronda-rousey-pregnant-third-child-travis-browne/93421538007/",
+      "voice": "en-US-BrianNeural",
+      "hook_style": "shock_reveal",
+      "topic_keywords": [
+        "ronda rousey",
+        "ufc champion",
+        "pregnancy",
+        "first son"
+      ],
+      "duration_sec": 0.0,
+      "quality_score": 100,
+      "script_preview": "Ronda Rousey, the former UFC champion turned media star, just dropped a bombshell that has everyone talking. She s not just adding another child to her family she s announcing her first son, and the timing is right as she s wrapping up her fight career. This is why you need to know now. | Ronda s journey has always been about breaking barriers. From her early days in mixed martial arts to becoming",
+      "published_at": "2026-12-31T19:39:42+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
