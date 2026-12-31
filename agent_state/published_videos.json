@@ -1,61 +1,8 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-31T08:10:36+00:00",
+  "last_updated_utc": "2026-12-31T09:47:09+00:00",
   "videos": [
-    {
-      "video_id": "CsJNhBzDTtU",
-      "format": "long",
-      "title": "Banksy Turns London Cameras Into Michael Caine’s Eyes—A Stunning Tribute",
-      "description": "Banksy reimagines London’s security cameras as Michael Caine’s eyes, turning everyday surveillance into a moving tribute. Watch the stunned reaction from locals, critics, and fans, and join the debate on this bold street‑art statement. Inspired by the late actor’s iconic roles, the piece invites us to see the city through a new lens. Read the full story: https://apnews.com/article/banksy-michael-caine-eyes-camera-london-graffiti-b10d647a5e13cd6329c04faddbd3018e\n\nLike, comment, and subscribe for more art stories. #Banksy #MichaelCaine #StreetArt #London #Graffiti\n\nWatch our trending story: https://www.youtube.com/watch?v=25_wd47L1Mc",
-      "tags": [
-        "AP News",
-        "Art Tribute",
-        "Banksy",
-        "Cultural Tribute",
-        "Graffiti",
-        "London",
-        "Michael Caine",
-        "Security Cameras",
-        "Street Art",
-        "Urban Art",
-        "Viral Reaction"
-      ],
-      "source_headline": "Banksy sees the eyes of Michael Caine in security cameras in tribute to late British actor - AP News",
-      "source_url": "https://apnews.com/article/banksy-michael-caine-eyes-camera-london-graffiti-b10d647a5e13cd6329c04faddbd3018e",
-      "voice": "en-US-AndrewMultilingualNeural",
-      "hook_style": "curiosity_gap",
-      "topic_keywords": [
-        "banksy",
-        "michael caine",
-        "graffiti",
-        "tribute"
-      ],
-      "duration_sec": 104.0,
-      "quality_score": 100,
-      "script_preview": "Imagine a world where the eyes of a legendary actor watch over you now that world is real. Banksy has turned two London security cameras into the unmistakable smirk of the late Michael Caine, turning public surveillance into a living tribute. | Michael Caine, a British icon known for his roles in films like 'The Dark Knight' and 'The Italian Job,' recently passed away. His legacy of wit and charm ",
-      "published_at": "2026-12-08T23:18:47Z",
-      "metrics": {
-        "views": 15,
-        "likes": 0,
-        "comments": 0,
-        "age_hours": 535.0,
-        "views_per_hour": 0.03,
-        "engagement_rate": 0.0,
-        "avg_view_percentage": null,
-        "subscribers_gained": 0,
-        "checked_at": "2026-12-31T06:19:03+00:00"
-      },
-      "performance_tier": "UNDERPERFORMING",
-      "metadata_revisions": 1,
-      "last_optimized_at": "2026-12-10T03:00:33+00:00",
-      "engagement_comment_posted": false,
-      "thumbnail_updated": true,
-      "actions_taken": [
-        "2026-12-09T11:20:18+00:00: updated custom thumbnail",
-        "2026-12-10T03:00:33+00:00: optimized metadata -> Banksy Turns London Cameras Into Michael Caine’s Eyes—A Stunning Tribute"
-      ]
-    },
     {
       "video_id": "TAa6JJbRp_s",
       "format": "short",
@@ -12441,6 +12388,42 @@
       "quality_score": 100,
       "script_preview": "Kylie Jenner and Timothée Chalamet just hit the Aspen slopes with their kid this is insane! | They were shredding down the most epic runs, turning heads and leaving the crowd cheering. | But the real shock? A surprise cameo from a mystery figure that could change their next big project.",
       "published_at": "2026-12-31T08:10:36+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "0YSGQs6DWFU",
+      "format": "short",
+      "title": "Why Rachael Ray's Teary Family Video Shocked the Internet #Shorts #Shorts",
+      "description": "Rachael Ray’s heartfelt video about family and life inspired fans, following worries over her health. The clip shows her gratitude and the support she receives\n\nRachael Ray Shares Teary Video About Family, Fans Respond\n\nRachael Ray’s heartfelt video about family and life inspired fans, following worries over her health. The clip shows her gratitude and the support she receives\n\nRead the full story: https://gossiphubofficial.blogspot.com/2026/12/rachael-ray-shares-teary-video-about.html\n\n#GossipHub #EntertainmentNews #CelebrityNews #RachaelRay #HealthUpdate #Cooking",
+      "tags": [
+        "shorts",
+        "gossiphub",
+        "entertainment",
+        "celebrity"
+      ],
+      "source_headline": "Why Rachael Ray's Teary Family Video Shocked the Internet #Shorts",
+      "source_url": "",
+      "voice": "",
+      "hook_style": "",
+      "topic_keywords": [],
+      "duration_sec": 0.0,
+      "quality_score": 0,
+      "script_preview": "",
+      "published_at": "2026-12-31T09:47:09+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
