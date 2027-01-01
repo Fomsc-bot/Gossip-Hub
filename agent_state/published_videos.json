@@ -1,57 +1,8 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2027-01-01T08:40:12+00:00",
+  "last_updated_utc": "2027-01-01T09:44:40+00:00",
   "videos": [
-    {
-      "video_id": "40gdtmis7Sg",
-      "format": "long",
-      "title": "Jordan Peele’s Secret Summer 2027 Film: Universal’s Big Bet?",
-      "description": "Jordan Peele teams up with Universal for a mysterious summer 2027 film that could reshape horror and comedy. Stay tuned for all the behind‑the‑scenes details and insider rumors. #JordanPeele #Universal #Summer2027 #FilmNews\n\nWatch next: https://www.youtube.com/watch?v=25_wd47L1Mc\n\nSource: http://deadline.com/2026/12/jordan-peele-next-movie-universal-2-1237243834/",
-      "tags": [
-        "2027 Film",
-        "Blockbuster",
-        "Film Rumors",
-        "Hollywood Insider",
-        "Horror Comedy",
-        "Jordan Peele",
-        "Movie News",
-        "Universal Studios"
-      ],
-      "source_headline": "Jordan Peele’s Next Film A Go At Universal; Eyeing Summer 2027 Shoot - Deadline",
-      "source_url": "http://deadline.com/2026/12/jordan-peele-next-movie-universal-2-1237243834/",
-      "voice": "en-US-AndrewMultilingualNeural",
-      "hook_style": "curiosity_gap",
-      "topic_keywords": [
-        "jordan peele",
-        "universal",
-        "summer 2027",
-        "horror comedy"
-      ],
-      "duration_sec": 110.0,
-      "quality_score": 100,
-      "script_preview": "Picture a Hollywood blockbuster that could redefine horror and comedy in one shot Jordan Peele is back, and Universal wants to make it happen. Why does this matter now? Because the next big film could hit screens in 2027, and fans are already buzzing with speculation. | Peele, known for turning social commentary into chilling narratives, delivered 'Get Out' and 'Us' as both critical and box office",
-      "published_at": "2026-12-10T02:40:41Z",
-      "metrics": {
-        "views": 7,
-        "likes": 0,
-        "comments": 1,
-        "age_hours": 532.2,
-        "views_per_hour": 0.01,
-        "engagement_rate": 0.4286,
-        "avg_view_percentage": null,
-        "subscribers_gained": 0,
-        "checked_at": "2027-01-01T06:52:31+00:00"
-      },
-      "performance_tier": "UNDERPERFORMING",
-      "metadata_revisions": 0,
-      "last_optimized_at": "",
-      "engagement_comment_posted": true,
-      "thumbnail_updated": false,
-      "actions_taken": [
-        "2026-12-10T03:00:21+00:00: posted engagement comment"
-      ]
-    },
     {
       "video_id": "rZdafzgajj0",
       "format": "long",
@@ -12421,6 +12372,61 @@
       "quality_score": 100,
       "script_preview": "Bam Margera just dropped a photo from rehab that looks like a winged buddy, and it could change everything. | After a DUI arrest that sent shockwaves, the stunt legend is now in a rehab facility, posting a glimpse of hope. | The photo shows a close friend and a pair of angel wings could this symbolize a fresh start or just a stunt?",
       "published_at": "2027-01-01T08:40:12+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "EwhPuYDKAOc",
+      "format": "long",
+      "title": "Pedro Pascal Fires Back, Christie Brinkley & More Celeb News",
+      "description": "Pedro Pascal unleashes a savage clapback on Instagram, Christie Brinkley opens up about dating struggles, and a major NYC bar faces severe backlash.\n\n💬 JOIN THE DEBATE: Who do you think was in the wrong: the troll who attacked Pedro Pascal's movie, or Pascal's brutal reply? Let us know below!\n🔔 Subscribe to Gossip Hub for daily deep-dive celebrity & entertainment breakdowns!\n\n⏱️ CHAPTERS:\n00:00 Pedro Pascal Savage Reply\n00:32 Pedro Pascal Instagram Drama\n01:05 The Truth Behind Behemoth\n01:40 Internet Reacts To Pascal\n02:18 Christie Brinkley Dating Struggle\n02:49 Inside Brinkley's Love Life\n03:21 Public Reaction To Brinkley\n03:53 Lana Del Rey 2027 Albums\n04:23 The Big Musical Roadmap\n04:56 Swifties And Fanbases React\n05:26 NYC Bar Harry Potter Apology\n05:57 Inside The Bar Controversy\n06:30 The Wrap Up And Verdict\n\n📰 STORIES COVERED:\n1. Pedro Pascal Fires Back After Someone Calls His New Movie an ‘Absolute BOMB’\n2. Christie Brinkley, 72, Reveals Her Biggest Dating “Problem” After 4 Marriages - InStyle\n3. Lana Del Rey confirms release date and titles for two albums in 2027\n4. NYC Gay Bar Profusely Apologizes for Playing HBO’s ‘Harry Potter’ During Happy Hour - The Hollywood Reporter\n\n#CelebrityNews #EntertainmentNews #GossipHub #HollywoodNews #PopCulture",
+      "tags": [
+        "Pedro Pascal",
+        "Christie Brinkley",
+        "Lana Del Rey",
+        "Harry Potter bar",
+        "celebrity news",
+        "entertainment news",
+        "gossip hub",
+        "celebrity drama",
+        "Pedro Pascal movie",
+        "Behemoth film",
+        "Christie Brinkley dating",
+        "Lana Del Rey 2027",
+        "NYC bar controversy",
+        "pop culture breakdown",
+        "celebrity updates"
+      ],
+      "source_headline": "Pedro Pascal Fires Back After Someone Calls His New Movie an ‘Absolute BOMB’",
+      "source_url": "https://www.yahoo.com/entertainment/movies/articles/pedro-pascal-fires-back-someone-213002136.html",
+      "voice": "en-US-BrianNeural",
+      "hook_style": "shock_reveal",
+      "topic_keywords": [
+        "pedro pascal",
+        "christie brinkley",
+        "lana del rey",
+        "harry potter",
+        "behemoth",
+        "celebrity news",
+        "entertainment"
+      ],
+      "duration_sec": 419.34,
+      "quality_score": 80,
+      "script_preview": "An internet troll thought they could easily trash Pedro Pascal on Christmas Eve, but they picked the absolute wrong person to mess with. Today, we are breaking down Pedro Pascal's savage Instagram clapback that left fans stunned. But that is just the beginning. We will also look at Christie Brinkley's surprising dating confession, Lana Del Rey's massive upcoming release schedule, and why an iconic",
+      "published_at": "2027-01-01T09:44:40+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
