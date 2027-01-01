@@ -1,65 +1,8 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2027-01-01T20:14:31+00:00",
+  "last_updated_utc": "2027-01-01T21:36:37+00:00",
   "videos": [
-    {
-      "video_id": "ntlhm46utSo",
-      "format": "long",
-      "title": "Best Medicine Season 1 Finale: Birthday Bash Turns into Murder Mystery",
-      "description": "Dive into the final episode of Best Medicine, where a celebratory birthday turns into a chilling murder mystery. Uncover the shocking family secrets, the truth behind the confession, and the identity of the culprit. Will the family survive this twist? Watch and decide who you trust. #BestMedicine #MurderMystery #FamilyDrama\n\nWatch our trending story: https://www.youtube.com/watch?v=25_wd47L1Mc",
-      "tags": [
-        "Best Medicine",
-        "Best Medicine Season 1",
-        "Best Medicine episode 10",
-        "Best Medicine finale",
-        "Best Medicine recap",
-        "TV drama",
-        "TV show analysis",
-        "TV show finale",
-        "TV show recap",
-        "TV show spoilers",
-        "birthday party",
-        "confession",
-        "family drama",
-        "family secrets",
-        "murder mystery"
-      ],
-      "source_headline": "Best Medicine's Martin And Robert Share Heartbreaking Confessions In Fall Finale — Read Recap - TVLine",
-      "source_url": "https://www.tvline.com/2340272/best-medicine-season-1-episode-10-recap-robert-returns-martin-clunes-welkome-back/",
-      "voice": "en-US-AndrewMultilingualNeural",
-      "hook_style": "curiosity_gap",
-      "topic_keywords": [
-        "best medicine",
-        "murder mystery",
-        "birthday party",
-        "family drama"
-      ],
-      "duration_sec": 104.0,
-      "quality_score": 100,
-      "script_preview": "When the Best family gathered for a seemingly innocent birthday celebration, the air turned electric. Suddenly, a murder mystery erupted, turning the party into a battlefield of secrets. If you thought family drama was predictable, think again this finale rewrites everything you know about the Bests. | The party's glittering façade crumbled as clues surfaced: a hidden diary, a cryptic message, and",
-      "published_at": "2026-12-10T09:23:43Z",
-      "metrics": {
-        "views": 14,
-        "likes": 0,
-        "comments": 0,
-        "age_hours": 538.5,
-        "views_per_hour": 0.03,
-        "engagement_rate": 0.0,
-        "avg_view_percentage": null,
-        "subscribers_gained": 0,
-        "checked_at": "2027-01-01T19:51:25+00:00"
-      },
-      "performance_tier": "UNDERPERFORMING",
-      "metadata_revisions": 1,
-      "last_optimized_at": "2026-12-10T22:41:15+00:00",
-      "engagement_comment_posted": false,
-      "thumbnail_updated": true,
-      "actions_taken": [
-        "2026-12-10T22:41:15+00:00: optimized metadata -> Best Medicine Season 1 Finale: Birthday Bash Turns into Murder Mystery",
-        "2026-12-10T22:41:18+00:00: updated custom thumbnail"
-      ]
-    },
     {
       "video_id": "kfml6FHW9Cc",
       "format": "short",
@@ -12432,6 +12375,53 @@
       "quality_score": 100,
       "script_preview": "Imagine a NYC gay bar turning into a Harry Potter drama here s why. | The bar played HBO's new series, but the backlash was instant death threats poured in. | J.K. Rowling's controversial stance has made her a pariah in LGBTQ circles, fueling the storm.",
       "published_at": "2027-01-01T20:14:31+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "siIoAYgKUlU",
+      "format": "short",
+      "title": "Prince William's $27.7M Salary Shocker! #Shorts",
+      "description": "Find out how Prince William's $27.7M salary compares to last year and what it covers for the Duke, Kate, and their children. #RoyalNews #PrinceWilliam #UKRoyalFamily #KateMiddleton #RoyalExpenses\n\nWatch next: https://www.youtube.com/watch?v=BelUkYlhSNY\n\nSource: https://www.newsnationnow.com/entertainment-news/prince-william-duchy-of-cornwall-salary/",
+      "tags": [
+        "shorts",
+        "Prince William",
+        "Royal Salary",
+        "Kate Middleton",
+        "Royal Family",
+        "UK News",
+        "Royal Expenses",
+        "Monarchy",
+        "Royal Income"
+      ],
+      "source_headline": "Prince William $27.7M annual salary revealed, dips from last year - NewsNation",
+      "source_url": "https://www.newsnationnow.com/entertainment-news/prince-william-duchy-of-cornwall-salary/",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "shock_reveal",
+      "topic_keywords": [
+        "prince william",
+        "royal salary",
+        "kate middleton",
+        "royal expenses",
+        "uk royal family"
+      ],
+      "duration_sec": 29.54,
+      "quality_score": 100,
+      "script_preview": "Prince William s $27.7M salary just dropped here s why it matters. | The figure includes all public, private, and charitable costs for the Duke, his wife Kate, and their three children. It also covers the costs of their private estates. | The dip came from a 5% cut in public funding, leaving the royal household to cover more privately.",
+      "published_at": "2027-01-01T21:36:37+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
