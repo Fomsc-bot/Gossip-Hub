@@ -1,56 +1,8 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2027-01-01T00:03:52+00:00",
+  "last_updated_utc": "2027-01-01T01:58:38+00:00",
   "videos": [
-    {
-      "video_id": "PBGrS6xsXUo",
-      "format": "short",
-      "title": "LiAngelo Ball's Texts to Pregnant Wife Shocked the World #Shorts",
-      "description": "LiAngelo Ball's alleged abusive texts to his pregnant wife Rashida Nicole ignite a scandal. Watch the shocking reveal and decide if he's truly guilty. #LiAngeloBall #RashidaNicole #AbusiveTexts #DivorceDrama\n\nWatch next: https://www.youtube.com/watch?v=25_wd47L1Mc\n\nSource: https://www.tmz.com/2026/12/08/liangelo-ball-baby-mama-rashida-reveals-his-alleged-disparaging-texts/\n\n#shorts #buzz #mustwatch #viralpost #update",
-      "tags": [
-        "LiAngelo Ball",
-        "NBA",
-        "Rashida Nicole",
-        "TMZ",
-        "abusive texts",
-        "celebrity scandal",
-        "divorce",
-        "family drama",
-        "shorts"
-      ],
-      "source_headline": "LiAngelo Ball's Baby Mama Rashida Reveals His Alleged 'Disparaging' Texts, Claims LaVar Slammed Her - TMZ",
-      "source_url": "https://www.tmz.com/2026/12/08/liangelo-ball-baby-mama-rashida-reveals-his-alleged-disparaging-texts/",
-      "voice": "en-US-AndrewMultilingualNeural",
-      "hook_style": "shock_reveal",
-      "topic_keywords": [
-        "liangelo ball",
-        "rashida nicole",
-        "divorce",
-        "abusive texts"
-      ],
-      "duration_sec": 28.0,
-      "quality_score": 100,
-      "script_preview": "He texted her a message that would change her life forever. | Rashida Nicole says the texts were cruel, emotional, and downright abusive. | She claims LiAngelo filed for divorce while she was pregnant, sparking a brutal backlash.",
-      "published_at": "2026-12-09T13:04:50Z",
-      "metrics": {
-        "views": 972,
-        "likes": 8,
-        "comments": 0,
-        "age_hours": 534.8,
-        "views_per_hour": 1.82,
-        "engagement_rate": 0.0082,
-        "avg_view_percentage": 42.35,
-        "subscribers_gained": 0,
-        "checked_at": "2026-12-31T19:50:13+00:00"
-      },
-      "performance_tier": "VIRAL_BREAKOUT",
-      "metadata_revisions": 0,
-      "last_optimized_at": "",
-      "engagement_comment_posted": false,
-      "thumbnail_updated": false,
-      "actions_taken": []
-    },
     {
       "video_id": "S5hT3IZHex8",
       "format": "short",
@@ -12379,6 +12331,51 @@
       "quality_score": 100,
       "script_preview": "A movie so brutal, theater doors opened like a horror movie itself. | Robert Eggers' latest horror, 'Werwulf', was denied certification after viewers allegedly fled the theater after a series of grisly scenes that left audiences gasping. | The film features a blood-soaked ritual that supposedly triggered a chain reaction of panic, with reviews calling it the most disturbing movie of the year.",
       "published_at": "2027-01-01T00:03:52+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "wdrNP8oFIzM",
+      "format": "long",
+      "title": "Jax Taylor Finally Free? Judge's Surprising Verdict on Brittany Cartwright",
+      "description": "Jax Taylor's divorce just hit a headline: the judge officially declared him and Brittany Cartwright single. Watch the full story to see how this legal twist could reshape his reality TV career and what it means for fans. #JaxTaylor #DivorceDrama #RealityTV\n\nWatch next: https://www.youtube.com/watch?v=BelUkYlhSNY\n\nSource: https://www.tmz.com/2026/12/30/jax-taylor-brittany-cartwright-legally-single/",
+      "tags": [
+        "JaxTaylor",
+        "BrittanyCartwright",
+        "RealityTV",
+        "Divorce",
+        "CourtroomDrama",
+        "CelebrityNews",
+        "TMZ",
+        "LegalRuling"
+      ],
+      "source_headline": "Jax Taylor and Brittany Cartwright Are Officially Single - TMZ",
+      "source_url": "https://www.tmz.com/2026/12/30/jax-taylor-brittany-cartwright-legally-single/",
+      "voice": "en-US-BrianNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "law",
+        "courtroom",
+        "divorce",
+        "celebrity"
+      ],
+      "duration_sec": 0.0,
+      "quality_score": 100,
+      "script_preview": "Jax Taylor's wedding ring just hit the floor, and the world is buzzing because the judge has officially declared him and Brittany Cartwright single. That means no more 'Couple Goals' on the show, no more drama for fans, and a fresh chapter for the reality star. Stay tuned. | The judge, who had been quietly mediating their 12-month split, surprised everyone with the final decree. It wasn't a simple",
+      "published_at": "2027-01-01T01:58:38+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
