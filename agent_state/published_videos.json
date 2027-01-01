@@ -1,57 +1,8 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2027-01-01T21:36:37+00:00",
+  "last_updated_utc": "2027-01-01T22:41:27+00:00",
   "videos": [
-    {
-      "video_id": "kfml6FHW9Cc",
-      "format": "short",
-      "title": "Secret Note Shock: Michael Douglas & Kathleen Turner Drama #Shorts",
-      "description": "Michael Douglas confesses a secret romance with Kathleen Turner, and a mysterious note turns up at his door! Watch the shocking reveal and find out what the note could mean for Hollywood. #MichaelDouglas #KathleenTurner #HollywoodScandal #Shorts\n\nWatch next: https://www.youtube.com/watch?v=25_wd47L1Mc\n\nSource: https://www.nine.com.au/entertainment/celebrity/michael-douglas-kathleen-turner-affair-secret-note-20261210-p61lfs.html\n\n#shorts #news #media #currentevents #popculture",
-      "tags": [
-        "Celebrity gossip",
-        "Hollywood drama",
-        "Hollywood scandal",
-        "Kathleen Turner",
-        "Michael Douglas",
-        "Romancing the Stone",
-        "Shorts",
-        "secret affair"
-      ],
-      "source_headline": "Michael Douglas affair: Kathleen Turner’s note to actor after he revealed their secret romance",
-      "source_url": "https://www.nine.com.au/entertainment/celebrity/michael-douglas-kathleen-turner-affair-secret-note-20261210-p61lfs.html",
-      "voice": "en-US-AndrewMultilingualNeural",
-      "hook_style": "shock_reveal",
-      "topic_keywords": [
-        "michael douglas",
-        "kathleen turner",
-        "secret affair",
-        "hollywood scandal"
-      ],
-      "duration_sec": 32.0,
-      "quality_score": 100,
-      "script_preview": "Michael Douglas just handed a note to his ex co star what does it say? | When the note appeared at his door after he publicly admitted a secret romance, fans went wild. | Inside, a cryptic message hints at a long hidden truth that could change Hollywood history.",
-      "published_at": "2026-12-10T15:36:02Z",
-      "metrics": {
-        "views": 387,
-        "likes": 0,
-        "comments": 1,
-        "age_hours": 532.3,
-        "views_per_hour": 0.73,
-        "engagement_rate": 0.0078,
-        "avg_view_percentage": null,
-        "subscribers_gained": 0,
-        "checked_at": "2027-01-01T19:51:25+00:00"
-      },
-      "performance_tier": "VIRAL_BREAKOUT",
-      "metadata_revisions": 0,
-      "last_optimized_at": "",
-      "engagement_comment_posted": true,
-      "thumbnail_updated": false,
-      "actions_taken": [
-        "2026-12-10T22:41:13+00:00: posted engagement comment"
-      ]
-    },
     {
       "video_id": "vueaPuNrhIo",
       "format": "short",
@@ -12422,6 +12373,61 @@
       "quality_score": 100,
       "script_preview": "Prince William s $27.7M salary just dropped here s why it matters. | The figure includes all public, private, and charitable costs for the Duke, his wife Kate, and their three children. It also covers the costs of their private estates. | The dip came from a 5% cut in public funding, leaving the royal household to cover more privately.",
       "published_at": "2027-01-01T21:36:37+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "5IjJLI5M4zY",
+      "format": "long",
+      "title": "Katie Price, North West & More Big Entertainment News",
+      "description": "Get the latest deep-dive entertainment news, from Katie Price's emotional family revelations to North West's shocking Aspen style transformation and more.\n\n💬 JOIN THE DEBATE: Which of these updates shocked you the most? Drop your thoughts below and subscribe for daily entertainment deep-dives!\n🔔 Subscribe to Gossip Hub for daily deep-dive celebrity & entertainment breakdowns!\n\n⏱️ CHAPTERS:\n00:00 The Shocking Headlines You Missed\n00:30 Remembering Los Lobos Co-Founder\n01:00 The Legacy of Los Lobos\n01:33 Music World Mourns Los Lobos\n02:05 Katie Prices Emotional Revelation\n02:36 Inside Katie Prices Family Bond\n03:08 Public Reaction to Katie Price\n03:36 Bold and the Beautiful 2027 Preview\n04:09 Scott Clifton Exit Details\n04:41 Daytime Fans React to Spoilers\n05:07 North West Goes Goth in Aspen\n05:36 Kim and Kanyes Style Icon\n06:06 The Ultimate Entertainment Roundup\n\n📰 STORIES COVERED:\n1. Louie Pérez, co-founder of La Bamba hit makers Los Lobos, dies aged 73\n2. Katie Price reveals her mum's final plea as she says she keeps her breathing tube in her bedroom to feel close to her\n3. ‘B&B’ 2027 Preview: Scott Clifton’s Exit, Liam’s Fate & 40th Anniversary Returns - TV Insider\n4. North West goes goth with dramatic white makeup and blue hair in Aspen - Page Six\n\n#CelebrityNews #EntertainmentNews #GossipHub #HollywoodNews #PopCulture",
+      "tags": [
+        "entertainment news",
+        "celebrity updates",
+        "katie price",
+        "north west",
+        "los lobos",
+        "the bold and the beautiful",
+        "celebrity gossip",
+        "gossip hub",
+        "entertainment updates",
+        "kim kardashian",
+        "scott clifton",
+        "louie perez",
+        "celebrity news 2026",
+        "hollywood news",
+        "pop culture"
+      ],
+      "source_headline": "Louie Pérez, co-founder of La Bamba hit makers Los Lobos, dies aged 73",
+      "source_url": "https://www.theguardian.com/music/2027/jan/01/louie-perez-la-bamba-los-lobos-dies",
+      "voice": "en-US-BrianNeural",
+      "hook_style": "shock_reveal",
+      "topic_keywords": [
+        "entertainment",
+        "celebrity news",
+        "katie price",
+        "north west",
+        "los lobos",
+        "the bold and the beautiful",
+        "hollywood"
+      ],
+      "duration_sec": 392.92,
+      "quality_score": 80,
+      "script_preview": "Imagine keeping a loved one's medical breathing tube in your bedroom just to feel close to them. That is the haunting reality Katie Price revealed this week regarding her late mother Amy. But that is just the tip of the iceberg in entertainment today. From a legendary chart-topping band losing their co-founder, to massive soap opera shakeups, and North West going full goth in Aspen, the news cycle",
+      "published_at": "2027-01-01T22:41:27+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
