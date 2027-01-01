@@ -1,50 +1,8 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2027-01-01T06:52:42+00:00",
+  "last_updated_utc": "2027-01-01T08:40:12+00:00",
   "videos": [
-    {
-      "video_id": "3wAxN1mS4so",
-      "format": "short",
-      "title": "Frank Miller's Sudden Death: What Happens Next? #Shorts #Shorts",
-      "description": "Frank Miller, famed comic book writer and artist, dies at 69. NBC News reports family confirms his death, marking the loss of a genre‑shaping creator.\n\nFrank Miller, Iconic Comic Creator, Passes Away at 69\n\nFrank Miller, famed comic book writer and artist, dies at 69. NBC News reports family confirms his death, marking the loss of a genre‑shaping creator.\n\nRead the full story: https://gossiphubofficial.blogspot.com/2026/12/frank-miller-iconic-comic-creator.html\n\n#GossipHub #EntertainmentNews #FrankMiller #ComicBooks #IndustryImpact #Legacy\n\n#RIP #Tribute #shorts #buzz #mustwatch #viralpost #update",
-      "tags": [
-        "celebrity",
-        "entertainment",
-        "news",
-        "shorts",
-        "viral",
-        "ytshorts"
-      ],
-      "source_headline": "Frank Miller's Sudden Death: What Happens Next? #Shorts",
-      "source_url": "",
-      "voice": "",
-      "hook_style": "",
-      "topic_keywords": [],
-      "duration_sec": 40.0,
-      "quality_score": 0,
-      "script_preview": "",
-      "published_at": "2026-12-09T22:00:44Z",
-      "metrics": {
-        "views": 0,
-        "likes": 0,
-        "comments": 1,
-        "age_hours": 536.9,
-        "views_per_hour": 0.0,
-        "engagement_rate": 3.0,
-        "avg_view_percentage": null,
-        "subscribers_gained": 0,
-        "checked_at": "2027-01-01T06:52:31+00:00"
-      },
-      "performance_tier": "UNDERPERFORMING",
-      "metadata_revisions": 0,
-      "last_optimized_at": "",
-      "engagement_comment_posted": true,
-      "thumbnail_updated": false,
-      "actions_taken": [
-        "2026-12-10T03:00:22+00:00: posted engagement comment"
-      ]
-    },
     {
       "video_id": "40gdtmis7Sg",
       "format": "long",
@@ -12427,6 +12385,52 @@
         "checked_at": "2027-01-01T06:52:31+00:00"
       },
       "performance_tier": "STALLED_NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "oieNUR_Zev4",
+      "format": "short",
+      "title": "Bam Margera's Rehab Reveal: Angel Wings & a Big Secret #Shorts",
+      "description": "Bam Margera shares a surprising first photo from his rehab after a DUI arrest, featuring angel wings that hint at a new beginning. Watch the full story and see what this could mean for the pop‑culture icon. #BamMargera #Rehab #DUI #AngelWings\n\nWatch next: https://www.youtube.com/watch?v=BelUkYlhSNY\n\nSource: https://www.tmz.com/2026/12/31/bam-margera-shares-first-photo-from-rehab/",
+      "tags": [
+        "shorts",
+        "Bam Margera",
+        "Rehab",
+        "DUI Arrest",
+        "Angel Wings",
+        "Celebrity News",
+        "Reality TV",
+        "Redemption",
+        "YouTube Shorts"
+      ],
+      "source_headline": "Bam Margera Shares First Photo From Rehab After DUI Arrest",
+      "source_url": "https://www.tmz.com/2026/12/31/bam-margera-shares-first-photo-from-rehab/",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "bam margera",
+        "rehab",
+        "angel wings",
+        "dui arrest"
+      ],
+      "duration_sec": 28.43,
+      "quality_score": 100,
+      "script_preview": "Bam Margera just dropped a photo from rehab that looks like a winged buddy, and it could change everything. | After a DUI arrest that sent shockwaves, the stunt legend is now in a rehab facility, posting a glimpse of hope. | The photo shows a close friend and a pair of angel wings could this symbolize a fresh start or just a stunt?",
+      "published_at": "2027-01-01T08:40:12+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
       "metadata_revisions": 0,
       "last_optimized_at": "",
       "engagement_comment_posted": false,
