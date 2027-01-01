@@ -1,64 +1,8 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2027-01-01T19:51:38+00:00",
+  "last_updated_utc": "2027-01-01T20:14:31+00:00",
   "videos": [
-    {
-      "video_id": "6tZWKa0vMf4",
-      "format": "short",
-      "title": "Tragic Mystery: 14-Year-Old Dead in D4vd's Car – What Really Happened? #Shorts",
-      "description": "A 14-year-old girl was found dead inside D4vd’s car, sparking a legal battle and intense media scrutiny. The family says they’re focused on the criminal case, but fans and courts are on edge. Read the full story from BBC News for context. #murder #legal #drama #shorts\n\nWatch our trending story: https://www.youtube.com/watch?v=25_wd47L1Mc",
-      "tags": [
-        "14-year-old",
-        "BBC",
-        "D4vd",
-        "airport",
-        "car",
-        "drama",
-        "family drama",
-        "investigation",
-        "john wayne",
-        "legal",
-        "murder",
-        "pink divorce",
-        "pop culture",
-        "sean duffy",
-        "shorts"
-      ],
-      "source_headline": "Family of 14-year-old girl found dead in D4vd's car drop lawsuit against singer",
-      "source_url": "https://www.bbc.com/news/articles/cq0l32d8d664o",
-      "voice": "en-US-AndrewMultilingualNeural",
-      "hook_style": "shock_reveal",
-      "topic_keywords": [
-        "family drama",
-        "unusual",
-        "singer",
-        "legal"
-      ],
-      "duration_sec": 27.0,
-      "quality_score": 100,
-      "script_preview": "D4vd's car drop just turned into a murder mystery here's what you need to know. | Celeste Rivas Hernandez, 14, was found dead inside the singer s vehicle, sparking a legal firestorm that has stunned the city. | The family insists they re focusing solely on the criminal case, but the lawsuit s twists keep piling up.",
-      "published_at": "2026-12-10T08:07:49Z",
-      "metrics": {
-        "views": 2,
-        "likes": 0,
-        "comments": 0,
-        "age_hours": 539.7,
-        "views_per_hour": 0.0,
-        "engagement_rate": 0.0,
-        "avg_view_percentage": null,
-        "subscribers_gained": 0,
-        "checked_at": "2027-01-01T19:51:25+00:00"
-      },
-      "performance_tier": "UNDERPERFORMING",
-      "metadata_revisions": 1,
-      "last_optimized_at": "2026-12-10T22:41:20+00:00",
-      "engagement_comment_posted": false,
-      "thumbnail_updated": false,
-      "actions_taken": [
-        "2026-12-10T22:41:20+00:00: optimized metadata -> Tragic Mystery: 14-Year-Old Dead in D4vd's Car – What Really Happened? #Shorts"
-      ]
-    },
     {
       "video_id": "ntlhm46utSo",
       "format": "long",
@@ -12452,6 +12396,52 @@
         "checked_at": "2027-01-01T19:51:25+00:00"
       },
       "performance_tier": "OUTPERFORMING",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "V_d5hQ0miys",
+      "format": "short",
+      "title": "Why Did a NYC Gay Bar Air Harry Potter? Shocking Fallout #Shorts",
+      "description": "A NYC gay bar faces backlash after airing HBO's Harry Potter series, sparking death threats and a controversial apology. Dive into the drama and see why the LGBTQ community is outraged. #HarryPotter #NYC #GayBar #JKRowling #TransRights\n\nWatch next: https://www.youtube.com/watch?v=BelUkYlhSNY\n\nSource: https://www.nbcnews.com/pop-culture/pop-culture-news/nyc-gay-bar-apologizes-airing-harry-potter-series-says-staff-received-rcna617223",
+      "tags": [
+        "shorts",
+        "HarryPotter",
+        "NYC",
+        "GayBar",
+        "JKRowling",
+        "TransRights",
+        "LGBTQ",
+        "BarDrama",
+        "Hollywood"
+      ],
+      "source_headline": "NYC gay bar apologizes after airing ‘Harry Potter’ series, says staff received death threats - NBC News",
+      "source_url": "https://www.nbcnews.com/pop-culture/pop-culture-news/nyc-gay-bar-apologizes-airing-harry-potter-series-says-staff-received-rcna617223",
+      "voice": "en-US-GuyNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "harry potter",
+        "nyc gay bar",
+        "jk rowling",
+        "trans rights"
+      ],
+      "duration_sec": 25.22,
+      "quality_score": 100,
+      "script_preview": "Imagine a NYC gay bar turning into a Harry Potter drama here s why. | The bar played HBO's new series, but the backlash was instant death threats poured in. | J.K. Rowling's controversial stance has made her a pariah in LGBTQ circles, fueling the storm.",
+      "published_at": "2027-01-01T20:14:31+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
       "metadata_revisions": 0,
       "last_optimized_at": "",
       "engagement_comment_posted": false,
