@@ -1135,15 +1135,33 @@ def main() -> None:
             pinned_comment=package["pinned_comment"],
         )
 
+        video_url = f"https://www.youtube.com/watch?v={video_id}" if video_id else ""
         summary.update(
             {
                 "video_id": video_id,
+                "video_url": video_url,
                 "duration_sec": round(duration_sec, 2),
                 "duration_min": round(duration_sec / 60.0, 2),
                 "chapters": [{"time": _format_timestamp(ts), "label": lbl} for ts, lbl in chapters],
             }
         )
         SUMMARY_FILE.write_text(json.dumps(summary, indent=2, ensure_ascii=False), encoding="utf-8")
+
+        step_summary_path = os.getenv("GITHUB_STEP_SUMMARY")
+        if step_summary_path:
+            try:
+                lines = [
+                    "## YouTube Watch-Hours Video Published",
+                    f"- **Title**: {package['title']}",
+                    f"- **Link**: {video_url or '_upload skipped_'}",
+                    f"- **Duration**: {duration_sec/60:.2f} min ({len(package['segments'])} segments)",
+                    f"- **Mode**: `{args.mode}`",
+                    f"- **Voice**: `{voice}` ({voice_rate})",
+                ]
+                with open(step_summary_path, "a", encoding="utf-8") as sf:
+                    sf.write("\n".join(lines) + "\n")
+            except Exception as exc:
+                log(f"Could not write GITHUB_STEP_SUMMARY: {exc}")
 
         record_published_video(
             video_id=video_id,
@@ -1162,7 +1180,10 @@ def main() -> None:
             followup_id=stories[0].get("followup_id", ""),
         )
         _save_uploaded_local([s["title"] for s in stories])
-        log(f"Watch-hours pipeline succeeded! Video ID={video_id} | Duration={duration_sec/60:.2f} min")
+        log(
+            f"Watch-hours pipeline succeeded! Video ID={video_id} | "
+            f"URL={video_url or 'N/A'} | Duration={duration_sec/60:.2f} min"
+        )
     except Exception as exc:
         log(f"Pipeline failed: {exc}")
         raise
