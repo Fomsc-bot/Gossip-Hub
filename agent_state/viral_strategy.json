@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated_utc": "2026-12-31T19:50:28+00:00",
+  "last_updated_utc": "2027-01-01T06:52:42+00:00",
   "preferred_voices": {
     "short": [
       "en-US-AndrewMultilingualNeural",
@@ -20,15 +20,15 @@
   "voice_performance": {
     "en-US-AndrewMultilingualNeural": {
       "samples": 89,
-      "avg_score": 30.35
+      "avg_score": 28.89
     },
     "en-US-GuyNeural": {
       "samples": 7,
-      "avg_score": 6.18
+      "avg_score": 6.05
     },
     "en-US-BrianNeural": {
-      "samples": 21,
-      "avg_score": 184.83
+      "samples": 22,
+      "avg_score": 175.47
     },
     "en-US-JennyNeural": {
       "samples": 11,
@@ -36,25 +36,25 @@
     },
     "en-US-AriaNeural": {
       "samples": 9,
-      "avg_score": 14.96
+      "avg_score": 14.56
     }
   },
   "winning_keywords": [
-    "law roach",
-    "zendaya",
-    "filmproduction",
-    "courtroom",
+    "ronda rousey",
+    "ufc champion",
+    "first son",
+    "pregnancy",
     "carrie fisher",
-    "vampire hunter",
     "portraits of delusion",
-    "disney+",
     "k‑drama",
     "webtoon adaptation",
-    "kaia gerber",
-    "legacy",
-    "hollywood",
+    "filmproduction",
     "jordan peele",
-    "horror comedy"
+    "law roach",
+    "zendaya",
+    "courtroom",
+    "vampire hunter",
+    "disney+"
   ],
   "avoid_keywords": [],
   "winning_hook_styles": [
@@ -75,153 +75,153 @@
   },
   "queued_followups": [
     {
-      "id": "e82cb890",
-      "topic": "Bunnie Xo Claims Divorce Order Silences Her – Shocking Truth!",
-      "reason": "VIRAL_BREAKOUT (974 views)",
-      "source_video_id": "2iL7SrYwplQ",
+      "id": "582a95d8",
+      "topic": "Doctor Doom's Secret Stash Could Bring Tom Holland Back!",
+      "reason": "VIRAL_BREAKOUT (913 views)",
+      "source_video_id": "NWFrfsjFMhQ",
       "format": "long",
       "comments_hint": [],
-      "created_at": "2026-12-31T19:50:27+00:00",
+      "created_at": "2027-01-01T06:52:42+00:00",
       "consumed": false
     },
     {
-      "id": "b3466981",
-      "topic": "Avengers Doomsday Shatters Tuesday Records?",
-      "reason": "VIRAL_BREAKOUT (917 views)",
-      "source_video_id": "1Iyf2cPzR7Y",
+      "id": "8b818f49",
+      "topic": "Why Eastwood Died? The Real Cause Revealed",
+      "reason": "VIRAL_BREAKOUT (1008 views)",
+      "source_video_id": "SlaSV8ATfeA",
       "format": "long",
       "comments_hint": [],
-      "created_at": "2026-12-31T19:50:27+00:00",
+      "created_at": "2027-01-01T06:52:42+00:00",
       "consumed": false
     },
     {
-      "id": "97e052e9",
-      "topic": "Clint Eastwood's Final Secret: Natural Death Revealed",
-      "reason": "VIRAL_BREAKOUT (981 views)",
-      "source_video_id": "gD6Mbb6dbHQ",
-      "format": "long",
-      "comments_hint": [],
-      "created_at": "2026-12-31T19:50:27+00:00",
-      "consumed": false
-    },
-    {
-      "id": "be43b33d",
-      "topic": "The Book That Solved Hollywood’s Biggest Mystery",
+      "id": "0a1d2d79",
+      "topic": "Brooke Shields' Christmas Photo Sparks a Scandal",
       "reason": "VIRAL_BREAKOUT (994 views)",
-      "source_video_id": "wdZN3RsQZzo",
+      "source_video_id": "ljg48OesQpI",
       "format": "long",
       "comments_hint": [],
-      "created_at": "2026-12-31T19:50:27+00:00",
+      "created_at": "2027-01-01T06:52:42+00:00",
       "consumed": false
     },
     {
-      "id": "92f97355",
-      "topic": "Scott Eastwood Pays Tribute: Rare Photo with Clint Revealed",
-      "reason": "VIRAL_BREAKOUT (1088 views)",
-      "source_video_id": "ppbh7HST-AE",
+      "id": "889d099a",
+      "topic": "Bobbie Jean Brown: How She Switched From 'Cherry Pie' to Preaching",
+      "reason": "VIRAL_BREAKOUT (317 views)",
+      "source_video_id": "fU3b0Ztg2tk",
       "format": "long",
       "comments_hint": [],
-      "created_at": "2026-12-31T19:50:27+00:00",
+      "created_at": "2027-01-01T06:52:42+00:00",
       "consumed": false
     },
     {
-      "id": "274e6e6e",
-      "topic": "Wham! Claims UK & Ireland Christmas #1 Ten Years After George Michael",
-      "reason": "VIRAL_BREAKOUT (888 views)",
-      "source_video_id": "k9X6B-bSwdA",
+      "id": "48cb494c",
+      "topic": "What Scott Eastwood Says About Clint After His Death",
+      "reason": "VIRAL_BREAKOUT (1012 views)",
+      "source_video_id": "3AmvONokMMY",
       "format": "long",
       "comments_hint": [],
-      "created_at": "2026-12-31T19:50:27+00:00",
+      "created_at": "2027-01-01T06:52:42+00:00",
       "consumed": false
     },
     {
-      "id": "28bb2655",
-      "topic": "Charlie Willett's Christmas Divorce Shock",
-      "reason": "VIRAL_BREAKOUT (429 views)",
-      "source_video_id": "1-HjGBD0Uyg",
+      "id": "b305fa86",
+      "topic": "Justin Timberlake Declines NSync Reunion—What Happens Next?",
+      "reason": "VIRAL_BREAKOUT (566 views)",
+      "source_video_id": "d3pUMm1xkzM",
       "format": "long",
       "comments_hint": [],
-      "created_at": "2026-12-31T19:50:27+00:00",
+      "created_at": "2027-01-01T06:52:42+00:00",
       "consumed": false
     },
     {
-      "id": "c5abce71",
-      "topic": "Dhanush Wins Bigg Boss Kannada 13? The Shocking SCREEN Poll Reveal",
-      "reason": "VIRAL_BREAKOUT (1011 views)",
-      "source_video_id": "AkeVrv12L6g",
+      "id": "d9ec51f7",
+      "topic": "Hilary Swank’s Christmas Eve Baby Surprise",
+      "reason": "VIRAL_BREAKOUT (932 views)",
+      "source_video_id": "nhWEmcBPArE",
       "format": "long",
       "comments_hint": [],
-      "created_at": "2026-12-31T19:50:27+00:00",
+      "created_at": "2027-01-01T06:52:42+00:00",
       "consumed": false
     },
     {
-      "id": "8eaa6634",
-      "topic": "Why JK Rowling Hates the First Harry Potter Film",
-      "reason": "VIRAL_BREAKOUT (994 views)",
-      "source_video_id": "63CBNRY3HEw",
+      "id": "0eab0dc1",
+      "topic": "Brooke Shields Shares Holiday Pics While Husband Arrested for DWI!",
+      "reason": "VIRAL_BREAKOUT (358 views)",
+      "source_video_id": "zQvxXv63boM",
       "format": "long",
       "comments_hint": [],
-      "created_at": "2026-12-31T19:50:27+00:00",
+      "created_at": "2027-01-01T06:52:42+00:00",
       "consumed": false
     },
     {
-      "id": "372429c5",
-      "topic": "Clint Eastwood's Kids Reveal a Shocking Tribute",
-      "reason": "VIRAL_BREAKOUT (994 views)",
-      "source_video_id": "mcCtRPDRwOQ",
+      "id": "4d8557ab",
+      "topic": "Emma Watson’s Shocking New Poetry Empire",
+      "reason": "VIRAL_BREAKOUT (312 views)",
+      "source_video_id": "jx43u8DNqHY",
       "format": "long",
       "comments_hint": [],
-      "created_at": "2026-12-31T19:50:27+00:00",
+      "created_at": "2027-01-01T06:52:42+00:00",
       "consumed": false
     },
     {
-      "id": "b4b4783b",
-      "topic": "How Cheers Star Ted Danson Rewired His Life",
-      "reason": "VIRAL_BREAKOUT (855 views)",
-      "source_video_id": "fm6-tWD2bVs",
+      "id": "26e0a842",
+      "topic": "Did Emma Watson Earn a Master’s While Watching Her Own 'Harry Potter' Series?",
+      "reason": "VIRAL_BREAKOUT (875 views)",
+      "source_video_id": "BFPgqPHSFhU",
       "format": "long",
       "comments_hint": [],
-      "created_at": "2026-12-31T19:50:27+00:00",
+      "created_at": "2027-01-01T06:52:42+00:00",
       "consumed": false
     },
     {
-      "id": "d72986fd",
-      "topic": "HBO’s Harry Potter Bombshell: Rowling, Lockhart & Bond",
-      "reason": "VIRAL_BREAKOUT (914 views)",
-      "source_video_id": "JzO4h5Slxak",
+      "id": "91e1d403",
+      "topic": "Billie Lourd Breaks Silence After 10 Years",
+      "reason": "VIRAL_BREAKOUT (596 views)",
+      "source_video_id": "CdKtlrFFPwI",
       "format": "long",
       "comments_hint": [],
-      "created_at": "2026-12-31T19:50:27+00:00",
+      "created_at": "2027-01-01T06:52:42+00:00",
       "consumed": false
     },
     {
-      "id": "07141397",
-      "topic": "Francesca Eastwood Reveals Clint's Final Secret Photo",
-      "reason": "VIRAL_BREAKOUT (930 views)",
-      "source_video_id": "KruVMe0ge_8",
+      "id": "1dc0b5e1",
+      "topic": "Zac Brown & Kendra Scott Split After 7 Months—What Went Wrong?",
+      "reason": "VIRAL_BREAKOUT (453 views)",
+      "source_video_id": "McqoW_4vXig",
       "format": "long",
       "comments_hint": [],
-      "created_at": "2026-12-31T19:50:27+00:00",
+      "created_at": "2027-01-01T06:52:42+00:00",
       "consumed": false
     },
     {
-      "id": "efe01f6f",
-      "topic": "Brian Austin Green & Sharna Burgess Reveal They're Still Together?",
-      "reason": "VIRAL_BREAKOUT (360 views)",
-      "source_video_id": "FKdsjfkYfhI",
+      "id": "b9ee845f",
+      "topic": "Why Mick Jagger Hates the Latest Wellness Trend",
+      "reason": "VIRAL_BREAKOUT (555 views)",
+      "source_video_id": "42Kmv7YZyOM",
       "format": "long",
       "comments_hint": [],
-      "created_at": "2026-12-31T19:50:27+00:00",
+      "created_at": "2027-01-01T06:52:42+00:00",
       "consumed": false
     },
     {
-      "id": "58fbe0ff",
-      "topic": "Kylie & Timothée Slay Aspen Slopes With Stormi—What Happened?",
-      "reason": "VIRAL_BREAKOUT (228 views)",
-      "source_video_id": "nha9xj9icjQ",
+      "id": "58813a7c",
+      "topic": "Taylor Swift at a Chiefs Game? Fans Say YES!",
+      "reason": "VIRAL_BREAKOUT (898 views)",
+      "source_video_id": "6pFzxDqvs2A",
       "format": "long",
       "comments_hint": [],
-      "created_at": "2026-12-31T19:50:27+00:00",
+      "created_at": "2027-01-01T06:52:42+00:00",
+      "consumed": false
+    },
+    {
+      "id": "dafde9af",
+      "topic": "What Did Scott Swift Hand Travis Kelce? Shocking Christmas Reveal",
+      "reason": "VIRAL_BREAKOUT (908 views)",
+      "source_video_id": "HjM_aLmElHQ",
+      "format": "long",
+      "comments_hint": [],
+      "created_at": "2027-01-01T06:52:42+00:00",
       "consumed": false
     }
   ],
@@ -233,9 +233,9 @@
   ],
   "last_bonus_dispatch_utc": "2026-12-31T19:50:28+00:00",
   "channel_summary": {
-    "total_tracked": 250,
+    "total_tracked": 251,
     "median_views": 92,
-    "median_views_per_hour": 0.32,
+    "median_views_per_hour": 0.35,
     "top_video_id": "BelUkYlhSNY",
     "top_video_title": "Florence Aquino's Sudden Death: What We Know #Shorts"
   }
