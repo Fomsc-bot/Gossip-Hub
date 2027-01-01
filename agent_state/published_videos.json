@@ -1,58 +1,8 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2026-12-31T21:33:44+00:00",
+  "last_updated_utc": "2027-01-01T00:03:52+00:00",
   "videos": [
-    {
-      "video_id": "x6MHk_rlHPI",
-      "format": "short",
-      "title": "Phil Collins, 75, makes shocking health admission after medical s — The Untold Story",
-      "description": "Phil Collins, 75, makes shocking health admission after medical struggles left him ‘at death’s door’\n\nThe “You’ll Be in My Heart” singer revealed his five kids — including “Emily in Paris” star Lily Collins — came to his bedside as he was near-death.\nWatch our trending video: https://www.youtube.com/watch?v=lYWP6TSJgME\n\nSource: https://pagesix.com/2026/12/07/entertainment/phil-collins-makes-health-admission-after-medical-issues-left-him-at-deaths-door/\n\n#GossipHub #CelebrityNews #EntertainmentNews #Hollywood",
-      "tags": [
-        "admission",
-        "celebrity news",
-        "collins",
-        "entertainment",
-        "gossip hub",
-        "health",
-        "makes",
-        "news update",
-        "phil",
-        "shocking",
-        "viral"
-      ],
-      "source_headline": "Phil Collins, 75, makes shocking health admission after medical s — The Untold Story",
-      "source_url": "",
-      "voice": "",
-      "hook_style": "",
-      "topic_keywords": [
-        "phil",
-        "collins",
-        "makes",
-        "shocking",
-        "health"
-      ],
-      "duration_sec": 45.0,
-      "quality_score": 0,
-      "published_at": "2026-12-08T18:28:46Z",
-      "metrics": {
-        "views": 17,
-        "likes": 0,
-        "comments": 0,
-        "age_hours": 553.4,
-        "views_per_hour": 0.03,
-        "engagement_rate": 0.0,
-        "avg_view_percentage": null,
-        "subscribers_gained": 0,
-        "checked_at": "2026-12-31T19:50:13+00:00"
-      },
-      "performance_tier": "UNDERPERFORMING",
-      "metadata_revisions": 0,
-      "last_optimized_at": "",
-      "engagement_comment_posted": false,
-      "thumbnail_updated": false,
-      "actions_taken": []
-    },
     {
       "video_id": "PBGrS6xsXUo",
       "format": "short",
@@ -12383,6 +12333,52 @@
       "quality_score": 0,
       "script_preview": "",
       "published_at": "2026-12-31T21:33:44+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "z5hQwQkGe4U",
+      "format": "short",
+      "title": "Werwulf: The Movie That Forced Audiences to Run #Shorts",
+      "description": "Robert Eggers’ new horror, Werwulf, sparks outrage after audiences flee theaters in panic. Is the film too graphic to certify? Watch the debate unfold and decide for yourself! #Werwulf #MovieBan #Horror\n\nWatch next: https://www.youtube.com/watch?v=BelUkYlhSNY\n\nSource: https://www.boredpanda.com/werwulf-robert-eggers-ban-after-grisly-scenes-viewers-leave-theaters/",
+      "tags": [
+        "shorts",
+        "Werwulf",
+        "RobertEggers",
+        "MovieBan",
+        "HorrorFilm",
+        "FilmCertification",
+        "Cinema",
+        "Gore",
+        "FilmReview"
+      ],
+      "source_headline": "“Most Disgusting Movie Of The Year” Could Be Banned After Grisly Scenes Force Viewers To Flee Theaters",
+      "source_url": "https://www.boredpanda.com/werwulf-robert-eggers-ban-after-grisly-scenes-viewers-leave-theaters/",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "shock_reveal",
+      "topic_keywords": [
+        "movie ban",
+        "werwulf",
+        "robert eggers",
+        "horror film"
+      ],
+      "duration_sec": 30.95,
+      "quality_score": 100,
+      "script_preview": "A movie so brutal, theater doors opened like a horror movie itself. | Robert Eggers' latest horror, 'Werwulf', was denied certification after viewers allegedly fled the theater after a series of grisly scenes that left audiences gasping. | The film features a blood-soaked ritual that supposedly triggered a chain reaction of panic, with reviews calling it the most disturbing movie of the year.",
+      "published_at": "2027-01-01T00:03:52+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
