@@ -1,57 +1,8 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2027-01-02T18:41:04+00:00",
+  "last_updated_utc": "2027-01-02T19:52:15+00:00",
   "videos": [
-    {
-      "video_id": "PMkfVGaLgCg",
-      "format": "short",
-      "title": "Michael Douglas Confesses 40-Year Affair With Kathleen Turner #Shorts",
-      "description": "Michael Douglas reveals a hidden 40‑year affair with Kathleen Turner in his new memoir. Watch the shocking twist as Turner contacts him after the book hits the shelves. #MichaelDouglas #KathleenTurner #HollywoodAffair #Memoir #CelebritySecrets\n\nWatch next: https://www.youtube.com/watch?v=25_wd47L1Mc\n\nSource: https://www.the-independent.com/life-style/michael-douglas-kathleen-turner-affair-memoir-b3100057.html\n\n#shorts #trending #viral #fyp #youtubeshorts",
-      "tags": [
-        "CelebritySecrets",
-        "HollywoodAffair",
-        "HollywoodDrama",
-        "KathleenTurner",
-        "Memoir",
-        "MichaelDouglas",
-        "OscarWinner",
-        "SecretRelationship",
-        "shorts"
-      ],
-      "source_headline": "Michael Douglas says Kathleen Turner contacted him after he revealed their affair in his memoir - The Independent",
-      "source_url": "https://www.the-independent.com/life-style/michael-douglas-kathleen-turner-affair-memoir-b3100057.html",
-      "voice": "en-US-AndrewMultilingualNeural",
-      "hook_style": "curiosity_gap",
-      "topic_keywords": [
-        "michael douglas",
-        "kathleen turner",
-        "hollywood affair",
-        "memoir",
-        "secret relationship"
-      ],
-      "duration_sec": 30.0,
-      "quality_score": 100,
-      "script_preview": "Imagine the star of a classic Hollywood romance suddenly confessing a secret affair from 40 years ago. | Michael Douglas, the Oscar winner, revealed in his memoir that he had a clandestine romance with Kathleen Turner, a fellow star. | He says Turner reached out to him after the book hit the shelves, sparking rumors of a long hidden drama.",
-      "published_at": "2026-12-11T16:44:20Z",
-      "metrics": {
-        "views": 597,
-        "likes": 0,
-        "comments": 0,
-        "age_hours": 525.0,
-        "views_per_hour": 1.14,
-        "engagement_rate": 0.0,
-        "avg_view_percentage": null,
-        "subscribers_gained": 0,
-        "checked_at": "2027-01-02T13:42:12+00:00"
-      },
-      "performance_tier": "VIRAL_BREAKOUT",
-      "metadata_revisions": 0,
-      "last_optimized_at": "",
-      "engagement_comment_posted": false,
-      "thumbnail_updated": false,
-      "actions_taken": []
-    },
     {
       "video_id": "6fiW9eVD13w",
       "format": "short",
@@ -12469,6 +12420,52 @@
       "quality_score": 100,
       "script_preview": "Gisele Bündchen just dropped a photo bomb that will make you rethink family moments. | She posted a carousel of unseen shots of her three kids and a new snap with her husband Joaquim Valente, all set to ring in 2026. | In the comments she thanked 2026 for 'lessons learned' and 'precious moments', hinting at a surprise reveal that could change how we view parenthood.",
       "published_at": "2027-01-02T18:41:04+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "QVxdS3rLYgc",
+      "format": "short",
+      "title": "2027's Biggest Movie Bombs: Avengers, Zelda & More? #Shorts",
+      "description": "Discover the most anticipated movies of 2027, from Avengers: Secret Wars to The Legend of Zelda and Beyond the Spider-Verse. Which will dominate the box office? Watch now! #Movies2027 #Avengers #Zelda #SpiderVerse\n\nWatch next: https://www.youtube.com/watch?v=BelUkYlhSNY\n\nSource: https://variety.com/lists/biggest-movies-2027-most-anticipated/",
+      "tags": [
+        "shorts",
+        "2027 movies",
+        "Avengers",
+        "Zelda",
+        "Spider-Verse",
+        "blockbuster",
+        "movie list",
+        "film predictions",
+        "Variety"
+      ],
+      "source_headline": "The Most Anticipated Films of 2027 - Variety",
+      "source_url": "https://variety.com/lists/biggest-movies-2027-most-anticipated/",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "avengers",
+        "zelda",
+        "spider-verse",
+        "2027"
+      ],
+      "duration_sec": 34.61,
+      "quality_score": 100,
+      "script_preview": "Imagine a superhero crossover so big, it could break the internet. | 2027's most hyped film lineup starts with Avengers: Secret Wars, pulling together every Marvel universe you love. | Then there's The Legend of Zelda, promising a mythic adventure, and Beyond the Spider-Verse, a multiverse that might just rewrite the genre.",
+      "published_at": "2027-01-02T19:52:15+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
