@@ -1,55 +1,8 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2027-01-02T00:32:49+00:00",
+  "last_updated_utc": "2027-01-02T01:54:50+00:00",
   "videos": [
-    {
-      "video_id": "t-DXUznOFTQ",
-      "format": "long",
-      "title": "Matt Reeves Returns to Warner: The Deal That Could Change Batman",
-      "description": "Matt Reeves is back at Warner Bros in a game-changing multi-year first-look deal! Discover what this means for future Batman projects and the studio’s new era. #MattReeves #WarnerBros #Batman #Skydance\n\nWatch next: https://www.youtube.com/watch?v=25_wd47L1Mc\n\nSource: http://www.hollywoodreporter.com/movies/movie-news/matt-reeves-warner-bros-first-look-1236772344/",
-      "tags": [
-        "Batman",
-        "Film Industry",
-        "First Look Deal",
-        "Hollywood Reporter",
-        "Matt Reeves",
-        "Movie News",
-        "Skydance",
-        "Warner Bros"
-      ],
-      "source_headline": "Matt Reeves Returns to Warner: The Deal That Could Change Batman",
-      "source_url": "",
-      "voice": "",
-      "hook_style": "",
-      "topic_keywords": [
-        "matt",
-        "reeves",
-        "returns",
-        "warner",
-        "deal"
-      ],
-      "duration_sec": 92.0,
-      "quality_score": 0,
-      "published_at": "2026-12-10T03:13:15Z",
-      "metrics": {
-        "views": 81,
-        "likes": 0,
-        "comments": 0,
-        "age_hours": 544.6,
-        "views_per_hour": 0.15,
-        "engagement_rate": 0.0,
-        "avg_view_percentage": null,
-        "subscribers_gained": 0,
-        "checked_at": "2027-01-01T19:51:25+00:00"
-      },
-      "performance_tier": "STEADY",
-      "metadata_revisions": 0,
-      "last_optimized_at": "",
-      "engagement_comment_posted": false,
-      "thumbnail_updated": false,
-      "actions_taken": []
-    },
     {
       "video_id": "_tV3BQ4GpcU",
       "format": "short",
@@ -12433,6 +12386,56 @@
       "quality_score": 100,
       "script_preview": "What if your favorite actor was actually a covert operative? | SBS dropped the first teaser at the 2026 Drama Awards, flashing cryptic barcode codes that hint at espionage. | The teaser hints at a hidden mission that could change the plot will Kim s past come back to haunt him?",
       "published_at": "2027-01-02T00:32:49+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "kf7Q7wrZgEM",
+      "format": "long",
+      "title": "Stonehenge wedding bookings attract 175 hopeful couples — The Untold Story",
+      "description": "Stonehenge wedding bookings attract 175 hopeful couples\n\nOnly four dates were offered with exclusive access to the stone circle for £12,945 plus VAT.\nWatch our trending video: https://www.youtube.com/watch?v=BelUkYlhSNY\n\nSource: https://www.bbc.com/news/articles/c6wyyj4rw3k9o\n\n#GossipHub #CelebrityNews #EntertainmentNews #Hollywood",
+      "tags": [
+        "stonehenge",
+        "wedding",
+        "bookings",
+        "attract",
+        "hopeful",
+        "couples",
+        "gossip hub",
+        "celebrity news",
+        "entertainment",
+        "viral",
+        "news update"
+      ],
+      "source_headline": "Stonehenge wedding bookings attract 175 hopeful couples",
+      "source_url": "https://www.bbc.com/news/articles/c6wyyj4rw3k9o",
+      "voice": "en-US-BrianNeural",
+      "hook_style": "breaking_insider",
+      "topic_keywords": [
+        "Stonehenge",
+        "wedding",
+        "bookings",
+        "attract",
+        "hopeful",
+        "couples"
+      ],
+      "duration_sec": 0.0,
+      "quality_score": 90,
+      "script_preview": "Everyone is talking about this right now, and for good reason. Today on Gossip Hub, we are breaking down why Stonehenge wedding bookings attract 175 hopeful couples. | Only four dates were offered with exclusive access to the stone circle for 12,945 plus VAT. | Fans across social media immediately started connecting the dots, pointing out how fast this situation escalated behind the scenes.",
+      "published_at": "2027-01-02T01:54:50+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
