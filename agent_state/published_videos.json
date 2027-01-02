@@ -1,48 +1,8 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2027-01-02T06:10:13+00:00",
+  "last_updated_utc": "2027-01-02T07:59:01+00:00",
   "videos": [
-    {
-      "video_id": "beheTo-yZEU",
-      "format": "short",
-      "title": "Blake Roberson’s 10‑Week Streak Ends on 'Wheel of Fortune' #Shorts #Shorts",
-      "description": "USA Today details the end of Blake Roberson's record-breaking streak on 'Wheel of Fortune' and the prizes he won for himself and a secret Santa fan.\n\nBlake Roberson's Record Streak Ends on 'Wheel of Fortune'\n\nUSA Today details the end of Blake Roberson's record-breaking streak on 'Wheel of Fortune' and the prizes he won for himself and a secret Santa fan.\n\nRead the full story: https://gossiphubofficial.blogspot.com/2026/12/blake-robersons-record-streak-ends-on.html\n\n#GossipHub #EntertainmentNews #WheelOfFortune #Entertainment #RecordStreak #Blake\n\n#shorts #trending #viral #fyp #youtubeshorts",
-      "tags": [
-        "celebrity",
-        "entertainment",
-        "news",
-        "shorts",
-        "viral",
-        "ytshorts"
-      ],
-      "source_headline": "Blake Roberson’s 10‑Week Streak Ends on 'Wheel of Fortune' #Shorts",
-      "source_url": "",
-      "voice": "",
-      "hook_style": "",
-      "topic_keywords": [],
-      "duration_sec": 29.0,
-      "quality_score": 0,
-      "script_preview": "",
-      "published_at": "2026-12-11T07:48:15Z",
-      "metrics": {
-        "views": 119,
-        "likes": 0,
-        "comments": 0,
-        "age_hours": 526.4,
-        "views_per_hour": 0.23,
-        "engagement_rate": 0.0,
-        "avg_view_percentage": null,
-        "subscribers_gained": 0,
-        "checked_at": "2027-01-02T06:10:00+00:00"
-      },
-      "performance_tier": "STEADY",
-      "metadata_revisions": 0,
-      "last_optimized_at": "",
-      "engagement_comment_posted": false,
-      "thumbnail_updated": false,
-      "actions_taken": []
-    },
     {
       "video_id": "hUyHnRNGhT8",
       "format": "short",
@@ -12474,6 +12434,52 @@
         "checked_at": "2027-01-02T06:10:00+00:00"
       },
       "performance_tier": "STALLED_NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "tBtRxWxPzUI",
+      "format": "short",
+      "title": "Mormon Wife's New Year's IUD Drama: Did the Test Lie? #Shorts",
+      "description": "Jessi Draper’s false pregnancy test shock on New Year’s Eve has fans buzzing. The Mormon wife’s IUD plan and the Clearblue glitch raise questions about the truth. Watch now and drop your thoughts below! #JessiDraper #MormonWives #IUD #PregnancyTest #CelebrityScandal\n\nWatch next: https://www.youtube.com/watch?v=BelUkYlhSNY\n\nSource: https://www.yahoo.com/entertainment/celebrity/articles/mormon-wives-star-jessi-draper-193049292.html",
+      "tags": [
+        "shorts",
+        "Jessi Draper",
+        "Mormon Wives",
+        "IUD",
+        "pregnancy test",
+        "TikTok",
+        "Clearblue",
+        "celebrity scandal",
+        "New Year"
+      ],
+      "source_headline": "‘Mormon Wives’ Star Jessi Draper Says She’s ‘Booking the IUD’ After False Positive Pregnancy Test",
+      "source_url": "https://www.yahoo.com/entertainment/celebrity/articles/mormon-wives-star-jessi-draper-193049292.html",
+      "voice": "en-US-GuyNeural",
+      "hook_style": "shock_reveal",
+      "topic_keywords": [
+        "mormon wives",
+        "iud",
+        "pregnancy test",
+        "celebrity scandal"
+      ],
+      "duration_sec": 30.31,
+      "quality_score": 100,
+      "script_preview": "Jessi Draper s Christmas test turned into a New Year s shock her IUD might be on the line. | On Dec. 25, the Mormon wife star claimed the Clearblue read 'pregnant,' but it was a false alarm. | Fast forward to NYE Jessi and boyfriend Marciano hold up the test, the screen flashes 'Pregnant' again.",
+      "published_at": "2027-01-02T07:59:01+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
       "metadata_revisions": 0,
       "last_optimized_at": "",
       "engagement_comment_posted": false,
