@@ -1,50 +1,8 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2027-01-01T22:41:27+00:00",
+  "last_updated_utc": "2027-01-02T00:32:49+00:00",
   "videos": [
-    {
-      "video_id": "vueaPuNrhIo",
-      "format": "short",
-      "title": "Why Sara Ali Khan Is Talking About Her Brother’s Court Battle #Shorts #Shorts",
-      "description": "NDTV reports on Sara Ali Khan revealing her brother Ibrahim's 70% hearing loss from an illness and his continued speech therapy, highlighting the family's chall\n\nSara Ali Khan Shares Brother's Ongoing Hearing Journey\n\nNDTV reports on Sara Ali Khan revealing her brother Ibrahim's 70% hearing loss from an illness and his continued speech therapy, highlighting the family's chall\n\nRead the full story: https://gossiphubofficial.blogspot.com/2026/12/sara-ali-khan-shares-brothers-ongoing.html\n\n#GossipHub #EntertainmentNews #FamilyHealth #HearingLoss #SpeechTherapy #Celebrity\n\n#shorts #news #media #currentevents #popculture",
-      "tags": [
-        "celebrity",
-        "entertainment",
-        "news",
-        "shorts",
-        "viral",
-        "ytshorts"
-      ],
-      "source_headline": "Why Sara Ali Khan Is Talking About Her Brother’s Court Battle #Shorts",
-      "source_url": "",
-      "voice": "",
-      "hook_style": "",
-      "topic_keywords": [],
-      "duration_sec": 35.0,
-      "quality_score": 0,
-      "script_preview": "",
-      "published_at": "2026-12-10T17:09:31Z",
-      "metrics": {
-        "views": 495,
-        "likes": 1,
-        "comments": 1,
-        "age_hours": 530.7,
-        "views_per_hour": 0.93,
-        "engagement_rate": 0.0081,
-        "avg_view_percentage": null,
-        "subscribers_gained": 0,
-        "checked_at": "2027-01-01T19:51:25+00:00"
-      },
-      "performance_tier": "VIRAL_BREAKOUT",
-      "metadata_revisions": 0,
-      "last_optimized_at": "",
-      "engagement_comment_posted": true,
-      "thumbnail_updated": false,
-      "actions_taken": [
-        "2026-12-10T22:41:12+00:00: posted engagement comment"
-      ]
-    },
     {
       "video_id": "t-DXUznOFTQ",
       "format": "long",
@@ -12428,6 +12386,53 @@
       "quality_score": 80,
       "script_preview": "Imagine keeping a loved one's medical breathing tube in your bedroom just to feel close to them. That is the haunting reality Katie Price revealed this week regarding her late mother Amy. But that is just the tip of the iceberg in entertainment today. From a legendary chart-topping band losing their co-founder, to massive soap opera shakeups, and North West going full goth in Aspen, the news cycle",
       "published_at": "2027-01-01T22:41:27+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "tV63tEg1yDE",
+      "format": "short",
+      "title": "Kim Moo Yul's Hidden Spy Life Revealed in Mr. Barcode Teaser #Shorts",
+      "description": "SBS drops a thrilling teaser for the upcoming drama Mr. Barcode, hinting at Kim Moo Yul's secret agent past. Watch the buzz and decide if it's a spy thriller or rom‑com twist. #MrBarcode #SBSDrama #KimMooYul #SecretAgent #DramaTeaser\n\nWatch next: https://www.youtube.com/watch?v=BelUkYlhSNY\n\nSource: https://www.soompi.com/article/1902093wpp/watch-kim-moo-yuls-secret-agent-past-is-filled-with-classified-codes-in-mr-barcode-teaser",
+      "tags": [
+        "shorts",
+        "Kim Moo Yul",
+        "Mr Barcode",
+        "SBS",
+        "secret agent",
+        "drama teaser",
+        "spy thriller",
+        "romcom",
+        "Korean drama"
+      ],
+      "source_headline": "Watch: Kim Moo Yul’s Secret Agent Past Is Filled With Classified Codes In “Mr. Barcode” Teaser",
+      "source_url": "https://www.soompi.com/article/1902093wpp/watch-kim-moo-yuls-secret-agent-past-is-filled-with-classified-codes-in-mr-barcode-teaser",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "kim moo yul",
+        "mr. barcode",
+        "sbs",
+        "secret agent",
+        "drama teaser"
+      ],
+      "duration_sec": 29.28,
+      "quality_score": 100,
+      "script_preview": "What if your favorite actor was actually a covert operative? | SBS dropped the first teaser at the 2026 Drama Awards, flashing cryptic barcode codes that hint at espionage. | The teaser hints at a hidden mission that could change the plot will Kim s past come back to haunt him?",
+      "published_at": "2027-01-02T00:32:49+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
