@@ -1,58 +1,8 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2027-01-02T13:42:24+00:00",
+  "last_updated_utc": "2027-01-02T18:03:33+00:00",
   "videos": [
-    {
-      "video_id": "itfPp0Z-Gys",
-      "format": "long",
-      "title": "Thomas Markle Pleads Not Guilty: The Shocking Details Inside",
-      "description": "Federal authorities have taken shocking legal action involving Thomas Markle, Meghan's father, following a major arrest last month. Stay tuned as we break down the latest developments in this developing story. #ThomasMarkle #MeghanMarkle #GossipHub\n\nWatch next: https://www.youtube.com/watch?v=25_wd47L1Mc\n\nSource: https://www.theguardian.com/us-news/2026/dec/10/thomas-markle-meghan-plea",
-      "tags": [
-        "Gossip Hub",
-        "Meghan Markle",
-        "Thomas Markle",
-        "breaking news",
-        "court case",
-        "federal arrest",
-        "legal update",
-        "royal family"
-      ],
-      "source_headline": "Thomas Markle, Meghan’s father, pleads not guilty to child sexual abuse material charges",
-      "source_url": "https://www.theguardian.com/us-news/2026/dec/10/thomas-markle-meghan-plea",
-      "voice": "en-US-AndrewMultilingualNeural",
-      "hook_style": "shock_reveal",
-      "topic_keywords": [
-        "thomas markle",
-        "meghan markle",
-        "federal authorities",
-        "child sexual abuse material"
-      ],
-      "duration_sec": 52.0,
-      "quality_score": 90,
-      "script_preview": "Everything we thought we knew about the royal family's darkest headlines just shifted, because Thomas Markle has officially entered a stunning plea in federal court. | Federal authorities arrested the elder Markle just last month after executing a seizure that uncovered a disturbing trove of illicit material. | Facing these severe federal charges, Thomas Markle stood before the court and delivered",
-      "published_at": "2026-12-11T10:52:49Z",
-      "metrics": {
-        "views": 13,
-        "likes": 0,
-        "comments": 1,
-        "age_hours": 530.8,
-        "views_per_hour": 0.02,
-        "engagement_rate": 0.2308,
-        "avg_view_percentage": null,
-        "subscribers_gained": 0,
-        "checked_at": "2027-01-02T13:42:12+00:00"
-      },
-      "performance_tier": "UNDERPERFORMING",
-      "metadata_revisions": 0,
-      "last_optimized_at": "",
-      "engagement_comment_posted": true,
-      "thumbnail_updated": true,
-      "actions_taken": [
-        "2026-12-11T15:04:55+00:00: posted engagement comment",
-        "2026-12-12T09:33:58+00:00: updated custom thumbnail"
-      ]
-    },
     {
       "video_id": "ZuXyT-yZp-A",
       "format": "long",
@@ -12494,6 +12444,51 @@
       "actions_taken": [
         "2027-01-02T13:42:13+00:00: posted engagement comment"
       ]
+    },
+    {
+      "video_id": "icKdiPmsdcI",
+      "format": "long",
+      "title": "The Secret Behind 'On Your Ground's' 17.5% Ratings Surge—See the Numbers!",
+      "description": "MBC's new romance drama 'On Your Ground' just hit its highest ratings, outpacing the top show 'Good Partner 2'. Discover the key moments, star chemistry, and what this means for Korean drama fans. #OnYourGround #GoodPartner2 #KDrama #GongMyoung #HanHyoJoo\n\nWatch next: https://www.youtube.com/watch?v=BelUkYlhSNY\n\nSource: https://www.soompi.com/article/1902261wpp/on-your-ground-rises-to-its-highest-ratings-yet-as-good-partner-2-remains-no-1",
+      "tags": [
+        "On Your Ground",
+        "Good Partner 2",
+        "Gong Myoung",
+        "Han Hyo Joo",
+        "Korean Drama",
+        "MBC",
+        "Ratings",
+        "Romance"
+      ],
+      "source_headline": "On Your Ground\" Rises To Its Highest Ratings Yet As \"Good Partner 2\" Remains No. 1",
+      "source_url": "https://www.soompi.com/article/1902261wpp/on-your-ground-rises-to-its-highest-ratings-yet-as-good-partner-2-remains-no-1",
+      "voice": "en-US-BrianNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "on your ground",
+        "good partner 2",
+        "gong myoung",
+        "han hyo joo"
+      ],
+      "duration_sec": 0.0,
+      "quality_score": 100,
+      "script_preview": "On January 1, MBC s new romance drama 'On Your Ground' shattered expectations, soaring to its highest ratings yet. Fans were left buzzing why is this show eclipsing even the top-rated 'Good Partner 2' in a crowded Korean drama market? Let s dive into the numbers that are rewriting the TV playbook. | The secret sauce? Gong Myoung s fresh charisma paired with Han Hyo Joo s seasoned charm creates a c",
+      "published_at": "2027-01-02T18:03:33+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
     }
   ]
 }
