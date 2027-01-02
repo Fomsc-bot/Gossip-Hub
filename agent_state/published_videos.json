@@ -1,59 +1,8 @@
 {
   "schema_version": 1,
   "channel_id": "UCJyP0GywsW2KXlER0Nwnr5Q",
-  "last_updated_utc": "2027-01-02T18:03:33+00:00",
+  "last_updated_utc": "2027-01-02T18:41:04+00:00",
   "videos": [
-    {
-      "video_id": "ZuXyT-yZp-A",
-      "format": "long",
-      "title": "D4vd Loses Wrongful Death Lawsuit? Family Dismisses Claim, Court Ruling Explained",
-      "description": "The family of Celeste Rivas Hernandez has moved to dismiss the wrongful death lawsuit against singer D4vd. Why did they choose this path? What does this mean for the music industry and for D4vd's future? We break down the court’s decision, the lawsuit’s background, and the implications for artists and fans. Watch to learn the full story. Source: https://abc7.com/post/celeste-rivas-hernandezs-family-files-dismiss-wrongful-death-lawsuit-singer-d4vd/20137342/ #D4vd #WrongfulDeath #MusicLawsuit\n\nWatch our trending story: https://www.youtube.com/watch?v=25_wd47L1Mc",
-      "tags": [
-        "Celebrity Lawsuit",
-        "Celeste Rivas Hernandez",
-        "Court Decision",
-        "D4vd",
-        "Legal News",
-        "Music Industry",
-        "Music Lawsuit",
-        "Music News",
-        "Singer Lawsuit",
-        "Wrongful Death"
-      ],
-      "source_headline": "D4vd Loses Wrongful Death Lawsuit? Celeste Rivas Hernandez's Family Dismisses Claim",
-      "source_url": "",
-      "voice": "",
-      "hook_style": "",
-      "topic_keywords": [
-        "loses",
-        "wrongful",
-        "death",
-        "lawsuit",
-        "celeste"
-      ],
-      "duration_sec": 110.0,
-      "quality_score": 0,
-      "published_at": "2026-12-10T22:55:43Z",
-      "metrics": {
-        "views": 10,
-        "likes": 0,
-        "comments": 0,
-        "age_hours": 542.8,
-        "views_per_hour": 0.02,
-        "engagement_rate": 0.0,
-        "avg_view_percentage": null,
-        "subscribers_gained": 0,
-        "checked_at": "2027-01-02T13:42:12+00:00"
-      },
-      "performance_tier": "UNDERPERFORMING",
-      "metadata_revisions": 1,
-      "last_optimized_at": "2026-12-11T15:05:07+00:00",
-      "engagement_comment_posted": false,
-      "thumbnail_updated": false,
-      "actions_taken": [
-        "2026-12-11T15:05:07+00:00: optimized metadata -> D4vd Loses Wrongful Death Lawsuit? Family Dismisses Claim, Court Ruling Explained"
-      ]
-    },
     {
       "video_id": "PMkfVGaLgCg",
       "format": "short",
@@ -12474,6 +12423,52 @@
       "quality_score": 100,
       "script_preview": "On January 1, MBC s new romance drama 'On Your Ground' shattered expectations, soaring to its highest ratings yet. Fans were left buzzing why is this show eclipsing even the top-rated 'Good Partner 2' in a crowded Korean drama market? Let s dive into the numbers that are rewriting the TV playbook. | The secret sauce? Gong Myoung s fresh charisma paired with Han Hyo Joo s seasoned charm creates a c",
       "published_at": "2027-01-02T18:03:33+00:00",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_hour": 0.0,
+        "engagement_rate": 0.0,
+        "avg_view_percentage": null,
+        "checked_at": ""
+      },
+      "performance_tier": "NEW",
+      "metadata_revisions": 0,
+      "last_optimized_at": "",
+      "engagement_comment_posted": false,
+      "thumbnail_updated": false,
+      "actions_taken": []
+    },
+    {
+      "video_id": "g_jQQsgx6Zo",
+      "format": "short",
+      "title": "Gisele Bündchen Drops 3 Kids' Photos, 2026 Lessons Revealed #Shorts",
+      "description": "Gisele Bündchen just shared never-before seen photos of her three kids and a fresh snap with her husband Joaquim Valente, thanking 2026 for 'lessons learned' and 'precious moments'. Watch the full story and see what surprise she hints at! #GiseleBündchen #NewYearsEve #FamilyPhotos #InStyle\n\nWatch next: https://www.youtube.com/watch?v=BelUkYlhSNY\n\nSource: https://www.instyle.com/gisele-bundchen-new-years-eve-kids-2026-12436641",
+      "tags": [
+        "shorts",
+        "Gisele Bündchen",
+        "New Years Eve",
+        "family photos",
+        "InStyle",
+        "Instagram",
+        "celebrity family",
+        "kids",
+        "2026"
+      ],
+      "source_headline": "Gisele Bündchen Shares Never-Before-Seen Photos of Her 3 Kids as She Reflects on “Lessons Learned” - InStyle",
+      "source_url": "https://www.instyle.com/gisele-bundchen-new-years-eve-kids-2026-12436641",
+      "voice": "en-US-AriaNeural",
+      "hook_style": "curiosity_gap",
+      "topic_keywords": [
+        "gisele bündchen",
+        "family photos",
+        "new year's eve",
+        "instagram"
+      ],
+      "duration_sec": 32.56,
+      "quality_score": 100,
+      "script_preview": "Gisele Bündchen just dropped a photo bomb that will make you rethink family moments. | She posted a carousel of unseen shots of her three kids and a new snap with her husband Joaquim Valente, all set to ring in 2026. | In the comments she thanked 2026 for 'lessons learned' and 'precious moments', hinting at a surprise reveal that could change how we view parenthood.",
+      "published_at": "2027-01-02T18:41:04+00:00",
       "metrics": {
         "views": 0,
         "likes": 0,
